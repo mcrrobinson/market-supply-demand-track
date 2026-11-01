@@ -137,6 +137,18 @@ Nurses and teachers sit at the bottom of the pay ranking, with headcount growing
 
 So in these occupations, falling relative pay with rising headcount is pay restraint covered by imports and unfilled training places, not a surplus of workers. Caveats: the DfE data is England only, the NMC data is UK-wide and covers nurses, midwives and nursing associates together, and NMC flows only start in 2020.
 
+### Census 2021: who ASHE can't see, and who is about to retire (`analysis/census.py`)
+
+The 2021 Census recorded the occupation, age and employment status of every worker in England and Wales (4-digit SOC 2020). Across all workers, 16.8% were self-employed and 21.5% were aged 55+, roughly one under-30 per worker aged 55+.
+
+- **ASHE is blind to much of the skilled trades.** Self-employed shares are taxi drivers 92%, shopkeepers 84%, driving instructors 84%, farmers 83%, decorators 78%, building trades n.e.c. 74%, gardeners 68%, carpenters 66%, beauticians 64%, hairdressers and barbers 59%, plumbers 51% and electricians 42%. For these trades the employee pay trend covers at most 58% of the workforce, and usually a minority. That is why the CPI customer price is the better signal (attached as `cpi_price_vs_earnings_long`). Self-employed share itself has no relationship with pay growth (Spearman 0.00).
+- **Older workforces saw only slightly faster pay growth:** Spearman 0.16 between the 55+ share and relative pay 2021–25, and 0.20 over 2011–25. So far the market has priced in little of the retirement wave.
+- **Driving instructors are the clearest age-driven shortage.** They are 42% aged 55+ with about 6 under-30s per 100 older instructors, 84% self-employed (no ASHE estimate), and driving lessons were the only CPI service whose price beat earnings (+0.6 pp a year). Old workforce, no pipeline, and the price is responding.
+- **Stored shortage** (`stored_shortage`): 55+ share at least 1.25× the all-worker average while pay has not beaten the market. Managers are left out, because they are older by career stage. The largest are HGV drivers (36% aged 55+, 0.19 young per old; pay beat the market over 2011–25 but lagged after the 2021 spike), metalworking fitters, HE lecturers, postal workers, construction operatives, local government admin, community nurses and medical secretaries. Pay hasn't responded, so a retirement-driven shortage is likely ahead for these occupations rather than already resolved.
+- **Oldest workforces:** farmers (55% aged 55+), care escorts (55%), caretakers (47%), clergy (46%), houseparents (46%), undertakers (44%), driving instructors (42%) and psychotherapists (42%).
+
+Caveats: this is a single 2021 snapshot, taken during furlough. It covers England and Wales, not the UK. "Self-employed" is a person's main job only, so it misses side jobs.
+
 ### Shorter windows
 
 - **Low pay rose fastest, and policy drove most of it.** In 2011–19 most of the top 15 were minimum-wage-flagged (bar staff, waiters, cleaners, retail). Leave those out and the strongest unflagged signals are mostly "supply leaving": pay up, headcount down (chemical process operatives, skilled trades n.e.c., postal workers, assemblers).
@@ -151,9 +163,10 @@ uv sync
 uv run python analysis/real_pay.py
 uv run python analysis/service_prices.py
 uv run python analysis/public_sector.py
+uv run python analysis/census.py
 ```
 
-Writes `output/real_pay_<window>.csv` (long, soc2010, soc2020), `ranking_*.png`, `quadrants_*.png`, `visas_*.png` and `continuity_check.csv`, plus `service_prices*`, `barber_band.csv` and `public_sector_{panel,flags}.csv` / `public_sector.png`.
+Writes `output/real_pay_<window>.csv` (long, soc2010, soc2020), `ranking_*.png`, `quadrants_*.png`, `visas_*.png` and `continuity_check.csv`, plus `service_prices*`, `barber_band.csv` and `public_sector_{panel,flags}.csv` / `public_sector.png`, and `census_overlay.csv` / `census_age_pay.png`.
 
 ## Layout
 
@@ -162,4 +175,5 @@ Writes `output/real_pay_<window>.csv` (long, soc2010, soc2020), `ranking_*.png`,
 - `analysis/visas.py`: Home Office sponsored visa grants by 4-digit occupation (cached to `data/processed/`)
 - `analysis/service_prices.py`: CPI service price quotes vs ASHE pay in the same trade, plus the barber band (run after `real_pay.py`)
 - `analysis/public_sector.py`: DfE teacher training, vacancy and leaver data and NMC register flows; relabels lagging-pay public-sector occupations as pay-suppressed (run after `real_pay.py`)
+- `analysis/census.py`: Census 2021 self-employed share and age profile by occupation, joined to ASHE pay and CPI prices (run after `service_prices.py`)
 - `output/`: results CSVs and charts

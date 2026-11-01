@@ -60,3 +60,12 @@ Saved as `data/raw/nmc/nmc_register_mar2026_uk.xlsx` (needs a browser User-Agent
 Half-yearly from April 2020: register by type, first-time joiners and leavers, and joiners/leavers
 by country of training (the UK sub-total row; international = total - UK). Summed to financial
 years ending March.
+
+## Census 2021 occupations (ONS)
+"Occupations of those in employment by local area, working pattern, employment status and disability
+status, England and Wales: Census 2021" (31 May 2023):
+https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/occupationsofthoseinemploymentbylocalareaworkingpatternemploymentstatusanddisabilitystatusenglandandwalescensus2021
+Saved as `data/raw/census/occupations_status.xlsx`. Worksheet 1 gives 4-digit SOC 2020 by age band
+(and region, sex, disability); worksheet 5 gives employees vs self-employed. Nomis tables RM102/RM103
+and the ONS flexible-table API only go down to 3-digit minor groups, so they are not used.
+(`occupations_age_sex.xlsx`, age by sex, was also downloaded but isn't needed.)
