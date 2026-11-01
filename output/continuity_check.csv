@@ -1,5 +1,4 @@
 code,occupation,same_name,jobs_ratio,rel_pay_ratio,passes,reason
-8233,Air transport operatives,True,0.947,0.984,True,ok
 5432,Bakers and flour confectioners,True,1.0,1.024,True,ok
 6222,Beauticians and related occupations,True,0.808,0.946,True,ok
 4122,"Book-keepers, payroll managers and wages clerks",True,1.155,0.967,True,ok
@@ -60,7 +59,6 @@ code,occupation,same_name,jobs_ratio,rel_pay_ratio,passes,reason
 3115,Quality assurance technicians,True,0.859,0.949,True,ok
 4216,Receptionists,True,0.855,0.992,True,ok
 4131,Records clerks and assistants,True,0.955,0.953,True,ok
-7123,Roundspersons and van salespersons,True,1.0,1.064,True,ok
 7111,Sales and retail assistants,True,0.939,1.053,True,ok
 7129,Sales related occupations n.e.c.,True,0.75,0.975,True,ok
 4213,School secretaries,True,1.047,0.996,True,ok
@@ -78,6 +76,7 @@ code,occupation,same_name,jobs_ratio,rel_pay_ratio,passes,reason
 2433,"Actuaries, economists and statisticians",False,0.84,0.997,False,renamed (definition likely changed)
 2126,Aerospace engineers,False,0.236,0.972,False,renamed (definition likely changed)
 5119,Agricultural and fishing trades n.e.c.,True,1.6,1.063,False,headcount jumps at break
+8233,Air transport operatives,True,,0.984,False,missing / imprecise data
 5225,Air-conditioning and refrigeration installers and repairers,False,1.0,0.958,False,renamed (definition likely changed)
 5234,Aircraft maintenance and related trades,False,,,False,renamed (definition likely changed)
 3511,Aircraft pilots and air traffic controllers,False,,,False,renamed (definition likely changed)
@@ -224,6 +223,7 @@ code,occupation,same_name,jobs_ratio,rel_pay_ratio,passes,reason
 6214,Rail travel assistants,False,0.717,1.476,False,renamed (definition likely changed)
 7112,Retail cashiers and check-out operators,True,0.613,1.014,False,headcount jumps at break
 5314,"Roofers, roof tilers and slaters",False,0.209,0.783,False,renamed (definition likely changed)
+7123,Roundspersons and van salespersons,True,,1.064,False,missing / imprecise data
 8143,Routine inspectors and testers,False,7.0,0.916,False,renamed (definition likely changed)
 4151,Sales administrators,True,0.68,0.968,False,headcount jumps at break
 9232,School midday and crossing patrol occupations,False,11.692,0.926,False,renamed (definition likely changed)

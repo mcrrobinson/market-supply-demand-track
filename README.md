@@ -14,10 +14,14 @@ People misreport their own jobs in surveys and forecasts. What employers pay is 
 
 - **Earnings:** ONS ASHE (Annual Survey of Hours and Earnings), Table 14: median gross hourly pay excluding overtime, by 4-digit SOC occupation, yearly. ASHE comes from employer payroll returns.
 - **Inflation:** ONS CPIH annual index, used to deflate nominal pay to a fixed base year.
-- **Metric:** compound annual real-pay growth per occupation. ASHE also reports headcount (number of jobs), which lets us split occupations into:
-  - pay up, headcount up → demand growing
-  - pay up, headcount down → supply leaving
-  - pay down, headcount up → oversupply / easy entry
+- **Metric:** compound annual real-pay growth per occupation relative to all employees. Paired with growth in total paid hours (jobs × mean paid hours, also from ASHE), it splits occupations into:
+  - pay up, hours up → demand growing
+  - pay up, hours down → supply leaving
+  - pay down, hours up → oversupply / easy entry
+  - pay down, hours down → demand falling
+- **Companion signals from ASHE:** mean paid overtime for full-timers (employers stretching existing staff), and 75th-percentile pay (for occupations pinned near the minimum wage).
+
+Pay growth alone is *not* a shortage detector. The Migration Advisory Committee found it barely correlates with employer-reported hard-to-fill vacancies (see `reports/`). It measures scarcity the market resolved through price. Scarcity held down by policy pay-setting, monopsony or migration needs other signals (hours, overtime, visas, agency premia).
 
 ## Signals not used
 
@@ -50,28 +54,38 @@ Lots of recruiters in a field suggests money and demand there. But recruiter pre
 ## Method details
 
 - **Windows:**
-  - **long, 2011–12 → 2024–25 (main ranking):** only occupations that can be compared straight across the 2021 SOC change (70 occupations).
+  - **long, 2011–12 → 2024–25 (main ranking):** only occupations that can be compared straight across the 2021 SOC change (69 occupations, 66 ranked).
   - **soc2010, 2011–12 → 2018–19:** all SOC 2010 occupations (~270). 2020 is skipped because of COVID/furlough distortion.
   - **soc2020, 2021–22 → 2024–25:** all SOC 2020 occupations (~295). Too short and post-COVID, so treat it as indicative only.
-- **Continuity test (long window):** ONS publishes no bridge across the 2021 code change. An occupation is carried across only if it has the same code *and* name in 2019 and 2021, and nothing jumps at the break: headcount stays within 0.75–1.33× and pay relative to all employees within ±10% (2018–19 vs 2021–22). 75 of 261 shared codes pass; see `output/continuity_check.csv` for each occupation's result and reason. Notable exclusions: software developers (SOC 2020 restructured IT occupations) and nurses (split into specialisms). Retail cashiers also fail, because COVID moved their 2021 headcount, so the test is a bit strict.
+- **Continuity test (long window):** ONS publishes no bridge across the 2021 code change. An occupation is carried across only if it has the same code *and* name in 2019 and 2021, and nothing jumps at the break: headcount stays within 0.75–1.33× and pay relative to all employees within ±10% (2018–19 vs 2021–22). 73 of 261 shared codes pass; see `output/continuity_check.csv` for each occupation's result and reason. Notable exclusions: software developers (SOC 2020 restructured IT occupations) and nurses (split into specialisms). Retail cashiers also fail, because COVID moved their 2021 headcount, so the test is a bit strict.
 - **Two-year averaged endpoints:** each year is deflated first, then averaged. A single year at each end turned sampling noise into fake ±9%/yr "trends".
 - **Precision filter:** an occupation stays in only if ONS rates its median "reasonably precise" (CV ≤ 10%) in *every* endpoint year, and it has ≥10k jobs.
 - **Benchmark:** growth is measured relative to all employees, so economy-wide real-wage shifts don't drown the signal.
-- **Minimum-wage flag (†):** marks occupations whose starting median was within 25% of the adult minimum wage. The NLW rose much faster than median pay, so their "outperformance" is largely policy, not scarcity.
+- **Minimum-wage flag (†):** marks occupations whose starting median was within 25% of the adult minimum wage. The NLW rose much faster than median pay, so their median "outperformance" is largely policy, not scarcity. Two cases:
+  - **† p75:** the occupation's 75th percentile ends ≥ £2 above the minimum wage (in 2025 £), clear of the NLW spillover zone found by Low Pay Commission research. It is ranked on 75th-percentile growth against the all-employee 75th percentile.
+  - **policy-bound:** even the 75th percentile is within £2 of the floor, so the whole pay distribution is pinned and pay cannot reveal scarcity. These are left out of the ranking (still in the CSV). In the long window that's hairdressers and barbers, beauticians, and retail assistants.
+- **Total paid hours:** jobs × mean paid hours per week (ASHE 14.9a), relative to all employees. It replaces headcount as the quantity axis because it also catches part-timers working more. Headcount growth is the fallback where hours are missing.
+- **Overtime:** mean paid overtime hours per week for full-time employees (ASHE 14.11a). We use the mean, not the median, because the median appears to cover only people who do overtime. Many cells are suppressed, so coverage is partial (25 of 69 long-window occupations), and unpaid overtime (teachers, doctors) is invisible.
 
 ## First findings
 
-### Long window, 2011–12 → 2024–25 (70 continuous occupations)
+### Long window, 2011–12 → 2024–25 (69 continuous occupations, 66 ranked)
 
-All employees: +0.72% real pay per year.
+All employees: +0.72% real pay per year at the median, +0.22% at the 75th percentile.
 
-- **Top:** low-paid service work (elementary admin, retail, hairdressers, cooks), but 6 of the top 15 are minimum-wage-flagged. The unflagged leaders are chefs, food process operatives, cleaning supervisors, vehicle sales and fork-lift drivers, a pattern of hospitality and logistics tightening.
-- **Bottom:** a mix of public-sector pay restraint (police, fire, physiotherapists, occupational therapists, SEN teachers, medical secretaries) and technician and science roles (QA, electrical, IT support technicians, chemical scientists). Most grew in headcount while pay lagged, i.e. "oversupply / easy entry", or pay set by policy for public-sector roles.
-- **Spot figures (real pay growth relative to all employees, per year):**
-  - LGV drivers: +0.32 pp, jobs +2.5%/yr, so demand growing
-  - Hairdressers and barbers (employees): +1.18 pp, but minimum-wage driven
-  - Electricians: −0.79 pp, jobs −1.2%/yr. These are employees only; many electricians are self-employed, so ASHE likely understates them.
-  - Accountants: −1.06 pp
+- **Top:** hospitality, food and logistics. Elementary admin, cooks and agricultural workers are ranked on 75th-percentile pay. They're followed by chefs, food process operatives, cleaning supervisors, vehicle sales and fork-lift drivers.
+- **Most of the top is "supply leaving": pay up, hours down.** Only 4 occupations are "demand growing" (e.g. chefs, LGV drivers, cleaning supervisors).
+- **Pay and hours move in opposite directions:** the correlation across occupations is −0.42 in the long window (about −0.15 in the shorter ones). If demand shifts dominated, they would move together. This suggests supply-side change (workers leaving or entering) drove most relative pay change over the period. Caveat: if the lowest-paid workers are the ones leaving, the median rises mechanically (a composition effect).
+- **Bottom:** public-sector pay restraint (police, fire, physiotherapists, OTs, SEN teachers, medical secretaries) and technician and science roles (QA, electrical, IT support technicians, chemical scientists).
+- **Overtime shows where pay is held down:** full-time paid overtime fell almost everywhere (all employees: 1.1 → 0.7 h/week). Among the 25 occupations with data, it rose clearly only for **fire officers (+0.45 h/week)**; police (now 1.3 h/week above the average) and two construction occupations rose a negligible +0.05. That is the predicted pattern: where pay can't move, adjustment shows up in hours.
+- **Spot figures (pay vs all employees per year, total hours vs all employees per year, FT overtime):**
+
+  | Occupation | Pay | Total hours | Overtime |
+  |---|---|---|---|
+  | LGV drivers | +0.32 pp | +1.16 pp | 4.3 h/week (3.6 above average), so demand growing |
+  | Electricians (employees only; many are self-employed) | −0.79 pp | −2.61 pp | 2.1 h/week |
+  | Police | −1.70 pp | +0.13 pp | 2.1 h/week |
+  | Hairdressers and barbers | policy-bound | −3.2 pp | — |
 
 ### Shorter windows
 
@@ -92,5 +106,5 @@ Writes `output/real_pay_<window>.csv` (long, soc2010, soc2020), `ranking_*.png`,
 ## Layout
 
 - `data/raw/`: ONS downloads (not committed; see `data/SOURCES.md`)
-- `analysis/real_pay.py`: load → deflate → rank → chart
+- `analysis/real_pay.py`: load (pay, percentiles, hours, overtime) → deflate → rank → chart
 - `output/`: results CSVs and charts

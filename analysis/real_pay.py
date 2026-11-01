@@ -18,11 +18,20 @@ because COVID moved their 2021 headcount, not because the definition changed.
 For each 4-digit occupation we compute:
     real_cagr      compound annual real growth of median hourly pay (%)
     rel_cagr       real_cagr minus the same figure for all employees (pp/yr)
-                   -> the scarcity signal: beating the market, not just inflation
-    jobs_cagr      compound annual growth in number of jobs (%)
-    quadrant       demand growing / supply leaving / oversupply / demand falling
-    nlw_flag       start-year median within 25% of the minimum wage: growth there is
-                   at least partly policy (NLW uprating), not market scarcity
+    rel_cagr_p75   the same for the 75th percentile vs the all-employee 75th percentile
+    nlw_flag       start-year median within 25% of the minimum wage
+    pay_basis      median | p75 (flagged, p75 >= SPILLOVER_GBP above the end-of-window NLW)
+                   | policy-bound (flagged, even p75 pinned near the floor -> unranked)
+    headline_rel   the ranking metric: rel_cagr or rel_cagr_p75 per pay_basis
+    hours_rel_cagr growth of total paid hours (jobs x mean paid hours) vs all employees (pp/yr)
+    jobs_cagr      compound annual growth in number of jobs (%); fallback quantity if hours missing
+    ot_change      change in full-time mean paid overtime (hours/week) over the window
+    ot_vs_all      full-time mean paid overtime at the end minus the all-employee figure
+    quadrant       demand growing / supply leaving / oversupply / demand falling / policy-bound
+
+Pay growth measures scarcity resolved through price; it misses scarcity held down by policy,
+monopsony or migration (MAC 2019 found it barely tracks hard-to-fill vacancies). Hours and
+overtime are the first companion signals for that.
 
 Run:  uv run python analysis/real_pay.py
 """
@@ -51,8 +60,12 @@ BASE_YEAR = 2025          # real pay expressed in April-2025 pounds
 MIN_JOBS_K = 10           # drop occupations under 10k jobs at either endpoint
 MAX_CV = 10              # keep medians ONS rates "reasonably precise" or better (CV <= 10%)
 NLW_MARGIN = 1.25        # flag if start median < 1.25 x adult minimum wage
-# Adult minimum wage in force in April of the start year (NMW 21+ in 2011, NLW 23+ in 2021).
-MIN_WAGE_APRIL = {2011: 5.93, 2021: 8.91}
+# Adult minimum wage in force each April (NMW 21+ until 2016, then NLW: 25+, 23+ from 2021, 21+ from 2024).
+MIN_WAGE_APRIL = {2011: 5.93, 2012: 6.08, 2018: 7.83, 2019: 8.21, 2021: 8.91, 2022: 9.50,
+                  2024: 11.44, 2025: 12.21}
+# LPC-commissioned research: NLW spillovers reach roughly £2 above the floor. A p75 at least this far
+# above the end-of-window minimum wage (base-year £) is treated as free of the policy effect.
+SPILLOVER_GBP = 2.0
 
 # Chart tokens (dataviz reference palette, light surface).
 SURFACE, INK, INK2, MUTED, GRID = "#fcfcfb", "#0b0b0b", "#52514e", "#898781", "#e6e5e1"
@@ -61,34 +74,43 @@ POS, NEG = "#2a78d6", "#e34948"   # diverging poles: above / below the all-emplo
 warnings.filterwarnings("ignore", message=".*xlrd engine is deprecated.*")
 
 
-def load_year(year: int) -> tuple[pd.DataFrame, float]:
-    """Return (4-digit occupations [code, desc, jobs_k, median], all-employee median)."""
-    path = glob.glob(str(RAW / f"ashe14_{year}" / "*14.6a*"))
+# Every ASHE Table 14 sheet shares one layout: description, code, jobs (thousand), median,
+# annual % change, mean, annual % change, then percentiles 10,20,25,30,40,60,70,75,80,90.
+COL = {"jobs_k": 2, "median": 3, "mean": 5, "p75": 14}
+
+
+def _read_table(year: int, table: str, sheet: str, cols: dict[str, int]) -> tuple[pd.DataFrame, dict[str, float]]:
+    """Read selected columns of one ASHE table/sheet. Returns (4-digit rows indexed by code, all-employee row)."""
+    path = glob.glob(str(RAW / f"ashe14_{year}" / f"*{table}*"))
     if not path:
-        raise FileNotFoundError(f"ASHE table 14.6a for {year} not found under {RAW}")
-    df = pd.read_excel(path[0], sheet_name="All", header=None, skiprows=5, usecols=range(4))
-    df.columns = ["desc", "code", "jobs_k", "median"]
-    df["desc"] = df["desc"].astype(str).str.strip()
-    all_median = float(df.loc[df["desc"].str.lower() == "all employees", "median"].iloc[0])
-
-    df = _clean_codes(df)
-    for c in ("jobs_k", "median"):
-        df[c] = pd.to_numeric(df[c], errors="coerce")  # 'x' (CV>20%) and '..' (disclosive) -> NaN
-
-    # Coefficient of variation of the median (table 14.6b, same layout). Blank out imprecise medians.
-    cv_path = glob.glob(str(RAW / f"ashe14_{year}" / "*14.6b*"))[0]
-    cv = pd.read_excel(cv_path, sheet_name="All", header=None, skiprows=5, usecols=range(4))
-    cv.columns = ["desc", "code", "jobs_cv", "median_cv"]
-    cv = _clean_codes(cv).set_index("code")["median_cv"]
-    df = df.set_index("code")
-    df["median_cv"] = pd.to_numeric(cv.reindex(df.index), errors="coerce")
-    df.loc[~(df["median_cv"] <= MAX_CV), "median"] = float("nan")
-    return df, all_median
-
-
-def _clean_codes(df: pd.DataFrame) -> pd.DataFrame:
+        raise FileNotFoundError(f"ASHE table {table} for {year} not found under {RAW}")
+    raw = pd.read_excel(path[0], sheet_name=sheet, header=None, skiprows=5)
+    df = pd.DataFrame({"desc": raw[0].astype(str).str.strip(), "code": raw[1]})
+    for name, i in cols.items():
+        df[name] = pd.to_numeric(raw[i], errors="coerce")  # 'x' (CV>20%) and '..' (disclosive) -> NaN
+    all_row = df[df["desc"].str.lower() == "all employees"].iloc[0]
     df["code"] = df["code"].astype(str).str.strip().str.lstrip("'").str.replace(r"\.0$", "", regex=True)
-    return df[df["code"].str.fullmatch(r"\d{4}")].copy()
+    df = df[df["code"].str.fullmatch(r"\d{4}")].set_index("code")
+    return df, {c: float(all_row[c]) for c in cols}
+
+
+def load_year(year: int) -> tuple[pd.DataFrame, dict[str, float]]:
+    """One year of ASHE by 4-digit occupation, plus the all-employee values.
+
+    Columns: desc, jobs_k, median and p75 hourly pay excl. overtime (14.6a; blanked when ONS
+    CV > MAX_CV), mean_hours = mean total paid hours/week (14.9a), ot_ft = mean paid overtime
+    hours/week for full-time employees (14.11a; 'x'-suppressed cells only).
+    """
+    pay, allv = _read_table(year, "14.6a", "All", {k: COL[k] for k in ("jobs_k", "median", "p75")})
+    cv, _ = _read_table(year, "14.6b", "All", {"median": COL["median"], "p75": COL["p75"]})
+    for c in ("median", "p75"):
+        pay.loc[~(cv[c].reindex(pay.index) <= MAX_CV), c] = float("nan")
+
+    hours, all_h = _read_table(year, "14.9a", "All", {"mean_hours": COL["mean"]})
+    ot, all_ot = _read_table(year, "14.11a", "Full-Time", {"ot_ft": COL["mean"]})
+    df = pay.join(hours["mean_hours"]).join(ot["ot_ft"])
+    allv |= all_h | all_ot
+    return df, allv
 
 
 def load_cpih_april() -> dict[int, float]:
@@ -101,25 +123,30 @@ def cagr(start: pd.Series | float, end: pd.Series | float, years: float):
     return ((end / start) ** (1 / years) - 1) * 100
 
 
-def _endpoint(years: tuple[int, ...], cpih: dict[int, float]) -> tuple[pd.DataFrame, float]:
-    """Average of several years: real median (base-year £), jobs, nominal median; plus all-employee real median.
+METRICS = ["jobs_k", "median", "real", "real_p75", "total_hours", "ot_ft"]
 
-    Each year is deflated before averaging. Averaging endpoints damps the sampling noise
-    in small 4-digit occupations, which a single year exposes badly.
+
+def _endpoint(years: tuple[int, ...], cpih: dict[int, float]) -> tuple[pd.DataFrame, dict[str, float]]:
+    """Average of several years per occupation, plus the same for all employees.
+
+    real / real_p75 = median / p75 hourly pay in base-year £ (each year deflated before averaging);
+    total_hours = jobs x mean paid hours (thousand hours/week); ot_ft = full-time mean overtime.
+    Averaging endpoints damps the sampling noise in small 4-digit occupations. A metric is kept
+    only if present in every endpoint year, so one odd year never becomes the endpoint alone.
     """
     frames, alls = [], []
     for y in years:
-        d, all_med = load_year(y)
+        d, a = load_year(y)
         defl = cpih[BASE_YEAR] / cpih[y]
-        frames.append(d.assign(real=d["median"] * defl))
-        alls.append(all_med * defl)
-    stacked = pd.concat(frames)
-    # Require a usable median in every endpoint year, otherwise one odd year becomes the endpoint.
-    complete = stacked.groupby(level=0)["real"].count() == len(years)
-    stacked = stacked[stacked.index.isin(complete[complete].index)]
-    out = stacked.groupby(level=0).agg(desc=("desc", "last"), jobs_k=("jobs_k", "mean"),
-                                       median=("median", "mean"), real=("real", "mean"))
-    return out, sum(alls) / len(alls)
+        frames.append(d.assign(real=d["median"] * defl, real_p75=d["p75"] * defl,
+                               total_hours=d["jobs_k"] * d["mean_hours"]))
+        alls.append({"real": a["median"] * defl, "real_p75": a["p75"] * defl, "jobs_k": a["jobs_k"],
+                     "total_hours": a["jobs_k"] * a["mean_hours"], "ot_ft": a["ot_ft"]})
+    g = pd.concat(frames).groupby(level=0)
+    out = g[METRICS].mean().where(g[METRICS].count() == len(years))
+    out.insert(0, "desc", g["desc"].last())
+    out = out.dropna(subset=["real"])  # the median is required; the other metrics are optional
+    return out, {k: sum(a[k] for a in alls) / len(alls) for k in alls[0]}
 
 
 def continuity_check(cpih: dict[int, float]) -> pd.DataFrame:
@@ -134,7 +161,8 @@ def continuity_check(cpih: dict[int, float]) -> pd.DataFrame:
     df["occupation"] = names20.reindex(df.index)
     df["same_name"] = [norm(names10[c]) == norm(names20[c]) for c in df.index]
     df["jobs_ratio"] = post["jobs_k"].reindex(df.index) / pre["jobs_k"].reindex(df.index)
-    df["rel_pay_ratio"] = (post["real"].reindex(df.index) / pre["real"].reindex(df.index)) / (all_post / all_pre)
+    df["rel_pay_ratio"] = ((post["real"].reindex(df.index) / pre["real"].reindex(df.index))
+                           / (all_post["real"] / all_pre["real"]))
     df["passes"] = (df["same_name"] & df["jobs_ratio"].between(*JOBS_JUMP)
                     & df["rel_pay_ratio"].between(*PAY_JUMP))
     df["reason"] = "ok"
@@ -160,20 +188,48 @@ def analyse_window(name: str, y0: int, y1: int, cpih: dict[int, float],
     df = df.dropna(subset=[f"real_{s}", f"real_{e}", f"jobs_k_{s}", f"jobs_k_{e}"])
     df = df[(df[f"jobs_k_{s}"] >= MIN_JOBS_K) & (df[f"jobs_k_{e}"] >= MIN_JOBS_K)]
 
-    bench = cagr(all0, all1, n)
-    df["real_cagr"] = cagr(df[f"real_{s}"], df[f"real_{e}"], n)
-    df["rel_cagr"] = df["real_cagr"] - bench
-    df["jobs_cagr"] = cagr(df[f"jobs_k_{s}"], df[f"jobs_k_{e}"], n)
-    df["nlw_flag"] = df[f"median_{s}"] < NLW_MARGIN * MIN_WAGE_APRIL[y0]
+    col = lambda m, end: df[f"{m}_{e if end else s}"]
+    bench = cagr(all0["real"], all1["real"], n)
+    bench_p75 = cagr(all0["real_p75"], all1["real_p75"], n)
 
-    up, grow = df["rel_cagr"] > 0, df["jobs_cagr"] > 0
+    # Pay: median vs market, and p75 vs market (p75 sits above the minimum-wage spillover zone).
+    df["real_cagr"] = cagr(col("real", 0), col("real", 1), n)
+    df["rel_cagr"] = df["real_cagr"] - bench
+    df["rel_cagr_p75"] = cagr(col("real_p75", 0), col("real_p75", 1), n) - bench_p75
+    df["nlw_flag"] = col("median", 0) < NLW_MARGIN * MIN_WAGE_APRIL[y0]
+    # Headline: a minimum-wage-flagged occupation is judged on p75, but only if its p75 has escaped
+    # the NLW spillover zone (>= SPILLOVER_GBP above the floor at the end). If even p75 is pinned near
+    # the floor, pay cannot reveal scarcity at all: mark it policy-bound and leave it unranked.
+    nlw_end = sum(MIN_WAGE_APRIL[y] * cpih[BASE_YEAR] / cpih[y] for y in end_years) / len(end_years)
+    df["p75_above_nlw"] = col("real_p75", 1) - nlw_end
+    use_p75 = df["nlw_flag"] & (df["p75_above_nlw"] >= SPILLOVER_GBP)
+    bound = df["nlw_flag"] & ~use_p75
+    df["pay_basis"] = "median"
+    df.loc[use_p75, "pay_basis"] = "p75"
+    df.loc[bound, "pay_basis"] = "policy-bound"
+    df["headline_rel"] = df["rel_cagr_p75"].where(use_p75, df["rel_cagr"]).mask(bound)
+
+    # Quantity: total paid hours (captures part-timers working more), with headcount as fallback.
+    df["jobs_cagr"] = cagr(col("jobs_k", 0), col("jobs_k", 1), n)
+    df["hours_rel_cagr"] = cagr(col("total_hours", 0), col("total_hours", 1), n) \
+        - cagr(all0["total_hours"], all1["total_hours"], n)
+    df["jobs_rel_cagr"] = df["jobs_cagr"] - cagr(all0["jobs_k"], all1["jobs_k"], n)  # fallback only
+    qty = df["hours_rel_cagr"].fillna(df["jobs_rel_cagr"])
+
+    # Overtime: full-time mean paid overtime hours/week, change over window and gap vs all employees.
+    df["ot_change"] = col("ot_ft", 1) - col("ot_ft", 0)
+    df["ot_vs_all"] = col("ot_ft", 1) - all1["ot_ft"]
+
+    up, grow = df["headline_rel"] > 0, qty > 0
     df["quadrant"] = "demand falling"
     df.loc[up & grow, "quadrant"] = "demand growing"
     df.loc[up & ~grow, "quadrant"] = "supply leaving"
     df.loc[~up & grow, "quadrant"] = "oversupply / easy entry"
+    df.loc[bound, "quadrant"] = "policy-bound"
+    df["qty"] = qty
 
-    df = df.sort_values("rel_cagr", ascending=False).round(2)
-    df.attrs.update(name=name, y0=y0, y1=y1, bench=bench, end_col=f"jobs_k_{e}",
+    df = df.sort_values("headline_rel", ascending=False, na_position="last").round(2)
+    df.attrs.update(name=name, y0=y0, y1=y1, bench=bench, bench_p75=bench_p75, end_col=f"jobs_k_{e}",
                     label=f"{y0}–{str(y0 + 1)[2:]} to {y1 - 1}–{str(y1)[2:]}")
     return df
 
@@ -190,19 +246,22 @@ def _style(ax):
 
 def chart_ranking(df: pd.DataFrame, k: int = 15) -> Path:
     label, bench = df.attrs["label"], df.attrs["bench"]
-    sel = pd.concat([df.head(k), df.tail(k)]).iloc[::-1]
+    ranked = df.dropna(subset=["headline_rel"])
+    n_bound = int((df["pay_basis"] == "policy-bound").sum())
+    sel = pd.concat([ranked.head(k), ranked.tail(k)]).iloc[::-1]
     labels = [o if len(o) <= 48 else o[:46] + "…" for o in sel["occupation"]]
 
     fig, ax = plt.subplots(figsize=(10, 9.5), facecolor=SURFACE)
     _style(ax)
-    colors = [POS if v > 0 else NEG for v in sel["rel_cagr"]]
-    bars = ax.barh(range(len(sel)), sel["rel_cagr"], color=colors, height=0.72,
+    colors = [POS if v > 0 else NEG for v in sel["headline_rel"]]
+    bars = ax.barh(range(len(sel)), sel["headline_rel"], color=colors, height=0.72,
                    edgecolor=SURFACE, linewidth=1)
-    for bar, flag in zip(bars, sel["nlw_flag"]):
-        if flag:
+    for bar, basis in zip(bars, sel["pay_basis"]):
+        if basis == "p75":
             bar.set_hatch("////")
             bar.set_edgecolor(SURFACE)
-    ax.set_yticks(range(len(sel)), [l + ("  †" if f else "") for l, f in zip(labels, sel["nlw_flag"])])
+    marks = ["  † p75" if b == "p75" else "" for b in sel["pay_basis"]]
+    ax.set_yticks(range(len(sel)), [l + m for l, m in zip(labels, marks)])
     ax.axvline(0, color=MUTED, linewidth=1)
     ax.axhline(k - 0.5, color=GRID, linewidth=1, linestyle="--")
     ax.set_xlabel("Real hourly pay growth relative to all employees (percentage points per year)", color=INK2, fontsize=9)
@@ -210,11 +269,14 @@ def chart_ranking(df: pd.DataFrame, k: int = 15) -> Path:
                  color=INK, fontsize=13, fontweight="bold")
     fig.text(0.02, 0.935,
              f"Top and bottom {k} UK occupations by median hourly pay (excl. overtime), CPIH-deflated, "
-             f"2-year averaged endpoints.\nAll-employee benchmark: {bench:+.2f}% real per year.  "
-             "† hatched = started within 25% of the minimum wage, so growth is partly policy-driven.\n"
+             f"2-year averaged endpoints.\nAll-employee benchmark: {bench:+.2f}% real per year (median), "
+             f"{df.attrs['bench_p75']:+.2f}% (75th percentile).\n"
+             "† p75 (hatched) = started near the minimum wage, so ranked on 75th-percentile pay, which is clear of "
+             f"the minimum-wage spillover zone.\n{n_bound} policy-bound occupations (even p75 within £{SPILLOVER_GBP:.0f} "
+             "of the minimum wage) are not ranked: pay there cannot reveal scarcity.\n"
              "Source: ONS ASHE Table 14.6a; ONS CPIH (L522).",
              ha="left", va="top", color=INK2, fontsize=8)
-    fig.tight_layout(rect=(0, 0, 1, 0.89))
+    fig.tight_layout(rect=(0, 0, 1, 0.86))
     path = OUT / f"ranking_{df.attrs['name']}.png"
     fig.savefig(path, dpi=150, facecolor=SURFACE)
     plt.close(fig)
@@ -230,34 +292,34 @@ def chart_quadrants(df: pd.DataFrame, n_label: int = 6) -> Path:
     ax.spines["left"].set_color(MUTED)
     ax.axvline(0, color=MUTED, linewidth=1)
     ax.axhline(0, color=MUTED, linewidth=1)
-    clip = df[df["jobs_cagr"].between(-15, 15)]  # keep reclassification artefacts from wrecking the scale
-    ax.scatter(clip["rel_cagr"], clip["jobs_cagr"], s=22, color=POS, alpha=0.55,
+    clip = df[df["qty"].between(-15, 15) & df["headline_rel"].notna()]  # keep reclassification artefacts from wrecking the scale
+    ax.scatter(clip["headline_rel"], clip["qty"], s=22, color=POS, alpha=0.55,
                edgecolor=SURFACE, linewidth=0.8)
 
     # Label the most extreme points in each quadrant, largest occupations first.
     for q, g in clip.groupby("quadrant"):
-        g = g.assign(score=g["rel_cagr"].abs() * g[end_col] ** 0.5).nlargest(2, "score")
+        g = g.assign(score=g["headline_rel"].abs() * g[end_col] ** 0.5).nlargest(2, "score")
         for _, r in g.iterrows():
-            right = r["rel_cagr"] > 0.5 * clip["rel_cagr"].max()  # near the right edge: label leftwards
-            ax.annotate(r["occupation"][:34], (r["rel_cagr"], r["jobs_cagr"]), fontsize=7, color=INK2,
+            right = r["headline_rel"] > 0.5 * clip["headline_rel"].max()  # near the right edge: label leftwards
+            ax.annotate(r["occupation"][:34], (r["headline_rel"], r["qty"]), fontsize=7, color=INK2,
                         xytext=(-4 if right else 4, 3), textcoords="offset points",
                         ha="right" if right else "left")
 
     xmax, ymax = ax.get_xlim()[1], ax.get_ylim()[1]
     xmin, ymin = ax.get_xlim()[0], ax.get_ylim()[0]
     kw = dict(fontsize=9, color=MUTED, fontweight="bold")
-    ax.text(xmax, ymax, "Demand growing\npay ↑ jobs ↑", ha="right", va="top", **kw)
-    ax.text(xmax, ymin, "Supply leaving\npay ↑ jobs ↓", ha="right", va="bottom", **kw)
-    ax.text(xmin, ymax, "Oversupply / easy entry\npay ↓ jobs ↑", ha="left", va="top", **kw)
-    ax.text(xmin, ymin, "Demand falling\npay ↓ jobs ↓", ha="left", va="bottom", **kw)
+    ax.text(xmax, ymax, "Demand growing\npay ↑ hours ↑", ha="right", va="top", **kw)
+    ax.text(xmax, ymin, "Supply leaving\npay ↑ hours ↓", ha="right", va="bottom", **kw)
+    ax.text(xmin, ymax, "Oversupply / easy entry\npay ↓ hours ↑", ha="left", va="top", **kw)
+    ax.text(xmin, ymin, "Demand falling\npay ↓ hours ↓", ha="left", va="bottom", **kw)
 
-    ax.set_xlabel("Real hourly pay growth relative to all employees (pp per year)", color=INK2, fontsize=9)
-    ax.set_ylabel("Growth in number of jobs (% per year)", color=INK2, fontsize=9)
-    fig.suptitle(f"Pay vs headcount by occupation, {label}", x=0.02, ha="left",
+    ax.set_xlabel("Real hourly pay growth relative to all employees (pp per year; p75 for † rows)", color=INK2, fontsize=9)
+    ax.set_ylabel("Total paid hours growth relative to all employees (pp per year)", color=INK2, fontsize=9)
+    fig.suptitle(f"Pay vs hours worked by occupation, {label}", x=0.02, ha="left",
                  color=INK, fontsize=13, fontweight="bold")
-    fig.text(0.02, 0.935, f"{len(clip)} UK 4-digit occupations with ≥{MIN_JOBS_K}k jobs, 2-year averaged endpoints. "
-             "Source: ONS ASHE Table 14.6a; ONS CPIH (L522).", ha="left", va="top", color=INK2, fontsize=8)
-    fig.tight_layout(rect=(0, 0, 1, 0.92))
+    fig.text(0.02, 0.935, f"{len(clip)} UK 4-digit occupations with ≥{MIN_JOBS_K}k jobs (policy-bound excluded), 2-year averaged endpoints. "
+             "Total paid hours = jobs × mean paid hours.\nSource: ONS ASHE Tables 14.6a, 14.9a; ONS CPIH (L522).", ha="left", va="top", color=INK2, fontsize=8)
+    fig.tight_layout(rect=(0, 0, 1, 0.91))
     path = OUT / f"quadrants_{df.attrs['name']}.png"
     fig.savefig(path, dpi=150, facecolor=SURFACE)
     plt.close(fig)
@@ -267,7 +329,7 @@ def chart_quadrants(df: pd.DataFrame, n_label: int = 6) -> Path:
 def main() -> None:
     OUT.mkdir(exist_ok=True)
     cpih = load_cpih_april()
-    cols = ["occupation", "real_cagr", "rel_cagr", "jobs_cagr", "quadrant", "nlw_flag"]
+    cols = ["occupation", "headline_rel", "pay_basis", "rel_cagr", "hours_rel_cagr", "ot_vs_all", "ot_change", "quadrant"]
     cont = continuity_check(cpih)
     cont.to_csv(OUT / "continuity_check.csv")
     print(f"Continuity across SOC change: {int(cont['passes'].sum())} of {len(cont)} shared codes pass")
@@ -282,10 +344,11 @@ def main() -> None:
         print(f"\n=== {name}: {df.attrs['label']}  ({len(df)} occupations, "
               f"all-employee real growth {df.attrs['bench']:+.2f}%/yr) ===")
         print(df["quadrant"].value_counts().to_string())
-        print("\nTop 10 vs market (excluding minimum-wage-flagged):")
-        print(df[~df["nlw_flag"]].head(10)[cols].to_string())
+        print("\nTop 10 vs market:")
+        print(df.head(10)[cols].to_string())
+        print("\nPolicy-bound (unranked):", ", ".join(df.loc[df["pay_basis"] == "policy-bound", "occupation"]))
         print("\nBottom 10 vs market:")
-        print(df.tail(10)[cols].to_string())
+        print(df.dropna(subset=["headline_rel"]).tail(10)[cols].to_string())
     print(f"\nWrote CSVs and charts to {OUT}")
 
 
