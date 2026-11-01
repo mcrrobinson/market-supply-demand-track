@@ -1,0 +1,13 @@
+service,year,price,cuts_per_hour,utilisation,takings_per_hour,net_of_chair_rent,employee_median,ratio_to_employee
+Men's haircut,2025,20.53,2.0,0.5,20.53,16.53,12.33,1.3
+Men's haircut,2025,20.53,3.0,0.5,30.8,26.8,12.33,2.2
+Men's haircut,2025,20.53,2.0,0.65,26.69,22.69,12.33,1.8
+Men's haircut,2025,20.53,3.0,0.65,40.04,36.04,12.33,2.9
+Men's haircut,2025,20.53,2.0,0.8,32.85,28.85,12.33,2.3
+Men's haircut,2025,20.53,3.0,0.8,49.28,45.28,12.33,3.7
+Women's cut and blow-dry,2025,46.36,1.0,0.5,23.18,19.18,12.33,1.6
+Women's cut and blow-dry,2025,46.36,1.5,0.5,34.77,30.77,12.33,2.5
+Women's cut and blow-dry,2025,46.36,1.0,0.65,30.14,26.14,12.33,2.1
+Women's cut and blow-dry,2025,46.36,1.5,0.65,45.21,41.21,12.33,3.3
+Women's cut and blow-dry,2025,46.36,1.0,0.8,37.09,33.09,12.33,2.7
+Women's cut and blow-dry,2025,46.36,1.5,0.8,55.64,51.64,12.33,4.2

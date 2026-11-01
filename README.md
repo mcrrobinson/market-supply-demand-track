@@ -20,6 +20,7 @@ People misreport their own jobs in surveys and forecasts. What employers pay is 
   - pay down, hours up → oversupply / easy entry
   - pay down, hours down → demand falling
 - **Companion signals from ASHE:** mean paid overtime for full-timers (employers stretching existing staff), and 75th-percentile pay (for occupations pinned near the minimum wage).
+- **Customer prices for labour-intensive services (ONS CPI price quotes):** the CPI basket records hourly rates for plumbers, electricians, carpenters, cleaners, childminders and solicitors, plus haircuts, manicures, car servicing and more. We compare them with ASHE employee pay in the same trade. This is the only signal here that reaches the self-employed.
 - **Sponsored work visas (Home Office):** Skilled Worker and Health and Care Worker grants per 1,000 employee jobs. Sponsoring costs employers a licence, a Certificate of Sponsorship and the Immigration Skills Charge (~£1,000 per worker per year), so it is costly, revealed evidence that domestic hiring at the going wage failed.
 
 Pay growth alone is *not* a shortage detector. The Migration Advisory Committee found it barely correlates with employer-reported hard-to-fill vacancies (see `reports/`). It measures scarcity the market resolved through price. Scarcity held down by policy pay-setting, monopsony or migration needs other signals (hours, overtime, visas, agency premia).
@@ -95,6 +96,25 @@ All employees: +0.72% real pay per year at the median, +0.22% at the 75th percen
   | Police | −1.70 pp | +0.13 pp | 2.1 h/week |
   | Hairdressers and barbers | policy-bound | −3.2 pp | — |
 
+### What customers pay vs what employees earn (`analysis/service_prices.py`)
+
+April CPI price quotes matched to ASHE occupations, 2011–12 → 2024–25 (UK earnings: +3.5%/yr nominal):
+
+- **Trades got relatively cheaper, a lot.** Customer hourly rates for electricians (+0.5%/yr), carpenters (+0.8%), plumbers (+1.1%) and decorators' day rates (+1.1%) grew far slower than UK earnings, and slower than employee pay in those trades (+2.5–3.4%/yr). The medians tell the same story. The customer rate per employee hour fell: an electrician's quoted rate was 3.6× the employee median in 2011–12 and 2.7× in 2024–25. That's the opposite of a shortage signal, and it agrees with ASHE, where electricians show up as "demand falling".
+  - Caveat: these are collector-recorded list rates, often rounded and sticky (plumber £50/hr for years), and real jobs are often priced per job, not per hour.
+- **Only driving lessons beat earnings** (+4.2%/yr; driving instructors are almost all self-employed, so ASHE has no wage for them). Childminders and car servicing roughly kept pace.
+- **Hair and beauty prices lagged employee wages.** Men's cuts rose +2.8%/yr (median +3.6%), women's cut and blow-dry +3.0% and manicures +2.0%. Meanwhile minimum-wage-driven employee pay in salons rose +4.2–4.7%. Salon margins were squeezed between rising wage floors and prices customers wouldn't pay. That is a plausible driver of the documented shift from employed stylists to self-employed chair-renters.
+- **2021–22 → 2024–25:** wages jumped with the inflation shock (+6.5–10%/yr in these trades) while customer prices rose only 0.6–7%. Prices were stickier than pay almost everywhere.
+
+**The barber question** (`output/barber_band.csv`): the mean April 2025 men's haircut is **£20.53**, matching the `data.md` estimate. Self-employed hourly earnings = price × cuts per hour × share of hours with a client − chair rent (£4/hr assumed):
+
+| Men's cut, £20.53 | 50% busy | 65% busy | 80% busy |
+|---|---|---|---|
+| 2 cuts/hr | £16.53 | £22.69 | £28.85 |
+| 3 cuts/hr | £26.80 | £36.04 | £45.28 |
+
+So a self-employed barber nets roughly **1.3–3.7× the £12.33 employee median**, and about 2.4× in a middle case. The `data.md` £60/hr is the 3-cuts, 100%-busy ceiling, before rent. Utilisation and chair rent are unpublished assumptions, so read this as a range.
+
 ### Sponsored migration vs pay
 
 - **2021–23 (the visa peak):** 21 of 270 SOC 2010 occupations recruited ≥10 per 1,000 jobs from abroad while their pay lagged the market. The NHS group stands out: medical practitioners (29 per 1,000 jobs, pay −1.3 pp/yr), nurses (24, −0.8), radiographers (34, −1.8) and vets (24, −1.3). The other big group is professional services and IT: accountants, management consultants, finance analysts, IT project managers and programmers. This is the pattern the research predicted: where employers could hire abroad, they didn't have to raise pay.
@@ -114,6 +134,7 @@ All employees: +0.72% real pay per year at the median, +0.22% at the 75th percen
 ```
 uv sync
 uv run python analysis/real_pay.py
+uv run python analysis/service_prices.py
 ```
 
 Writes `output/real_pay_<window>.csv` (long, soc2010, soc2020), `ranking_*.png`, `quadrants_*.png`, `visas_*.png` and `continuity_check.csv`.
@@ -123,4 +144,5 @@ Writes `output/real_pay_<window>.csv` (long, soc2010, soc2020), `ranking_*.png`,
 - `data/raw/`: ONS downloads (not committed; see `data/SOURCES.md`)
 - `analysis/real_pay.py`: load (pay, percentiles, hours, overtime) → deflate → rank → chart
 - `analysis/visas.py`: Home Office sponsored visa grants by 4-digit occupation (cached to `data/processed/`)
+- `analysis/service_prices.py`: CPI service price quotes vs ASHE pay in the same trade, plus the barber band (run after `real_pay.py`)
 - `output/`: results CSVs and charts

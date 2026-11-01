@@ -28,3 +28,12 @@ https://www.gov.uk/government/statistical-data-sets/immigration-system-statistic
   https://assets.publishing.service.gov.uk/media/69959299b33a4db7ff889d4b/occupation-soc2010-visas-datasets-mar-2024.xlsx
 
 `analysis/visas.py` aggregates these to `data/processed/visa_grants_by_soc.csv` (cache, gitignored).
+
+## CPI price quotes (ONS)
+"Consumer price inflation item indices and price quotes":
+https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/consumerpriceindicescpiandretailpricesindexrpiitemindicesandpricequotes
+
+Saved in `data/raw/cpi_quotes/` (file names prefixed with the year). April files for 2018, 2021, 2022,
+2024 and 2025; for 2011 and 2012 the yearly zips (Q2 file, filtered to April); for 2019 only the
+August file is published. 2015 and 2016 are not used. Validity is coded 3/4 up to 2024 and boolean
+from 2025. Service items used are listed in `ITEMS` in `analysis/service_prices.py`.
