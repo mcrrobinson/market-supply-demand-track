@@ -1,0 +1,14 @@
+window,code,occupation,group,pay_vs_market,hours_vs_market,visa_rate,quadrant,strain,evidence,label
+soc2010,2231,Nurses,nurses,-0.83,1.64,23.89,oversupply / easy entry,True,"23.9 skilled visas per 1,000 jobs (2021-23)",pay-suppressed
+soc2010,2232,Midwives,nurses,-1.29,0.21,7.61,oversupply / easy entry,False,"7.6 skilled visas per 1,000 jobs (2021-23)",oversupply / easy entry
+soc2010,2314,Secondary education teaching professionals,secondary teachers,-1.4,-0.67,1.23,demand falling,True,Secondary ITT averaged 82% of target 2015/16-2018/19,pay-suppressed
+soc2010,2315,Primary and nursery education teaching professionals,primary teachers,-1.53,1.14,0.26,oversupply / easy entry,False,Primary ITT averaged 104% of target 2015/16-2018/19,oversupply / easy entry
+soc2020,2231,Midwifery nurses,nurses,-0.34,-7.87,0.77,demand falling,True,internationally trained 46% of new NMC registrants FY2021/22-2024/25,pay-suppressed
+soc2020,2232,Community nurses,nurses,-1.01,-1.43,0.97,demand falling,True,internationally trained 46% of new NMC registrants FY2021/22-2024/25,pay-suppressed
+soc2020,2233,Specialist nurses,nurses,-3.49,4.91,0.76,oversupply / easy entry,True,internationally trained 46% of new NMC registrants FY2021/22-2024/25,pay-suppressed
+soc2020,2234,Nurse practitioners,nurses,-1.76,14.65,1.45,oversupply / easy entry,True,internationally trained 46% of new NMC registrants FY2021/22-2024/25,pay-suppressed
+soc2020,2235,Mental health nurses,nurses,-3.46,8.34,9.11,oversupply / easy entry,True,internationally trained 46% of new NMC registrants FY2021/22-2024/25,pay-suppressed
+soc2020,2236,Children's nurses,nurses,-1.95,7.46,1.83,oversupply / easy entry,True,internationally trained 46% of new NMC registrants FY2021/22-2024/25,pay-suppressed
+soc2020,2237,Other nursing professionals,nurses,-1.79,0.64,1.41,oversupply / easy entry,True,internationally trained 46% of new NMC registrants FY2021/22-2024/25,pay-suppressed
+soc2020,2313,Secondary education teaching professionals,secondary teachers,-2.04,-5.3,0.4,demand falling,True,Secondary ITT averaged 61% of target 2021/22-2024/25; physics 21%,pay-suppressed
+soc2020,2314,Primary education teaching professionals,primary teachers,-1.23,-6.14,0.07,demand falling,False,Primary ITT averaged 101% of target 2021/22-2024/25,demand falling

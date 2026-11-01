@@ -37,3 +37,26 @@ Saved in `data/raw/cpi_quotes/` (file names prefixed with the year). April files
 2024 and 2025; for 2011 and 2012 the yearly zips (Q2 file, filtered to April); for 2019 only the
 August file is published. 2015 and 2016 are not used. Validity is coded 3/4 up to 2024 and boolean
 from 2025. Service items used are listed in `ITEMS` in `analysis/service_prices.py`.
+
+## Teacher supply (DfE, Explore Education Statistics)
+Initial Teacher Training Census, "Download all data" (England):
+https://explore-education-statistics.service.gov.uk/find-statistics/initial-teacher-training-census
+Saved in `data/raw/dfe/itt/data/`. Uses `table2_amended.csv`: rows with `breakdown_topic` = Target,
+`inclusion_status` = Original give the target (`trainee_number`) and % of target
+(`trainee_percentage`) by subject, 2015/16 - 2025/26.
+
+School Workforce in England, "Download all data":
+https://explore-education-statistics.service.gov.uk/find-statistics/school-workforce-in-england
+Saved in `data/raw/dfe/swf/data/` (school-level files deleted, ~950MB left). Uses
+`vacancies_number_rate_nat_reg_la_2010_2025.csv` (national, total state-funded, all grades) and
+`workforce_qual_leavers_2010_2024_national.csv` (all breakdowns = Total).
+
+Scripted requests to the EES API returned 404s; the zip links were taken from each release's
+download page in a browser.
+
+## NMC register data tables (March 2026)
+https://www.nmc.org.uk/globalassets/sitedocuments/data-reports/2026/nmc-register-march-2026-uk-data-tables.xlsx
+Saved as `data/raw/nmc/nmc_register_mar2026_uk.xlsx` (needs a browser User-Agent to download).
+Half-yearly from April 2020: register by type, first-time joiners and leavers, and joiners/leavers
+by country of training (the UK sub-total row; international = total - UK). Summed to financial
+years ending March.

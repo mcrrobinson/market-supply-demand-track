@@ -122,10 +122,25 @@ So a self-employed barber nets roughly **1.3–3.7× the £12.33 employee median
 - **2025:** after the 2024–25 rule changes, skilled-route grants fell from ~140k a year to ~45k, and only 2 occupations are flagged (researchers and social science professionals). So the visa channel's capacity to stand in for pay has largely been switched off. If those shortages are real, the next few years of ASHE should show pay or hours responding.
 - **Long window:** accountants, chemical scientists and social science professionals are flagged in both snapshots.
 
+### Public sector: shortage in quantities, not pay (`analysis/public_sector.py`)
+
+Nurses and teachers sit at the bottom of the pay ranking, with headcount growing, so the quadrant chart calls them "oversupply". Administrative counts of what people actually did say the opposite:
+
+- **Teacher training missed target almost every year.** Secondary recruitment averaged 82% of the DfE target in 2015/16–2018/19 and 61% in 2021/22–2024/25, bottoming at 48% in 2023/24. Physics averaged 21%. Primary stayed near or above 100%. The 2025/26 rebound (secondary 89%, physics 78%) mostly comes from targets being cut (the physics target halved, 2,820 → 1,410), not from more recruits.
+- **Teacher vacancies rose more than fivefold.** Advertised vacancies went from 0.1% of teachers in 2010/11 to 0.6% in 2023/24, and eased to 0.35% by 2025/26. Leaver rates were 9–10.6% a year before COVID, 8.5% in 2024/25.
+- **Nursing grew on imports.** Internationally trained nurses were 48–49% of new NMC registrants in FY2021/22–2023/24, against 29% in 2020/21. As visa rules tightened the share fell to 26% in 2025/26, while total joiners dropped from 60k to 42k. UK-trained net growth was only 1.6k–8.3k a year on a register of ~850k.
+
+`output/public_sector_flags.csv` relabels an occupation **pay-suppressed** when its pay lags the market and one of these quantity tests shows strain: ITT recruitment below target on average over the window; nurses at ≥10 visas per 1,000 jobs (2021–23); or internationally trained nurses ≥25% of new registrants. Results:
+
+- **Relabelled:** nurses (both frames), all seven SOC 2020 nursing groups, and secondary teachers (both frames).
+- **Kept as they were:** primary teachers (recruitment met target) and SOC 2010 midwives (7.6 visas per 1,000 jobs).
+
+So in these occupations, falling relative pay with rising headcount is pay restraint covered by imports and unfilled training places, not a surplus of workers. Caveats: the DfE data is England only, the NMC data is UK-wide and covers nurses, midwives and nursing associates together, and NMC flows only start in 2020.
+
 ### Shorter windows
 
 - **Low pay rose fastest, and policy drove most of it.** In 2011–19 most of the top 15 were minimum-wage-flagged (bar staff, waiters, cleaners, retail). Leave those out and the strongest unflagged signals are mostly "supply leaving": pay up, headcount down (chemical process operatives, skilled trades n.e.c., postal workers, assemblers).
-- **Professional public-sector and education roles lagged most:** special needs teachers, librarians, careers advisers, and in 2021–25 mental health and specialist nurses, head teachers and HE lecturers. Headcount mostly *grew* while real pay fell. That points to pay set by policy, not to oversupply. This signal is weak wherever the state is the main employer.
+- **Professional public-sector and education roles lagged most:** special needs teachers, librarians, careers advisers, and in 2021–25 mental health and specialist nurses, head teachers and HE lecturers. Headcount mostly *grew* while real pay fell. That points to pay set by policy, not to oversupply. This signal is weak wherever the state is the main employer (see the public-sector section above).
 - **2021–25 is short and post-COVID**, and it includes the 2022 inflation spike. Treat it as indicative only.
 - **The `data.md` check:** employed hairdressers and barbers have a 2025 median of about **£12.33/hr**, far below the £60/hr in `data.md`. That gap is the utilisation and gross-takings problem in action (and most barbers are self-employed, so ASHE misses them).
 
@@ -135,9 +150,10 @@ So a self-employed barber nets roughly **1.3–3.7× the £12.33 employee median
 uv sync
 uv run python analysis/real_pay.py
 uv run python analysis/service_prices.py
+uv run python analysis/public_sector.py
 ```
 
-Writes `output/real_pay_<window>.csv` (long, soc2010, soc2020), `ranking_*.png`, `quadrants_*.png`, `visas_*.png` and `continuity_check.csv`.
+Writes `output/real_pay_<window>.csv` (long, soc2010, soc2020), `ranking_*.png`, `quadrants_*.png`, `visas_*.png` and `continuity_check.csv`, plus `service_prices*`, `barber_band.csv` and `public_sector_{panel,flags}.csv` / `public_sector.png`.
 
 ## Layout
 
@@ -145,4 +161,5 @@ Writes `output/real_pay_<window>.csv` (long, soc2010, soc2020), `ranking_*.png`,
 - `analysis/real_pay.py`: load (pay, percentiles, hours, overtime) → deflate → rank → chart
 - `analysis/visas.py`: Home Office sponsored visa grants by 4-digit occupation (cached to `data/processed/`)
 - `analysis/service_prices.py`: CPI service price quotes vs ASHE pay in the same trade, plus the barber band (run after `real_pay.py`)
+- `analysis/public_sector.py`: DfE teacher training, vacancy and leaver data and NMC register flows; relabels lagging-pay public-sector occupations as pay-suppressed (run after `real_pay.py`)
 - `output/`: results CSVs and charts

@@ -1,0 +1,342 @@
+series,group,year,value
+itt_pct_of_target,Chemistry,2016.0,94.0
+itt_pct_of_target,Chemistry,2017.0,96.0
+itt_pct_of_target,Chemistry,2018.0,82.0
+itt_pct_of_target,Chemistry,2019.0,80.0
+itt_pct_of_target,Chemistry,2020.0,67.0
+itt_pct_of_target,Chemistry,2021.0,74.0
+itt_pct_of_target,Chemistry,2022.0,98.0
+itt_pct_of_target,Chemistry,2023.0,83.0
+itt_pct_of_target,Chemistry,2024.0,63.0
+itt_pct_of_target,Chemistry,2025.0,61.0
+itt_pct_of_target,Chemistry,2026.0,120.0
+itt_pct_of_target,Computing,2016.0,70.0
+itt_pct_of_target,Computing,2017.0,67.0
+itt_pct_of_target,Computing,2018.0,62.0
+itt_pct_of_target,Computing,2019.0,75.0
+itt_pct_of_target,Computing,2020.0,75.0
+itt_pct_of_target,Computing,2021.0,95.0
+itt_pct_of_target,Computing,2022.0,65.0
+itt_pct_of_target,Computing,2023.0,29.0
+itt_pct_of_target,Computing,2024.0,35.0
+itt_pct_of_target,Computing,2025.0,37.0
+itt_pct_of_target,Computing,2026.0,81.0
+itt_pct_of_target,English,2016.0,105.0
+itt_pct_of_target,English,2017.0,96.0
+itt_pct_of_target,English,2018.0,88.0
+itt_pct_of_target,English,2019.0,111.0
+itt_pct_of_target,English,2020.0,109.0
+itt_pct_of_target,English,2021.0,121.0
+itt_pct_of_target,English,2022.0,112.0
+itt_pct_of_target,English,2023.0,82.0
+itt_pct_of_target,English,2024.0,72.0
+itt_pct_of_target,English,2025.0,99.0
+itt_pct_of_target,English,2026.0,107.0
+itt_pct_of_target,Mathematics,2016.0,95.0
+itt_pct_of_target,Mathematics,2017.0,82.0
+itt_pct_of_target,Mathematics,2018.0,77.0
+itt_pct_of_target,Mathematics,2019.0,70.0
+itt_pct_of_target,Mathematics,2020.0,65.0
+itt_pct_of_target,Mathematics,2021.0,83.0
+itt_pct_of_target,Mathematics,2022.0,90.0
+itt_pct_of_target,Mathematics,2023.0,88.0
+itt_pct_of_target,Mathematics,2024.0,61.0
+itt_pct_of_target,Mathematics,2025.0,70.0
+itt_pct_of_target,Mathematics,2026.0,114.0
+itt_pct_of_target,Physics,2016.0,70.0
+itt_pct_of_target,Physics,2017.0,79.0
+itt_pct_of_target,Physics,2018.0,66.0
+itt_pct_of_target,Physics,2019.0,47.0
+itt_pct_of_target,Physics,2020.0,41.0
+itt_pct_of_target,Physics,2021.0,38.0
+itt_pct_of_target,Physics,2022.0,21.0
+itt_pct_of_target,Physics,2023.0,16.0
+itt_pct_of_target,Physics,2024.0,17.0
+itt_pct_of_target,Physics,2025.0,30.0
+itt_pct_of_target,Physics,2026.0,78.0
+itt_pct_of_target,Primary,2016.0,112.0
+itt_pct_of_target,Primary,2017.0,98.0
+itt_pct_of_target,Primary,2018.0,103.0
+itt_pct_of_target,Primary,2019.0,103.0
+itt_pct_of_target,Primary,2020.0,93.0
+itt_pct_of_target,Primary,2021.0,123.0
+itt_pct_of_target,Primary,2022.0,130.0
+itt_pct_of_target,Primary,2023.0,91.0
+itt_pct_of_target,Primary,2024.0,94.0
+itt_pct_of_target,Primary,2025.0,90.0
+itt_pct_of_target,Primary,2026.0,128.0
+itt_pct_of_target,Secondary,2016.0,82.0
+itt_pct_of_target,Secondary,2017.0,87.0
+itt_pct_of_target,Secondary,2018.0,78.0
+itt_pct_of_target,Secondary,2019.0,83.0
+itt_pct_of_target,Secondary,2020.0,83.0
+itt_pct_of_target,Secondary,2021.0,101.0
+itt_pct_of_target,Secondary,2022.0,78.0
+itt_pct_of_target,Secondary,2023.0,57.0
+itt_pct_of_target,Secondary,2024.0,48.0
+itt_pct_of_target,Secondary,2025.0,61.0
+itt_pct_of_target,Secondary,2026.0,89.0
+itt_recruits,Chemistry,2016.0,990.0
+itt_recruits,Chemistry,2017.0,1011.0
+itt_recruits,Chemistry,2018.0,863.0
+itt_recruits,Chemistry,2019.0,842.0
+itt_recruits,Chemistry,2020.0,772.0
+itt_recruits,Chemistry,2021.0,847.0
+itt_recruits,Chemistry,2022.0,1058.0
+itt_recruits,Chemistry,2023.0,735.0
+itt_recruits,Chemistry,2024.0,753.0
+itt_recruits,Chemistry,2025.0,744.0
+itt_recruits,Chemistry,2026.0,876.0
+itt_recruits,Computing,2016.0,506.0
+itt_recruits,Computing,2017.0,484.0
+itt_recruits,Computing,2018.0,448.0
+itt_recruits,Computing,2019.0,542.0
+itt_recruits,Computing,2020.0,473.0
+itt_recruits,Computing,2021.0,590.0
+itt_recruits,Computing,2022.0,546.0
+itt_recruits,Computing,2023.0,332.0
+itt_recruits,Computing,2024.0,410.0
+itt_recruits,Computing,2025.0,492.0
+itt_recruits,Computing,2026.0,725.0
+itt_recruits,English,2016.0,2366.0
+itt_recruits,English,2017.0,2163.0
+itt_recruits,English,2018.0,2135.0
+itt_recruits,English,2019.0,2839.0
+itt_recruits,English,2020.0,2893.0
+itt_recruits,English,2021.0,3078.0
+itt_recruits,English,2022.0,2218.0
+itt_recruits,English,2023.0,1722.0
+itt_recruits,English,2024.0,2185.0
+itt_recruits,English,2025.0,2267.0
+itt_recruits,English,2026.0,2086.0
+itt_recruits,Mathematics,2016.0,2452.0
+itt_recruits,Mathematics,2017.0,2544.0
+itt_recruits,Mathematics,2018.0,2389.0
+itt_recruits,Mathematics,2019.0,2181.0
+itt_recruits,Mathematics,2020.0,2173.0
+itt_recruits,Mathematics,2021.0,2745.0
+itt_recruits,Mathematics,2022.0,2520.0
+itt_recruits,Mathematics,2023.0,1795.0
+itt_recruits,Mathematics,2024.0,1806.0
+itt_recruits,Mathematics,2025.0,2146.0
+itt_recruits,Mathematics,2026.0,2622.0
+itt_recruits,Physics,2016.0,738.0
+itt_recruits,Physics,2017.0,833.0
+itt_recruits,Physics,2018.0,696.0
+itt_recruits,Physics,2019.0,573.0
+itt_recruits,Physics,2020.0,519.0
+itt_recruits,Physics,2021.0,508.0
+itt_recruits,Physics,2022.0,531.0
+itt_recruits,Physics,2023.0,418.0
+itt_recruits,Physics,2024.0,479.0
+itt_recruits,Physics,2025.0,675.0
+itt_recruits,Physics,2026.0,1100.0
+itt_recruits,Primary,2016.0,12594.0
+itt_recruits,Primary,2017.0,11259.0
+itt_recruits,Primary,2018.0,12485.0
+itt_recruits,Primary,2019.0,12929.0
+itt_recruits,Primary,2020.0,12093.0
+itt_recruits,Primary,2021.0,14104.0
+itt_recruits,Primary,2022.0,14040.0
+itt_recruits,Primary,2023.0,10606.0
+itt_recruits,Primary,2024.0,8629.0
+itt_recruits,Primary,2025.0,8460.0
+itt_recruits,Primary,2026.0,9792.0
+itt_recruits,Secondary,2016.0,15204.0
+itt_recruits,Secondary,2017.0,15389.0
+itt_recruits,Secondary,2018.0,14606.0
+itt_recruits,Secondary,2019.0,16329.0
+itt_recruits,Secondary,2020.0,16672.0
+itt_recruits,Secondary,2021.0,19680.0
+itt_recruits,Secondary,2022.0,15779.0
+itt_recruits,Secondary,2023.0,11939.0
+itt_recruits,Secondary,2024.0,12653.0
+itt_recruits,Secondary,2025.0,14613.0
+itt_recruits,Secondary,2026.0,17150.0
+itt_target,Chemistry,2016.0,1053.0
+itt_target,Chemistry,2017.0,1053.0
+itt_target,Chemistry,2018.0,1053.0
+itt_target,Chemistry,2019.0,1053.0
+itt_target,Chemistry,2020.0,1152.0
+itt_target,Chemistry,2021.0,1144.0
+itt_target,Chemistry,2022.0,1080.0
+itt_target,Chemistry,2023.0,885.0
+itt_target,Chemistry,2024.0,1195.0
+itt_target,Chemistry,2025.0,1220.0
+itt_target,Chemistry,2026.0,730.0
+itt_target,Computing,2016.0,723.0
+itt_target,Computing,2017.0,723.0
+itt_target,Computing,2018.0,723.0
+itt_target,Computing,2019.0,723.0
+itt_target,Computing,2020.0,631.0
+itt_target,Computing,2021.0,621.0
+itt_target,Computing,2022.0,840.0
+itt_target,Computing,2023.0,1145.0
+itt_target,Computing,2024.0,1170.0
+itt_target,Computing,2025.0,1330.0
+itt_target,Computing,2026.0,895.0
+itt_target,English,2016.0,2253.0
+itt_target,English,2017.0,2253.0
+itt_target,English,2018.0,2426.0
+itt_target,English,2019.0,2558.0
+itt_target,English,2020.0,2654.0
+itt_target,English,2021.0,2544.0
+itt_target,English,2022.0,1980.0
+itt_target,English,2023.0,2100.0
+itt_target,English,2024.0,3035.0
+itt_target,English,2025.0,2290.0
+itt_target,English,2026.0,1950.0
+itt_target,Mathematics,2016.0,2581.0
+itt_target,Mathematics,2017.0,3102.0
+itt_target,Mathematics,2018.0,3102.0
+itt_target,Mathematics,2019.0,3116.0
+itt_target,Mathematics,2020.0,3343.0
+itt_target,Mathematics,2021.0,3307.0
+itt_target,Mathematics,2022.0,2800.0
+itt_target,Mathematics,2023.0,2040.0
+itt_target,Mathematics,2024.0,2960.0
+itt_target,Mathematics,2025.0,3065.0
+itt_target,Mathematics,2026.0,2300.0
+itt_target,Physics,2016.0,1055.0
+itt_target,Physics,2017.0,1055.0
+itt_target,Physics,2018.0,1055.0
+itt_target,Physics,2019.0,1219.0
+itt_target,Physics,2020.0,1265.0
+itt_target,Physics,2021.0,1336.0
+itt_target,Physics,2022.0,2530.0
+itt_target,Physics,2023.0,2610.0
+itt_target,Physics,2024.0,2820.0
+itt_target,Physics,2025.0,2250.0
+itt_target,Physics,2026.0,1410.0
+itt_target,Primary,2016.0,11245.0
+itt_target,Primary,2017.0,11489.0
+itt_target,Primary,2018.0,12121.0
+itt_target,Primary,2019.0,12552.0
+itt_target,Primary,2020.0,13003.0
+itt_target,Primary,2021.0,11467.0
+itt_target,Primary,2022.0,10800.0
+itt_target,Primary,2023.0,11655.0
+itt_target,Primary,2024.0,9180.0
+itt_target,Primary,2025.0,9400.0
+itt_target,Primary,2026.0,7650.0
+itt_target,Secondary,2016.0,18541.0
+itt_target,Secondary,2017.0,17688.0
+itt_target,Secondary,2018.0,18726.0
+itt_target,Secondary,2019.0,19674.0
+itt_target,Secondary,2020.0,20087.0
+itt_target,Secondary,2021.0,19485.0
+itt_target,Secondary,2022.0,20230.0
+itt_target,Secondary,2023.0,20945.0
+itt_target,Secondary,2024.0,26360.0
+itt_target,Secondary,2025.0,23955.0
+itt_target,Secondary,2026.0,19270.0
+nmc_intl_share_of_joiners,NMC register,2021.0,0.2885907984702747
+nmc_intl_share_of_joiners,NMC register,2022.0,0.4833402146985962
+nmc_intl_share_of_joiners,NMC register,2023.0,0.4801026957637997
+nmc_intl_share_of_joiners,NMC register,2024.0,0.4938740811121668
+nmc_intl_share_of_joiners,NMC register,2025.0,0.3912138246929002
+nmc_intl_share_of_joiners,NMC register,2026.0,0.2638534495209668
+nmc_joiners,NMC register,2021.0,34516.0
+nmc_joiners,NMC register,2022.0,48440.0
+nmc_joiners,NMC register,2023.0,52193.0
+nmc_joiners,NMC register,2024.0,59991.0
+nmc_joiners,NMC register,2025.0,52833.0
+nmc_joiners,NMC register,2026.0,41542.0
+nmc_joiners_uk,NMC register,2021.0,24555.0
+nmc_joiners_uk,NMC register,2022.0,25027.0
+nmc_joiners_uk,NMC register,2023.0,27135.0
+nmc_joiners_uk,NMC register,2024.0,30363.0
+nmc_joiners_uk,NMC register,2025.0,32164.0
+nmc_joiners_uk,NMC register,2026.0,30581.0
+nmc_leaver_rate,NMC register,2021.0,0.033515644960971286
+nmc_leaver_rate,NMC register,2022.0,0.03654104323102527
+nmc_leaver_rate,NMC register,2023.0,0.034373236802566265
+nmc_leaver_rate,NMC register,2024.0,0.033330590572809404
+nmc_leaver_rate,NMC register,2025.0,0.03421080066111675
+nmc_leaver_rate,NMC register,2026.0,0.035557962289802805
+nmc_leavers,NMC register,2021.0,24530.0
+nmc_leavers,NMC register,2022.0,27709.0
+nmc_leavers,NMC register,2023.0,27110.0
+nmc_leavers,NMC register,2024.0,27545.0
+nmc_leavers,NMC register,2025.0,29206.0
+nmc_leavers,NMC register,2026.0,30862.0
+nmc_leavers_uk,NMC register,2021.0,20919.0
+nmc_leavers_uk,NMC register,2022.0,23468.0
+nmc_leavers_uk,NMC register,2023.0,23349.0
+nmc_leavers_uk,NMC register,2024.0,23560.0
+nmc_leavers_uk,NMC register,2025.0,23910.0
+nmc_leavers_uk,NMC register,2026.0,25618.0
+nmc_register_march,NMC register,2021.0,731897.0
+nmc_register_march,NMC register,2022.0,758298.0
+nmc_register_march,NMC register,2023.0,788695.0
+nmc_register_march,NMC register,2024.0,826418.0
+nmc_register_march,NMC register,2025.0,853707.0
+nmc_register_march,NMC register,2026.0,867935.0
+nmc_uk_trained_net,NMC register,2021.0,3636.0
+nmc_uk_trained_net,NMC register,2022.0,1559.0
+nmc_uk_trained_net,NMC register,2023.0,3786.0
+nmc_uk_trained_net,NMC register,2024.0,6803.0
+nmc_uk_trained_net,NMC register,2025.0,8254.0
+nmc_uk_trained_net,NMC register,2026.0,4963.0
+teacher_leaver_rate,All state-funded,2011.0,10.0
+teacher_leaver_rate,All state-funded,2012.0,9.3
+teacher_leaver_rate,All state-funded,2013.0,9.9
+teacher_leaver_rate,All state-funded,2014.0,10.3
+teacher_leaver_rate,All state-funded,2015.0,10.6
+teacher_leaver_rate,All state-funded,2016.0,10.4
+teacher_leaver_rate,All state-funded,2017.0,10.6
+teacher_leaver_rate,All state-funded,2018.0,9.8
+teacher_leaver_rate,All state-funded,2019.0,9.4
+teacher_leaver_rate,All state-funded,2020.0,7.2
+teacher_leaver_rate,All state-funded,2021.0,7.9
+teacher_leaver_rate,All state-funded,2022.0,9.5
+teacher_leaver_rate,All state-funded,2023.0,9.3
+teacher_leaver_rate,All state-funded,2024.0,9.0
+teacher_leaver_rate,All state-funded,2025.0,8.5
+teacher_leavers_fte,All state-funded,2011.0,42583.0
+teacher_leavers_fte,All state-funded,2012.0,39728.0
+teacher_leavers_fte,All state-funded,2013.0,42715.0
+teacher_leavers_fte,All state-funded,2014.0,44917.0
+teacher_leavers_fte,All state-funded,2015.0,46989.0
+teacher_leavers_fte,All state-funded,2016.0,46095.0
+teacher_leavers_fte,All state-funded,2017.0,46728.0
+teacher_leavers_fte,All state-funded,2018.0,43114.0
+teacher_leavers_fte,All state-funded,2019.0,41149.0
+teacher_leavers_fte,All state-funded,2020.0,31850.0
+teacher_leavers_fte,All state-funded,2021.0,35454.0
+teacher_leavers_fte,All state-funded,2022.0,42977.0
+teacher_leavers_fte,All state-funded,2023.0,42478.0
+teacher_leavers_fte,All state-funded,2024.0,40691.0
+teacher_leavers_fte,All state-funded,2025.0,38632.0
+teacher_temp_filled_rate,All state-funded,2011.0,0.48
+teacher_temp_filled_rate,All state-funded,2012.0,0.4
+teacher_temp_filled_rate,All state-funded,2013.0,0.51
+teacher_temp_filled_rate,All state-funded,2014.0,0.61
+teacher_temp_filled_rate,All state-funded,2015.0,0.8
+teacher_temp_filled_rate,All state-funded,2016.0,0.73
+teacher_temp_filled_rate,All state-funded,2017.0,0.84
+teacher_temp_filled_rate,All state-funded,2018.0,0.8
+teacher_temp_filled_rate,All state-funded,2019.0,0.72
+teacher_temp_filled_rate,All state-funded,2020.0,0.62
+teacher_temp_filled_rate,All state-funded,2021.0,0.46
+teacher_temp_filled_rate,All state-funded,2022.0,0.49
+teacher_temp_filled_rate,All state-funded,2023.0,0.71
+teacher_temp_filled_rate,All state-funded,2024.0,0.78
+teacher_temp_filled_rate,All state-funded,2025.0,0.57
+teacher_temp_filled_rate,All state-funded,2026.0,0.39
+teacher_vacancy_rate,All state-funded,2011.0,0.11
+teacher_vacancy_rate,All state-funded,2012.0,0.1
+teacher_vacancy_rate,All state-funded,2013.0,0.12
+teacher_vacancy_rate,All state-funded,2014.0,0.2
+teacher_vacancy_rate,All state-funded,2015.0,0.2
+teacher_vacancy_rate,All state-funded,2016.0,0.19
+teacher_vacancy_rate,All state-funded,2017.0,0.25
+teacher_vacancy_rate,All state-funded,2018.0,0.25
+teacher_vacancy_rate,All state-funded,2019.0,0.26
+teacher_vacancy_rate,All state-funded,2020.0,0.25
+teacher_vacancy_rate,All state-funded,2021.0,0.24
+teacher_vacancy_rate,All state-funded,2022.0,0.34
+teacher_vacancy_rate,All state-funded,2023.0,0.5
+teacher_vacancy_rate,All state-funded,2024.0,0.6
+teacher_vacancy_rate,All state-funded,2025.0,0.47
+teacher_vacancy_rate,All state-funded,2026.0,0.35
