@@ -1,271 +1,271 @@
-code,occupation,jobs_k_2011_12,median_2011_12,real_2011_12,real_p75_2011_12,total_hours_2011_12,ot_ft_2011_12,jobs_k_2018_19,median_2018_19,real_2018_19,real_p75_2018_19,total_hours_2018_19,ot_ft_2018_19,real_cagr,rel_cagr,rel_cagr_p75,nlw_flag,p75_above_nlw,pay_basis,headline_rel,jobs_cagr,hours_rel_cagr,jobs_rel_cagr,ot_change,ot_vs_all,quadrant,qty
-8114,Chemical and related process operatives,31.5,9.6,13.97,19.29,1288.7,2.8,23.5,13.22,17.08,,938.25,,2.92,2.46,,False,,median,2.46,-4.1,-5.74,-5.39,,,supply leaving,-5.74
-7112,Retail cashiers and check-out operators,124.0,6.88,10.01,10.87,2883.7,,130.5,8.77,11.33,12.42,2779.65,,1.79,1.34,1.77,True,2.06,p75,1.77,0.73,-1.83,-0.55,,,supply leaving,-1.83
-9244,School midday and crossing patrol occupations,120.0,6.9,10.04,10.97,1039.0,,100.5,8.86,11.45,12.37,863.95,,1.89,1.44,1.58,True,2.01,p75,1.58,-2.5,-3.91,-3.79,,,supply leaving,-3.91
-5449,Other skilled trades n.e.c.,19.0,9.75,14.18,,752.6,2.5,15.5,12.6,16.28,,582.8,,2.0,1.54,,False,,median,1.54,-2.87,-4.9,-4.15,,,supply leaving,-4.9
-2429,"Business, research and administrative professionals n.e.c.",68.0,17.34,25.23,32.63,2452.15,,52.0,22.12,28.58,34.35,1835.6,,1.8,1.34,0.59,False,23.99,median,1.34,-3.76,-5.36,-5.05,,,supply leaving,-5.36
-7115,Vehicle and parts salespersons and advisers,14.0,8.18,11.91,,581.7,,15.0,10.37,13.4,,638.25,,1.7,1.25,,False,,median,1.25,0.99,0.03,-0.3,,,demand growing,0.03
-9279,Other elementary services occupations n.e.c.,15.0,6.79,9.89,11.43,429.0,,14.5,8.43,10.89,12.39,383.55,,1.39,0.93,1.01,True,2.03,p75,1.01,-0.48,-2.9,-1.77,,,supply leaving,-2.9
-9211,"Postal workers, mail sorters, messengers and couriers",163.0,9.82,14.29,16.35,5710.95,3.3,151.5,12.24,15.82,18.23,5392.15,2.3,1.47,1.01,1.42,False,7.87,median,1.01,-1.04,-2.13,-2.33,-1.0,1.35,supply leaving,-2.13
-8131,Assemblers (electrical and electronic products),17.0,8.36,12.17,14.43,683.9,2.55,13.0,10.37,13.4,15.73,531.5,,1.38,0.93,1.09,False,5.36,median,0.93,-3.76,-4.85,-5.05,,,supply leaving,-4.85
-2135,"IT business analysts, architects and systems designers",92.5,19.84,28.88,37.81,3441.75,0.8,115.0,24.56,31.74,41.06,4283.4,,1.36,0.91,1.04,False,30.7,median,0.91,3.16,1.87,1.87,,,demand growing,1.87
-6215,Rail travel assistants,23.0,13.72,19.96,23.75,884.4,4.5,23.5,16.96,21.91,25.42,908.25,3.5,1.34,0.89,0.83,False,15.05,median,0.89,0.31,-0.93,-0.98,-1.0,2.55,supply leaving,-0.93
-5434,Chefs,159.5,7.64,11.12,13.88,6006.3,0.6,248.5,9.44,12.2,14.56,9368.7,0.5,1.34,0.88,0.55,False,4.2,median,0.88,6.54,5.25,5.25,-0.1,-0.45,demand growing,5.25
-6147,Care escorts,13.5,7.4,10.78,12.01,259.75,,10.5,8.99,11.61,12.87,210.0,,1.07,0.62,0.84,True,2.5,p75,0.84,-3.53,-4.3,-4.81,,,supply leaving,-4.3
-5330,Construction and building trades supervisors,42.5,12.98,18.9,22.79,1846.8,3.8,39.5,15.99,20.67,24.21,1698.7,3.15,1.28,0.83,0.72,False,13.84,median,0.83,-1.04,-2.5,-2.33,-0.65,2.2,supply leaving,-2.5
-8222,Fork-lift truck drivers,23.0,8.38,12.2,14.32,978.65,3.3,29.5,10.22,13.21,15.88,1249.7,2.95,1.14,0.69,1.34,False,5.52,median,0.69,3.62,2.25,2.33,-0.35,2.0,demand growing,2.25
-8111,"Food, drink and tobacco process operatives",146.5,7.56,11.0,13.58,5877.25,2.95,143.0,9.21,11.9,14.43,5590.7,2.4,1.13,0.67,0.73,False,4.06,median,0.67,-0.34,-2.02,-1.63,-0.55,1.45,supply leaving,-2.02
-8214,Taxi and cab drivers and chauffeurs,15.0,7.44,10.83,,474.7,,15.0,9.06,11.71,,442.6,,1.12,0.67,,False,,median,0.67,0.0,-2.3,-1.29,,,supply leaving,-2.3
-6146,Senior care workers,43.5,7.96,11.58,14.69,1613.1,2.4,69.0,9.68,12.51,14.7,2454.0,2.05,1.11,0.66,-0.14,False,4.33,median,0.66,6.81,4.87,5.53,-0.35,1.1,demand growing,4.87
-2123,Electrical engineers,20.0,20.0,29.12,34.5,773.25,,22.0,24.3,31.41,38.98,835.9,,1.09,0.64,1.61,False,28.62,median,0.64,1.37,-0.19,0.08,,,supply leaving,-0.19
-9219,Elementary administration occupations n.e.c.,60.0,6.64,9.66,11.74,1662.9,,31.0,8.5,10.98,12.39,893.2,,1.85,1.4,0.62,True,2.03,p75,0.62,-9.0,-9.8,-10.29,,,supply leaving,-9.8
-6131,Veterinary nurses,11.0,8.83,12.86,14.92,383.35,,12.0,10.71,13.84,15.83,405.6,,1.06,0.6,0.7,False,5.47,median,0.6,1.25,-0.5,-0.04,,,supply leaving,-0.5
-9134,"Packers, bottlers, canners and fillers",97.5,7.17,10.44,12.7,3748.75,2.4,90.0,8.84,11.42,13.36,3446.9,2.0,1.3,0.84,0.59,True,3.0,p75,0.59,-1.14,-2.5,-2.42,-0.4,1.05,supply leaving,-2.5
-6122,Childminders and related occupations,18.0,8.22,11.97,14.86,531.75,,25.5,9.94,12.85,15.55,735.9,,1.02,0.57,0.5,False,5.19,median,0.57,5.1,3.44,3.81,,,demand growing,3.44
-5431,Butchers,28.0,7.98,11.61,13.36,1085.0,,31.5,9.64,12.45,14.43,1248.55,,1.01,0.55,0.96,False,4.07,median,0.55,1.7,0.72,0.41,,,demand growing,0.72
-6211,Sports and leisure assistants,70.0,7.44,10.83,12.96,1792.4,1.5,67.0,8.98,11.61,13.17,1474.8,,1.0,0.55,0.08,False,2.81,median,0.55,-0.62,-4.06,-1.91,,,supply leaving,-4.06
-8211,Large goods vehicle drivers,170.5,9.66,14.06,16.61,8150.25,5.65,215.0,11.66,15.07,17.45,10396.15,5.1,1.0,0.54,0.56,False,7.09,median,0.54,3.37,2.23,2.08,-0.55,4.15,demand growing,2.23
-2419,Legal professionals n.e.c.,35.5,32.28,46.99,,1247.9,,46.5,38.97,50.36,,1585.65,,1.0,0.54,,False,,median,0.54,3.93,2.17,2.64,,,demand growing,2.17
-7130,Sales supervisors,118.5,8.28,12.05,15.15,4313.55,1.05,84.0,9.98,12.89,16.13,3115.35,0.75,0.96,0.51,0.75,False,5.77,median,0.51,-4.8,-5.85,-6.08,-0.3,-0.2,supply leaving,-5.85
-4112,National government administrative occupations,213.0,10.15,14.78,17.52,7294.25,0.4,131.5,12.21,15.78,19.13,4779.05,1.1,0.94,0.49,1.12,False,8.77,median,0.49,-6.66,-7.17,-7.94,0.7,0.15,supply leaving,-7.17
-2127,Production and process engineers,37.5,16.87,24.55,30.49,1470.25,,48.0,20.27,26.2,30.88,1833.4,,0.93,0.48,0.03,False,20.52,median,0.48,3.59,1.9,2.3,,,demand growing,1.9
-8229,Mobile machine drivers and operatives n.e.c.,39.5,10.0,14.56,17.45,1852.4,6.35,42.0,11.98,15.48,18.72,1904.7,4.7,0.88,0.43,0.86,False,8.36,median,0.43,0.88,-0.91,-0.41,-1.65,3.75,supply leaving,-0.91
-5223,Metal working production and maintenance fitters,292.5,11.9,17.32,22.03,12285.25,3.35,309.5,14.24,18.4,23.55,13014.8,3.3,0.87,0.41,0.81,False,13.19,median,0.41,0.81,-0.48,-0.48,-0.05,2.35,supply leaving,-0.48
-1225,Leisure and sports managers,40.0,11.74,17.1,,1492.6,,39.5,14.04,18.14,,1457.7,,0.84,0.39,,False,,median,0.39,-0.18,-1.65,-1.47,,,supply leaving,-1.65
-3542,Business sales executives,227.5,12.5,18.18,25.66,8169.7,0.2,250.0,14.92,19.27,26.83,9275.0,0.3,0.84,0.38,0.49,False,16.47,median,0.38,1.36,0.52,0.07,0.1,-0.65,demand growing,0.52
-6126,Educational support assistants,128.5,8.04,11.7,13.94,3231.4,,159.0,9.59,12.38,13.97,4078.0,,0.81,0.36,-0.12,False,3.6,median,0.36,3.09,2.07,1.8,,,demand growing,2.07
-7219,Customer service occupations n.e.c.,349.5,8.34,12.15,14.84,10797.0,0.8,388.5,9.94,12.85,15.59,12019.4,0.75,0.81,0.36,0.56,False,5.22,median,0.36,1.52,0.24,0.24,-0.05,-0.2,demand growing,0.24
-6219,Leisure and travel service occupations n.e.c.,18.0,8.36,12.18,,370.65,,16.5,9.96,12.88,15.51,311.4,,0.8,0.35,,False,5.15,median,0.35,-1.24,-3.77,-2.52,,,supply leaving,-3.77
-9139,Elementary process plant occupations n.e.c.,113.5,8.03,11.69,14.87,4534.5,2.6,118.0,9.57,12.36,15.17,4726.4,2.55,0.8,0.34,0.14,False,4.81,median,0.34,0.56,-0.71,-0.73,-0.05,1.6,supply leaving,-0.71
-5423,Print finishing and binding workers,18.5,8.89,12.94,,699.65,,13.5,10.58,13.67,15.5,517.9,,0.78,0.33,,False,5.14,median,0.33,-4.4,-5.51,-5.69,,,supply leaving,-5.51
-6231,Housekeepers and related occupations,43.5,7.42,10.79,12.62,1192.0,,39.5,8.82,11.39,13.15,1105.85,,0.77,0.32,0.44,False,2.79,median,0.32,-1.37,-2.37,-2.66,,,supply leaving,-2.37
-5315,Carpenters and joiners,83.5,10.72,15.6,17.95,3452.9,2.15,78.5,12.74,16.46,18.68,3238.0,2.1,0.77,0.32,0.42,False,8.31,median,0.32,-0.88,-2.22,-2.16,-0.05,1.15,supply leaving,-2.22
-4159,Other administrative occupations n.e.c.,846.0,9.14,13.31,16.41,24914.4,0.4,1059.0,10.85,14.02,18.53,29972.0,0.55,0.75,0.3,1.61,False,8.17,median,0.3,3.26,1.37,1.97,0.15,-0.4,demand growing,1.37
-2121,Civil engineers,41.0,17.04,24.8,32.86,1621.4,1.75,46.0,20.2,26.1,32.46,1789.0,,0.73,0.28,-0.32,False,22.1,median,0.28,1.66,0.11,0.37,,,demand growing,0.11
-9119,Fishing and other elementary agriculture occupations n.e.c.,18.5,7.31,10.64,12.57,660.1,2.35,18.0,8.82,11.41,12.94,648.0,,1.0,0.54,0.27,True,2.58,p75,0.27,-0.39,-1.57,-1.68,,,supply leaving,-1.57
-6144,Houseparents and residential wardens,24.5,9.91,14.43,17.59,798.35,,15.5,11.74,15.16,17.72,519.95,,0.71,0.26,-0.04,False,7.36,median,0.26,-6.33,-7.25,-7.62,,,supply leaving,-7.25
-8149,Construction operatives n.e.c.,95.5,9.16,13.34,16.89,3653.8,3.15,101.0,10.84,14.01,17.1,3873.25,2.2,0.71,0.25,0.03,False,6.74,median,0.25,0.8,-0.47,-0.48,-0.95,1.25,supply leaving,-0.47
-6145,Care workers and home carers,664.0,7.88,11.46,14.09,19521.6,1.55,731.0,9.32,12.04,14.28,22003.1,1.7,0.7,0.25,0.04,False,3.92,median,0.25,1.38,0.42,0.1,0.15,0.75,demand growing,0.42
-9260,Elementary storage occupations,461.0,8.06,11.73,14.16,17863.45,2.15,525.0,9.52,12.31,14.67,20389.75,2.05,0.69,0.23,0.37,False,4.31,median,0.23,1.87,0.6,0.59,-0.1,1.1,demand growing,0.6
-3561,Public services associate professionals,121.0,14.34,20.88,25.17,4265.25,,88.0,16.94,21.9,25.42,3216.1,,0.69,0.23,-0.0,False,15.06,median,0.23,-4.45,-5.26,-5.73,,,supply leaving,-5.26
-2433,Quantity surveyors,26.5,18.05,26.28,34.44,1025.85,,37.5,21.32,27.56,34.21,1446.75,,0.68,0.23,-0.24,False,23.85,median,0.23,5.09,3.73,3.8,,,demand growing,3.73
-3533,Insurance underwriters,26.0,15.44,22.47,,893.1,,23.0,18.2,23.52,,793.3,,0.66,0.2,,False,,median,0.2,-1.74,-2.99,-3.02,,,supply leaving,-2.99
-6240,Cleaning and housekeeping managers and supervisors,41.0,7.93,11.55,14.47,1262.8,,48.5,9.32,12.05,14.02,1511.05,,0.61,0.16,-0.6,False,3.66,median,0.16,2.43,1.29,1.14,,,demand growing,1.29
-8213,Bus and coach drivers,113.5,9.86,14.35,16.75,4715.85,3.6,127.5,11.58,14.97,17.62,5189.25,3.65,0.61,0.15,0.58,False,7.26,median,0.15,1.68,0.07,0.39,0.05,2.7,demand growing,0.07
-8113,Textile process operatives,12.5,8.42,12.26,,486.9,,10.0,9.9,12.79,,384.0,,0.6,0.15,,False,,median,0.15,-3.14,-4.64,-4.42,,,supply leaving,-4.64
-5432,Bakers and flour confectioners,28.5,8.16,11.88,13.83,1081.75,,19.0,9.59,12.39,13.5,701.1,,0.6,0.15,-0.49,False,3.14,median,0.15,-5.63,-7.32,-6.91,,,supply leaving,-7.32
-8212,Van drivers,287.0,8.0,11.65,14.56,11365.2,3.35,308.5,9.4,12.14,14.81,11942.75,2.8,0.59,0.13,0.1,False,4.45,median,0.13,1.04,-0.6,-0.25,-0.55,1.85,supply leaving,-0.6
-5249,Electrical and electronic trades n.e.c.,116.5,12.83,18.68,22.91,4759.15,2.75,123.5,15.02,19.42,23.32,5088.2,2.6,0.56,0.1,0.11,False,12.96,median,0.1,0.84,-0.35,-0.45,-0.15,1.65,supply leaving,-0.35
-1190,Managers and directors in retail and wholesale,337.5,11.06,16.1,22.58,12876.15,0.5,335.5,12.94,16.72,23.23,12764.35,0.55,0.54,0.09,0.26,False,12.86,median,0.09,-0.08,-1.43,-1.37,0.05,-0.4,supply leaving,-1.43
-5213,Sheet metal workers,12.0,10.45,15.22,,512.85,3.85,10.5,12.22,15.79,,433.6,,0.52,0.07,,False,,median,0.07,-1.89,-3.68,-3.18,,,supply leaving,-3.68
-5113,Gardeners and landscape gardeners,49.5,8.68,12.64,14.79,1767.4,1.15,40.5,10.14,13.1,15.23,1415.3,,0.51,0.05,0.27,False,4.87,median,0.05,-2.83,-4.43,-4.11,,,supply leaving,-4.43
-8135,"Tyre, exhaust and windscreen fitters",15.5,7.94,11.56,,665.1,,19.0,9.26,11.97,14.22,789.45,,0.5,0.05,,False,3.86,median,0.05,2.95,1.17,1.66,,,demand growing,1.17
-4121,Credit controllers,29.0,10.22,14.88,17.76,977.1,,26.5,11.91,15.39,17.29,890.45,,0.49,0.03,-0.54,False,6.92,median,0.03,-1.28,-2.63,-2.57,,,supply leaving,-2.63
-9111,Farm workers,37.5,7.61,11.08,12.4,1513.35,6.25,34.5,8.85,11.43,13.12,1332.6,4.6,0.45,-0.0,0.66,False,2.76,median,-0.0,-1.18,-3.11,-2.47,-1.65,3.65,demand falling,-3.11
-1139,Functional managers and directors n.e.c.,59.5,22.66,32.99,,2064.35,,67.0,26.34,34.04,47.63,2251.4,,0.45,-0.01,,False,37.27,median,-0.01,1.71,-0.06,0.42,,,demand falling,-0.06
-2136,Programmers and software development professionals,154.0,18.78,27.33,34.01,5759.2,0.5,240.0,21.81,28.19,35.5,8821.8,0.2,0.44,-0.01,0.47,False,25.14,median,-0.01,6.54,4.97,5.26,-0.3,-0.75,oversupply / easy entry,4.97
-1122,Production managers and directors in construction,98.5,17.82,25.93,34.66,3841.0,0.7,110.0,20.68,26.72,35.66,4366.8,,0.43,-0.03,0.26,False,25.3,median,-0.03,1.59,0.54,0.3,,,oversupply / easy entry,0.54
-2129,Engineering professionals n.e.c.,130.0,17.68,25.72,32.48,4966.0,1.1,172.0,20.48,26.47,33.78,6545.85,0.95,0.41,-0.04,0.41,False,23.42,median,-0.04,4.08,2.72,2.79,-0.15,0.0,oversupply / easy entry,2.72
-7114,Pharmacy and other dispensing assistants,50.5,7.48,10.9,12.3,1459.3,,49.0,8.68,11.21,11.83,1393.1,,0.4,-0.05,-0.7,False,1.47,median,-0.05,-0.43,-1.97,-1.72,,,demand falling,-1.97
-6125,Teaching assistants,325.0,8.33,12.13,14.52,8059.7,0.4,329.0,9.64,12.46,14.39,8586.5,0.3,0.38,-0.07,-0.28,False,4.02,median,-0.07,0.17,-0.4,-1.11,-0.1,-0.65,demand falling,-0.4
-8139,Assemblers and routine operatives n.e.c.,100.5,8.5,12.36,15.44,3933.7,2.45,114.5,9.82,12.69,15.59,4491.15,2.15,0.37,-0.08,-0.01,False,5.23,median,-0.08,1.88,0.6,0.59,-0.3,1.2,oversupply / easy entry,0.6
-5323,Painters and decorators,30.5,10.13,14.75,17.3,1234.1,,23.0,11.71,15.14,16.79,915.5,,0.37,-0.08,-0.57,False,6.43,median,-0.08,-3.95,-5.48,-5.24,,,demand falling,-5.48
-6212,Travel agents,38.0,8.43,12.28,15.7,1237.2,,28.5,9.75,12.59,16.14,927.9,,0.36,-0.09,0.25,False,5.78,median,-0.09,-4.03,-5.33,-5.31,,,demand falling,-5.33
-5436,Catering and bar managers,68.5,8.64,12.59,15.82,2514.25,,54.5,9.98,12.9,14.75,1912.95,,0.36,-0.1,-1.14,False,4.39,median,-0.1,-3.21,-5.14,-4.5,,,demand falling,-5.14
-8133,Routine inspectors and testers,43.0,10.52,15.31,20.64,1700.65,2.45,55.5,12.13,15.68,19.78,2152.65,1.75,0.34,-0.11,-0.75,False,9.42,median,-0.11,3.71,2.12,2.43,-0.7,0.8,oversupply / easy entry,2.12
-9241,Security guards and related occupations,134.5,8.35,12.15,15.56,5642.2,1.55,112.5,9.62,12.44,15.34,4418.1,1.3,0.34,-0.12,-0.35,False,4.98,median,-0.12,-2.52,-4.74,-3.81,-0.25,0.35,demand falling,-4.74
-8141,"Scaffolders, stagers and riggers",15.5,13.1,19.08,22.68,673.35,4.25,18.5,15.1,19.53,24.31,823.1,4.5,0.33,-0.12,0.85,False,13.94,median,-0.12,2.56,1.6,1.27,0.25,3.55,oversupply / easy entry,1.6
-5114,Groundsmen and greenkeepers,39.5,8.36,12.17,14.39,1491.1,1.25,44.0,9.62,12.44,14.21,1658.4,1.1,0.31,-0.15,-0.33,False,3.84,median,-0.15,1.55,0.22,0.27,-0.15,0.15,oversupply / easy entry,0.22
-4129,Financial administrative occupations n.e.c.,125.0,9.58,13.95,17.8,3880.95,0.8,119.5,11.01,14.23,17.47,3825.1,0.5,0.29,-0.17,-0.41,False,7.11,median,-0.17,-0.64,-1.52,-1.93,-0.3,-0.45,demand falling,-1.52
-2424,Business and financial project management professionals,192.0,21.47,31.26,42.61,6979.35,,259.5,24.66,31.87,42.23,9500.85,,0.28,-0.18,-0.28,False,31.87,median,-0.18,4.4,3.2,3.11,,,oversupply / easy entry,3.2
-5221,Metal machining setters and setter-operators,59.5,11.08,16.13,19.03,2519.6,4.5,52.5,12.72,16.43,19.23,2199.6,3.6,0.27,-0.19,0.01,False,8.87,median,-0.19,-1.77,-3.23,-3.06,-0.9,2.65,demand falling,-3.23
-4212,Legal secretaries,28.5,9.77,14.23,17.12,887.15,,26.0,11.22,14.49,17.3,820.3,,0.27,-0.19,0.0,False,6.94,median,-0.19,-1.3,-2.42,-2.59,,,demand falling,-2.42
-8125,Metal working machine operatives,26.0,8.98,13.08,17.07,1092.7,4.35,20.0,10.3,13.32,16.31,819.05,3.4,0.26,-0.19,-0.8,False,5.94,median,-0.19,-3.68,-5.34,-4.97,-0.95,2.45,demand falling,-5.34
-3443,Fitness instructors,22.0,8.98,13.08,,498.8,,31.0,10.3,13.31,,591.7,,0.25,-0.21,,False,,median,-0.21,5.02,1.16,3.73,,,oversupply / easy entry,1.16
-1131,Financial managers and directors,243.5,27.34,39.8,59.93,8508.05,,322.0,31.33,40.48,59.72,11237.8,,0.24,-0.21,-0.2,False,49.36,median,-0.21,4.07,2.75,2.79,,,oversupply / easy entry,2.75
-2212,Psychologists,24.5,20.86,30.37,40.36,789.95,,29.0,23.91,30.89,37.73,919.2,,0.24,-0.21,-1.11,False,27.36,median,-0.21,2.44,0.88,1.15,,,oversupply / easy entry,0.88
-4216,Receptionists,226.0,7.96,11.58,13.3,6407.55,0.5,262.0,9.11,11.78,13.43,7375.35,0.55,0.24,-0.21,-0.0,False,3.07,median,-0.21,2.13,0.72,0.85,0.05,-0.4,oversupply / easy entry,0.72
-5231,"Vehicle technicians, mechanics and electricians",104.5,10.76,15.66,18.75,4347.05,2.25,131.5,12.32,15.92,18.97,5574.25,2.5,0.24,-0.21,0.02,False,8.61,median,-0.21,3.34,2.31,2.05,0.25,1.55,oversupply / easy entry,2.31
-1223,Restaurant and catering establishment managers and proprietors,44.0,9.48,13.81,17.23,1724.8,,57.0,10.86,14.04,17.06,2250.3,,0.24,-0.21,-0.29,False,6.7,median,-0.21,3.77,2.56,2.48,,,oversupply / easy entry,2.56
-1136,Information technology and telecommunications directors,29.0,32.14,46.77,61.5,1039.6,,33.5,36.76,47.52,,1224.5,,0.23,-0.22,,False,,median,-0.22,2.08,1.06,0.8,,,oversupply / easy entry,1.06
-2142,Environment professionals,34.5,15.72,22.88,27.63,1262.7,,33.0,17.99,23.25,,1213.4,,0.23,-0.23,,False,,median,-0.23,-0.63,-1.88,-1.92,,,demand falling,-1.88
-6232,Caretakers,74.0,8.77,12.77,14.85,2297.6,1.55,70.0,10.02,12.95,15.02,2201.65,1.25,0.21,-0.25,0.01,False,4.65,median,-0.25,-0.79,-1.92,-2.08,-0.3,0.3,demand falling,-1.92
-4217,Typists and related keyboard occupations,35.0,8.78,12.78,15.28,1089.3,,20.0,10.02,12.96,14.66,652.2,,0.2,-0.26,-0.74,False,4.29,median,-0.26,-7.68,-8.37,-8.97,,,demand falling,-8.37
-5312,Bricklayers and masons,18.5,11.14,16.22,18.04,740.2,,17.5,12.73,16.44,18.55,692.7,,0.19,-0.26,0.25,False,8.19,median,-0.26,-0.79,-2.25,-2.08,,,demand falling,-2.25
-8116,Plastics process operatives,14.0,8.87,12.92,16.1,585.05,,12.5,10.12,13.08,,521.6,,0.18,-0.27,,False,,median,-0.27,-1.61,-2.93,-2.89,,,demand falling,-2.93
-3417,"Photographers, audio-visual and broadcasting equipment operators",21.0,11.56,16.82,,771.75,,20.0,13.16,17.0,,699.5,,0.15,-0.3,,False,,median,-0.3,-0.69,-2.7,-1.98,,,demand falling,-2.7
-5250,"Skilled metal, electrical and electronic trades supervisors",57.5,14.1,20.53,25.83,2433.65,3.2,41.0,16.04,20.73,24.1,1708.7,2.75,0.14,-0.31,-1.13,False,13.74,median,-0.31,-4.72,-6.24,-6.0,-0.45,1.8,demand falling,-6.24
-3545,Sales accounts and business development managers,403.5,19.61,28.54,38.66,14991.9,0.1,581.5,22.3,28.82,39.7,21661.25,0.15,0.14,-0.32,0.23,False,29.34,median,-0.32,5.36,4.09,4.07,0.05,-0.8,oversupply / easy entry,4.09
-5232,Vehicle body builders and repairers,21.5,10.44,15.19,17.47,884.0,,22.0,11.87,15.34,17.5,910.9,,0.13,-0.32,-0.13,False,7.13,median,-0.32,0.33,-0.88,-0.96,,,demand falling,-0.88
-7122,"Debt, rent and other cash collectors",20.5,8.56,12.47,14.91,723.4,,14.5,9.74,12.58,14.24,524.3,,0.13,-0.33,-0.81,False,3.88,median,-0.33,-4.83,-5.8,-6.11,,,demand falling,-5.8
-2462,Quality assurance and regulatory professionals,55.0,19.35,28.18,36.77,2024.6,,87.0,21.99,28.42,36.68,3170.4,,0.12,-0.33,-0.18,False,26.32,median,-0.33,6.77,5.31,5.48,,,oversupply / easy entry,5.31
-4123,Bank and post office clerks,165.0,10.09,14.69,18.11,5081.6,0.5,85.5,11.46,14.81,17.49,2676.15,,0.12,-0.33,-0.64,False,7.13,median,-0.33,-8.96,-10.06,-10.25,,,demand falling,-10.06
-8137,Sewing machinists,17.0,7.24,10.54,12.64,593.3,,20.5,8.64,11.17,12.47,704.15,,0.83,0.38,-0.34,True,2.11,p75,-0.34,2.71,1.17,1.42,,,oversupply / easy entry,1.17
-6121,Nursery nurses and assistants,149.0,7.0,10.2,13.56,4224.0,0.25,187.5,8.66,11.19,13.37,5522.25,0.45,1.33,0.88,-0.35,True,3.0,p75,-0.35,3.34,2.59,2.05,0.2,-0.5,oversupply / easy entry,2.59
-3422,"Product, clothing and related designers",26.5,12.9,18.79,25.85,971.4,,36.0,14.64,18.91,,1287.25,,0.09,-0.36,,False,,median,-0.36,4.47,2.8,3.19,,,oversupply / easy entry,2.8
-3234,Housing officers,43.0,12.79,18.62,22.2,1462.6,,42.0,14.5,18.73,21.44,1432.5,,0.09,-0.37,-0.65,False,11.07,median,-0.37,-0.34,-1.61,-1.62,,,demand falling,-1.61
-5215,Welding trades,46.0,10.5,15.28,18.41,2025.2,5.2,48.0,11.89,15.37,17.78,2093.2,4.45,0.08,-0.37,-0.64,False,7.42,median,-0.37,0.61,-0.84,-0.68,-0.75,3.5,demand falling,-0.84
-6139,Animal care services occupations n.e.c.,22.0,7.34,10.68,13.36,700.95,,28.5,8.82,11.4,13.15,870.45,,0.93,0.48,-0.38,True,2.79,p75,-0.38,3.77,1.83,2.48,,,oversupply / easy entry,1.83
-5442,Furniture makers and other craft woodworkers,12.0,9.07,13.2,,492.6,,10.5,10.26,13.26,,435.6,,0.07,-0.39,,False,,median,-0.39,-1.89,-3.05,-3.18,,,demand falling,-3.05
-5241,Electricians and electrical fitters,120.5,13.05,19.0,22.01,5031.05,3.2,139.5,14.77,19.09,22.11,5844.15,2.75,0.07,-0.39,-0.08,False,11.75,median,-0.39,2.11,0.85,0.83,-0.45,1.8,oversupply / easy entry,0.85
-3535,Taxation experts,17.5,22.22,32.35,,593.25,,16.5,25.15,32.49,,572.6,0.0,0.06,-0.39,,False,,median,-0.39,-0.84,-1.81,-2.12,,-0.95,demand falling,-1.81
-7113,Telephone salespersons,32.0,8.73,12.7,15.2,1062.2,,18.0,9.87,12.75,14.97,615.0,,0.06,-0.39,-0.36,False,4.61,median,-0.39,-7.89,-8.82,-9.18,,,demand falling,-8.82
-8132,Assemblers (vehicles and metal goods),46.0,13.22,19.24,22.85,1881.4,3.3,40.5,14.93,19.31,24.31,1641.75,2.8,0.05,-0.4,0.74,False,13.95,median,-0.4,-1.8,-3.24,-3.09,-0.5,1.85,demand falling,-3.24
-6148,"Undertakers, mortuary and crematorium assistants",13.0,9.84,14.32,16.84,414.4,,15.0,11.12,14.36,16.41,504.75,,0.05,-0.41,-0.51,False,6.05,median,-0.41,2.07,1.55,0.78,,,oversupply / easy entry,1.55
-5313,"Roofers, roof tilers and slaters",12.5,10.4,15.14,17.61,507.45,,15.0,11.75,15.19,18.22,582.8,,0.04,-0.41,0.34,False,7.85,median,-0.41,2.64,0.69,1.35,,,oversupply / easy entry,0.69
-6123,Playworkers,41.5,7.22,10.51,12.77,756.0,,41.5,8.74,11.29,12.52,633.85,,1.03,0.58,-0.42,True,2.16,p75,-0.42,0.0,-3.79,-1.29,,,demand falling,-3.79
-2442,Social workers,95.5,16.52,24.06,27.0,3141.95,,112.5,18.65,24.1,27.41,3774.25,,0.03,-0.43,0.07,False,17.05,median,-0.43,2.37,1.35,1.08,,,oversupply / easy entry,1.35
-5435,Cooks,67.5,7.4,10.78,12.65,1923.6,,62.0,8.7,11.25,12.4,1732.9,,0.61,0.16,-0.43,True,2.04,p75,-0.43,-1.21,-2.79,-2.49,,,demand falling,-2.79
-2318,Education advisers and school inspectors,19.0,18.74,27.28,,618.95,,17.0,21.14,27.33,,549.6,,0.02,-0.43,,False,,median,-0.43,-1.58,-2.99,-2.86,,,demand falling,-2.99
-1133,Purchasing managers and directors,42.5,21.46,31.25,41.66,1583.0,,67.0,24.21,31.29,41.12,2506.0,,0.02,-0.43,-0.33,False,30.75,median,-0.43,6.72,5.47,5.43,,,oversupply / easy entry,5.47
-2311,Higher education teaching professionals,163.5,23.52,34.24,42.45,4708.75,,164.5,26.49,34.24,42.8,5002.15,,-0.0,-0.45,-0.03,False,32.43,median,-0.45,0.09,-0.44,-1.2,,,demand falling,-0.44
-4122,"Book-keepers, payroll managers and wages clerks",272.0,11.0,16.02,21.32,8527.05,0.2,291.0,12.4,16.02,20.62,9064.65,0.3,-0.0,-0.46,-0.62,False,10.26,median,-0.46,0.97,-0.43,-0.32,0.1,-0.65,demand falling,-0.43
-2126,Design and development engineers,69.0,18.4,26.79,33.64,2625.55,0.8,87.0,20.71,26.76,32.84,3228.3,0.55,-0.01,-0.46,-0.49,False,22.48,median,-0.46,3.37,1.69,2.08,-0.25,-0.4,oversupply / easy entry,1.69
-2426,Business and related research professionals,77.0,16.13,23.48,27.53,2671.9,,100.5,18.14,23.44,27.38,3426.75,,-0.02,-0.48,-0.23,False,17.02,median,-0.48,3.88,2.31,2.59,,,oversupply / easy entry,2.31
-2461,Quality control and planning engineers,31.0,16.56,24.12,28.39,1173.3,,43.0,18.62,24.07,28.9,1627.3,,-0.03,-0.48,0.1,False,18.54,median,-0.48,4.79,3.48,3.5,,,oversupply / easy entry,3.48
-1242,"Residential, day and domiciliary  care managers and proprietors",53.5,14.57,21.2,26.08,1948.95,,54.0,16.38,21.16,25.87,2024.8,,-0.03,-0.48,-0.26,False,15.51,median,-0.48,0.13,-0.76,-1.15,,,demand falling,-0.76
-2463,Environmental health professionals,11.0,17.0,24.75,,387.7,,11.0,19.11,24.7,,387.2,,-0.03,-0.49,,False,,median,-0.49,0.0,-1.33,-1.29,,,demand falling,-1.33
-4131,Records clerks and assistants,141.0,9.73,14.16,17.16,4511.2,0.55,133.0,10.94,14.13,16.9,4375.9,0.45,-0.04,-0.49,-0.37,False,6.53,median,-0.49,-0.83,-1.74,-2.12,-0.1,-0.5,demand falling,-1.74
-5245,IT engineers,14.0,13.22,19.25,,524.85,,14.5,14.85,19.19,,533.35,,-0.04,-0.5,,False,,median,-0.5,0.5,-1.08,-0.78,,,demand falling,-1.08
-6143,Dental nurses,37.5,8.98,13.08,15.5,1168.25,,43.5,10.09,13.04,15.16,1326.75,,-0.05,-0.5,-0.47,False,4.8,median,-0.5,2.14,0.53,0.86,,,oversupply / easy entry,0.53
-3531,"Estimators, valuers and assessors",48.0,13.4,19.5,26.67,1718.4,,48.0,15.04,19.44,24.71,1759.2,,-0.05,-0.5,-1.23,False,14.34,median,-0.5,0.0,-0.97,-1.29,,,demand falling,-0.97
-7129,Sales related occupations n.e.c.,27.0,8.93,13.0,17.65,889.0,,26.0,10.02,12.96,15.88,843.7,,-0.05,-0.51,-1.64,False,5.52,median,-0.51,-0.54,-2.05,-1.82,,,demand falling,-2.05
-3131,IT operations technicians,99.0,13.76,20.04,26.1,3554.1,0.75,119.0,15.44,19.95,26.13,4343.3,0.6,-0.07,-0.52,-0.13,False,15.76,median,-0.52,2.66,1.6,1.38,-0.15,-0.35,oversupply / easy entry,1.6
-3313,Fire service officers (watch manager and below),65.0,14.15,20.6,24.21,2343.9,1.0,53.5,15.86,20.49,24.09,2010.1,1.5,-0.07,-0.53,-0.22,False,13.72,median,-0.53,-2.74,-3.48,-4.03,0.5,0.55,demand falling,-3.48
-3412,"Authors, writers and translators",16.5,13.74,20.0,,508.1,,17.5,15.4,19.9,,569.75,,-0.08,-0.53,,False,,median,-0.53,0.84,0.34,-0.44,,,oversupply / easy entry,0.34
-8121,Paper and wood machine operatives,23.0,8.75,12.74,16.07,950.8,2.85,16.5,9.8,12.66,,672.5,,-0.09,-0.54,,False,,median,-0.54,-4.63,-6.14,-5.92,,,demand falling,-6.14
-4135,Library clerks and assistants,32.5,8.96,13.05,15.01,779.85,,24.0,10.04,12.97,14.65,568.6,,-0.09,-0.54,-0.49,False,4.29,median,-0.54,-4.24,-5.72,-5.53,,,demand falling,-5.72
-6141,Nursing auxiliaries and assistants,378.0,9.43,13.72,16.45,11491.2,1.3,389.0,10.54,13.62,16.05,12154.25,1.5,-0.11,-0.56,-0.49,False,5.69,median,-0.56,0.41,-0.5,-0.88,0.2,0.55,demand falling,-0.5
-2133,IT specialist managers,158.5,21.62,31.48,41.92,5904.15,0.4,167.0,24.16,31.22,40.86,6204.8,0.45,-0.12,-0.57,-0.51,False,30.5,median,-0.57,0.75,-0.6,-0.54,0.05,-0.5,demand falling,-0.6
-2431,Architects,30.5,18.54,26.99,,1100.6,,39.0,20.71,26.76,33.02,1426.0,,-0.12,-0.58,,False,22.66,median,-0.58,3.57,2.46,2.29,,,oversupply / easy entry,2.46
-1132,Marketing and sales directors,144.5,32.53,47.34,65.1,5325.45,,206.5,36.32,46.93,64.49,7515.1,,-0.12,-0.58,-0.28,False,54.13,median,-0.58,5.23,3.73,3.95,,,oversupply / easy entry,3.73
-3544,Estate agents and auctioneers,19.0,10.34,15.06,,640.3,,29.5,11.55,14.93,,945.5,,-0.13,-0.58,,False,,median,-0.58,6.49,4.42,5.2,,,oversupply / easy entry,4.42
-3537,Financial and accounting technicians,35.5,19.45,28.33,39.26,1244.5,,32.5,21.7,28.04,,1096.7,,-0.15,-0.6,,False,,median,-0.6,-1.25,-3.1,-2.54,,,demand falling,-3.1
-2473,Advertising accounts managers and creative directors,20.0,18.54,27.0,,701.0,,27.0,20.68,26.72,,953.1,,-0.15,-0.6,,False,,median,-0.6,4.38,3.18,3.09,,,oversupply / easy entry,3.18
-4113,Local government administrative occupations,133.0,11.31,16.47,19.77,4311.6,0.6,66.0,12.61,16.3,19.62,2141.7,,-0.15,-0.6,-0.26,False,9.25,median,-0.6,-9.53,-10.82,-10.81,,,demand falling,-10.82
-4161,Office managers,157.0,13.7,19.94,26.2,5526.0,0.35,188.0,15.27,19.73,25.65,6663.35,0.4,-0.15,-0.61,-0.45,False,15.29,median,-0.61,2.61,1.4,1.32,0.05,-0.55,oversupply / easy entry,1.4
-5314,Plumbers and heating and ventilating engineers,61.5,12.98,18.9,22.23,2454.3,1.9,57.5,14.46,18.69,21.47,2314.15,1.55,-0.16,-0.61,-0.65,False,11.1,median,-0.61,-0.96,-2.14,-2.24,-0.35,0.6,demand falling,-2.14
-4114,Officers of non-governmental organisations,12.5,11.82,17.21,,345.25,,10.0,13.16,17.0,,260.0,,-0.17,-0.63,,False,,median,-0.63,-3.14,-5.28,-4.42,,,demand falling,-5.28
-7211,Call and contact centre occupations,49.5,8.41,12.25,14.56,1637.9,,45.0,9.36,12.1,14.51,1493.2,,-0.17,-0.63,-0.2,False,4.15,median,-0.63,-1.35,-2.62,-2.64,,,demand falling,-2.62
-7125,Merchandisers and window dressers,18.0,8.43,12.27,,514.8,,19.0,9.38,12.12,,563.3,,-0.18,-0.63,,False,,median,-0.63,0.78,-0.01,-0.51,,,demand falling,-0.01
-4151,Sales administrators,61.0,9.66,14.06,17.21,2135.0,,73.5,10.74,13.87,16.54,2535.85,,-0.19,-0.65,-0.71,False,6.18,median,-0.65,2.7,1.18,1.41,,,oversupply / easy entry,1.18
-8142,Road construction operatives,17.5,10.74,15.63,18.5,774.2,5.0,22.0,11.92,15.41,18.32,1018.6,4.45,-0.2,-0.66,-0.29,False,7.96,median,-0.66,3.32,2.69,2.04,-0.55,3.5,oversupply / easy entry,2.69
-9242,Parking and civil enforcement occupations,16.0,8.94,13.0,15.75,592.8,,11.5,9.9,12.79,14.64,385.6,,-0.23,-0.69,-1.19,False,4.27,median,-0.69,-4.61,-7.27,-5.89,,,demand falling,-7.27
-9120,Elementary construction occupations,70.5,8.88,12.92,15.57,2925.15,2.45,79.5,9.84,12.71,15.36,3234.0,2.05,-0.23,-0.69,-0.34,False,5.0,median,-0.69,1.73,0.14,0.44,-0.4,1.1,oversupply / easy entry,0.14
-3116,"Planning, process and production technicians",33.0,13.06,19.01,23.71,1282.05,1.55,37.5,14.46,18.69,23.23,1447.95,,-0.25,-0.7,-0.44,False,12.86,median,-0.7,1.84,0.45,0.56,,,oversupply / easy entry,0.45
-2150,Research and development managers,40.5,22.24,32.39,40.75,1474.25,,59.0,24.64,31.84,38.91,2131.45,,-0.25,-0.7,-0.81,False,28.54,median,-0.7,5.52,4.1,4.24,,,oversupply / easy entry,4.1
-4215,Personal assistants and other secretaries,241.5,10.97,15.97,20.88,7015.4,0.2,218.5,12.14,15.7,20.56,5953.3,0.25,-0.25,-0.7,-0.37,False,10.19,median,-0.7,-1.42,-3.63,-2.71,0.05,-0.7,demand falling,-3.63
-3119,"Science, engineering and production technicians n.e.c.",131.5,11.64,16.94,22.03,4970.7,1.75,150.5,12.88,16.64,20.97,5838.1,1.85,-0.25,-0.7,-0.85,False,10.6,median,-0.7,1.95,1.02,0.66,0.1,0.9,oversupply / easy entry,1.02
-1121,Production managers and directors in manufacturing,406.0,20.24,29.47,43.17,15304.0,0.55,562.0,22.32,28.85,44.31,20427.9,0.55,-0.3,-0.75,0.23,False,33.95,median,-0.75,4.75,2.9,3.47,0.0,-0.4,oversupply / easy entry,2.9
-4133,Stock control clerks and assistants,69.5,9.5,13.84,17.3,2568.15,1.25,76.5,10.48,13.54,16.36,2764.6,1.1,-0.31,-0.76,-0.94,False,6.0,median,-0.76,1.38,-0.25,0.09,-0.15,0.15,demand falling,-0.25
-3217,Pharmaceutical technicians,13.0,10.32,15.02,,438.75,,21.5,11.37,14.69,,726.9,,-0.31,-0.76,,False,,median,-0.76,7.45,6.17,6.17,,,oversupply / easy entry,6.17
-9132,Industrial cleaning process occupations,15.0,7.72,11.24,13.07,540.0,,20.0,8.5,10.99,12.51,664.8,2.45,-0.32,-0.77,-0.76,False,2.15,median,-0.77,4.2,1.71,2.91,,1.5,oversupply / easy entry,1.71
-1115,Chief executives and senior officials,70.0,41.04,59.72,90.69,2522.5,,91.5,45.18,58.41,84.59,3178.95,,-0.32,-0.77,-1.14,False,74.22,median,-0.77,3.9,2.05,2.61,,,oversupply / easy entry,2.05
-3122,Draughtspersons,32.0,13.44,19.57,23.91,1200.0,,34.0,14.77,19.09,22.56,1317.5,,-0.36,-0.81,-0.97,False,12.19,median,-0.81,0.87,0.04,-0.42,,,oversupply / easy entry,0.04
-2219,Health professionals n.e.c.,22.5,16.76,24.41,28.86,728.8,,39.5,18.42,23.8,28.27,1310.25,,-0.36,-0.81,-0.45,False,17.9,median,-0.81,8.37,7.43,7.09,,,oversupply / easy entry,7.43
-4134,Transport and distribution clerks and assistants,53.0,10.58,15.41,19.01,2016.65,1.65,59.5,11.62,15.02,18.38,2296.65,1.35,-0.36,-0.81,-0.63,False,8.01,median,-0.81,1.67,0.57,0.38,-0.3,0.4,oversupply / easy entry,0.57
-2231,Nurses,746.0,16.07,23.39,27.15,23534.95,0.9,913.0,17.63,22.78,26.97,28835.2,0.85,-0.37,-0.83,-0.24,False,16.61,median,-0.83,2.93,1.64,1.64,-0.05,-0.1,oversupply / easy entry,1.64
-3563,Vocational and industrial trainers and instructors,112.0,13.5,19.64,25.1,3812.9,,122.0,14.79,19.11,23.64,4179.25,,-0.39,-0.84,-1.0,False,13.28,median,-0.84,1.23,0.01,-0.06,,,oversupply / easy entry,0.01
-2119,Natural and social science professionals n.e.c.,53.5,17.97,26.16,31.51,1906.05,,48.5,19.68,25.43,30.93,1745.95,,-0.4,-0.86,-0.42,False,20.56,median,-0.86,-1.39,-2.55,-2.68,,,demand falling,-2.55
-9235,Refuse and salvage occupations,27.5,8.9,12.95,15.08,1086.8,2.1,19.5,9.74,12.58,13.96,762.65,1.95,-0.41,-0.87,-1.24,False,3.6,median,-0.87,-4.79,-6.24,-6.08,-0.15,1.0,demand falling,-6.24
-4124,Finance officers,21.0,12.48,18.17,22.03,691.2,,22.0,13.65,17.64,20.56,703.05,,-0.42,-0.87,-1.13,False,10.19,median,-0.87,0.67,-1.07,-0.62,,,demand falling,-1.07
-2471,"Journalists, newspaper and periodical editors",53.5,16.62,24.19,32.7,1851.4,,45.0,18.16,23.48,30.9,1574.15,,-0.42,-0.88,-0.95,False,20.53,median,-0.88,-2.44,-3.6,-3.73,,,demand falling,-3.6
-3565,Inspectors of standards and regulations,20.5,14.14,20.57,23.84,742.25,,21.0,15.44,19.95,,738.05,,-0.43,-0.89,,False,,median,-0.89,0.34,-1.39,-0.94,,,demand falling,-1.39
-3416,"Arts officers, producers and directors",21.0,16.38,23.85,,755.4,,21.0,17.9,23.13,,749.85,,-0.44,-0.89,,False,,median,-0.89,0.0,-1.41,-1.29,,,demand falling,-1.41
-3218,Medical and dental technicians,26.5,13.2,19.21,25.52,878.6,,22.0,14.4,18.61,,777.7,,-0.45,-0.9,,False,,median,-0.9,-2.62,-3.04,-3.91,,,demand falling,-3.04
-4213,School secretaries,29.0,9.34,13.6,16.53,815.2,,21.5,10.2,13.17,15.48,633.65,,-0.45,-0.9,-1.09,False,5.11,median,-0.9,-4.18,-4.84,-5.47,,,demand falling,-4.84
-1161,Managers and directors in transport and distribution,64.5,16.3,23.73,31.95,2576.85,,69.5,17.77,22.96,30.85,2776.15,1.1,-0.47,-0.92,-0.65,False,20.48,median,-0.92,1.07,-0.24,-0.21,,0.15,demand falling,-0.24
-2222,Occupational therapists,25.0,16.74,24.38,27.68,803.1,,34.5,18.25,23.59,26.65,1090.35,,-0.47,-0.92,-0.69,False,16.28,median,-0.92,4.71,3.16,3.42,,,oversupply / easy entry,3.16
-2436,Construction project managers and related professionals,19.5,17.56,25.58,,759.55,,23.0,19.14,24.74,,883.7,,-0.47,-0.93,,False,,median,-0.93,2.39,0.88,1.1,,,oversupply / easy entry,0.88
-3113,Engineering technicians,78.5,14.93,21.73,26.31,3124.3,2.45,80.5,16.22,20.96,25.91,3163.5,1.85,-0.51,-0.97,-0.36,False,15.55,median,-0.97,0.36,-1.13,-0.93,-0.6,0.9,demand falling,-1.13
-2134,IT project and programme managers,19.0,24.34,35.41,,693.1,,20.5,26.4,34.13,,742.2,,-0.53,-0.98,,False,,median,-0.98,1.09,-0.33,-0.2,,,demand falling,-0.33
-5242,Telecommunications engineers,41.5,14.26,20.74,24.19,1635.1,2.8,17.5,15.47,19.99,,704.25,,-0.53,-0.98,,False,,median,-0.98,-11.61,-12.65,-12.89,,,demand falling,-12.65
-3562,Human resources and industrial relations officers,118.5,13.27,19.32,24.47,4208.5,,155.0,14.38,18.59,23.33,5564.7,,-0.54,-1.0,-0.83,False,12.97,median,-1.0,3.91,2.76,2.62,,,oversupply / easy entry,2.76
-2413,Solicitors,80.0,21.22,30.89,41.87,2744.0,,83.0,22.99,29.71,42.54,2805.5,,-0.55,-1.01,0.08,False,32.18,median,-1.01,0.53,-0.99,-0.76,,,demand falling,-0.99
-3115,Quality assurance technicians,22.0,12.34,17.98,21.67,829.5,,32.0,13.38,17.28,20.35,1241.5,,-0.56,-1.01,-1.04,False,9.99,median,-1.01,5.5,4.62,4.21,,,oversupply / easy entry,4.62
-3233,Child and early years officers,31.5,11.3,16.45,19.72,995.15,,38.5,12.22,15.8,18.6,1191.8,,-0.57,-1.03,-0.98,False,8.23,median,-1.03,2.91,1.3,1.62,,,oversupply / easy entry,1.3
-5316,"Glaziers, window fabricators and fitters",22.0,9.02,13.13,15.65,924.0,2.3,19.5,9.76,12.61,14.4,805.55,,-0.58,-1.03,-1.33,False,4.04,median,-1.03,-1.71,-3.25,-3.0,,,demand falling,-3.25
-2221,Physiotherapists,42.0,17.04,24.8,29.87,1321.15,,55.5,18.42,23.81,28.35,1748.25,,-0.58,-1.03,-0.89,False,17.99,median,-1.03,4.06,2.77,2.78,,,oversupply / easy entry,2.77
-2312,Further education teaching professionals,129.0,18.74,27.28,33.25,3586.0,,137.5,20.22,26.13,32.78,3844.5,,-0.61,-1.06,-0.35,False,22.42,median,-1.06,0.92,-0.31,-0.37,,,demand falling,-0.31
-2425,"Actuaries, economists and statisticians",16.5,21.73,31.62,,592.35,,29.0,23.43,30.29,,1041.0,,-0.62,-1.07,,False,,median,-1.07,8.39,7.08,7.1,,,oversupply / easy entry,7.08
-3539,Business and related associate professionals n.e.c.,109.0,13.43,19.56,25.79,3805.3,,183.0,14.5,18.73,24.04,6377.9,,-0.62,-1.07,-1.15,False,13.68,median,-1.07,7.68,6.35,6.4,,,oversupply / easy entry,6.35
-3213,Paramedics,17.5,17.65,25.7,27.11,704.3,3.8,28.0,19.04,24.6,26.69,1072.5,3.2,-0.62,-1.08,-0.37,False,16.33,median,-1.08,6.94,4.88,5.66,-0.6,2.25,oversupply / easy entry,4.88
-2434,Chartered surveyors,62.0,17.04,24.81,31.63,2309.65,,66.5,18.37,23.73,30.51,2476.5,,-0.63,-1.08,-0.66,False,20.15,median,-1.08,1.01,-0.31,-0.28,,,demand falling,-0.31
-2444,Clergy,37.5,12.18,17.73,22.53,1220.0,,43.0,13.12,16.95,21.79,1352.7,,-0.64,-1.09,-0.63,False,11.42,median,-1.09,1.97,0.18,0.69,,,oversupply / easy entry,0.18
-8129,Plant and machine operatives n.e.c.,17.0,9.98,14.53,,681.7,3.3,13.5,10.74,13.88,,539.65,,-0.65,-1.1,,False,,median,-1.1,-3.24,-4.59,-4.53,,,demand falling,-4.59
-2317,Senior professionals of educational establishments,90.0,29.57,43.04,54.44,2847.5,,103.5,31.81,41.11,51.65,3363.75,,-0.66,-1.11,-0.9,False,41.28,median,-1.11,2.02,1.1,0.73,,,oversupply / easy entry,1.1
-4162,Office supervisors,33.0,11.6,16.89,22.0,1181.4,,35.0,12.48,16.12,19.49,1266.8,1.0,-0.66,-1.12,-1.86,False,9.13,median,-1.12,0.84,-0.31,-0.44,,0.05,demand falling,-0.31
-1221,Hotel and accommodation managers and proprietors,20.5,12.11,17.63,,768.9,,20.0,13.02,16.82,,765.3,,-0.66,-1.12,,False,,median,-1.12,-0.35,-1.38,-1.64,,,demand falling,-1.38
-4211,Medical secretaries,42.5,10.61,15.44,16.23,1287.8,,43.5,11.4,14.73,15.9,1304.85,,-0.68,-1.13,-0.44,False,5.54,median,-1.13,0.33,-1.12,-0.95,,,demand falling,-1.12
-3132,IT user support technicians,110.5,13.92,20.26,25.71,4044.3,0.8,139.0,14.94,19.31,24.29,5108.05,0.6,-0.68,-1.14,-0.96,False,13.92,median,-1.14,3.33,2.08,2.05,-0.2,-0.35,oversupply / easy entry,2.08
-2139,Information technology and telecommunications professionals n.e.c.,89.0,19.02,27.68,38.88,3280.65,,109.0,20.4,26.37,34.75,3918.9,,-0.69,-1.15,-1.74,False,24.39,median,-1.15,2.94,1.26,1.65,,,oversupply / easy entry,1.26
-2443,Probation officers,11.0,16.57,24.12,26.67,380.05,,11.5,17.76,22.96,25.07,379.45,,-0.71,-1.16,-1.03,False,14.71,median,-1.16,0.64,-1.33,-0.65,,,demand falling,-1.33
-3319,Protective service associate professionals n.e.c.,23.0,15.32,22.29,28.25,895.85,1.5,25.5,16.42,21.21,24.67,927.5,,-0.71,-1.16,-2.07,False,14.31,median,-1.16,1.48,-0.81,0.2,,,demand falling,-0.81
-3567,Health and safety officers,25.0,16.18,23.55,29.3,893.75,,33.5,17.34,22.4,28.37,1227.75,,-0.71,-1.16,-0.6,False,18.01,median,-1.16,4.27,3.33,2.98,,,oversupply / easy entry,3.33
-4132,Pensions and insurance clerks and assistants,39.5,10.7,15.58,20.22,1340.95,,36.0,11.47,14.82,17.31,1229.4,0.55,-0.71,-1.17,-2.34,False,6.95,median,-1.17,-1.32,-2.54,-2.6,,-0.4,demand falling,-2.54
-3231,Youth and community workers,87.0,11.83,17.23,20.52,2478.6,,81.0,12.64,16.34,19.48,2316.0,,-0.76,-1.21,-0.89,False,9.11,median,-1.21,-1.02,-2.27,-2.3,,,demand falling,-2.27
-2137,Web design and development professionals,33.5,15.04,21.9,28.66,1202.65,,50.0,16.04,20.72,26.2,1827.55,,-0.79,-1.24,-1.42,False,15.84,median,-1.24,5.89,4.85,4.6,,,oversupply / easy entry,4.85
-3239,Welfare and housing associate professionals n.e.c.,108.0,11.32,16.49,20.09,3159.1,,110.5,12.07,15.6,17.96,3394.95,,-0.79,-1.24,-1.74,False,7.6,median,-1.24,0.33,-0.27,-0.96,,,demand falling,-0.27
-1162,Managers and directors in storage and warehousing,92.5,12.96,18.86,25.59,3672.25,0.65,129.0,13.8,17.83,22.89,5101.8,0.8,-0.8,-1.26,-1.73,False,12.52,median,-1.26,4.87,3.5,3.58,0.15,-0.15,oversupply / easy entry,3.5
-2211,Medical practitioners,234.5,30.36,44.19,64.75,8489.65,1.15,269.5,32.28,41.74,59.47,9702.0,1.05,-0.81,-1.26,-1.35,False,49.11,median,-1.26,2.01,0.62,0.72,-0.1,0.1,oversupply / easy entry,0.62
-3520,Legal associate professionals,53.5,13.86,20.18,28.37,1803.05,,65.5,14.74,19.05,23.81,2266.0,,-0.82,-1.28,-2.62,False,13.45,median,-1.28,2.93,2.01,1.65,,,oversupply / easy entry,2.01
-3312,Police officers (sergeant and below),237.5,18.08,26.32,29.21,9846.75,2.0,224.5,19.2,24.82,26.81,9313.4,2.0,-0.83,-1.29,-1.36,False,16.45,median,-1.29,-0.8,-2.1,-2.09,0.0,1.05,demand falling,-2.1
-2232,Midwives,45.5,18.88,27.49,30.65,1371.95,,50.5,20.06,25.91,29.56,1525.1,,-0.84,-1.29,-0.66,False,19.19,median,-1.29,1.5,0.21,0.21,,,oversupply / easy entry,0.21
-3315,Police community support officers,16.5,13.27,19.32,19.96,626.1,,15.0,14.09,18.21,19.59,546.9,,-0.84,-1.29,-0.42,False,9.22,median,-1.29,-1.35,-3.22,-2.64,,,demand falling,-3.22
-1181,Health services and public health managers and directors,49.0,23.29,33.9,43.39,1759.3,,46.0,24.72,31.95,40.57,1653.65,,-0.84,-1.3,-1.1,False,30.21,median,-1.3,-0.9,-2.19,-2.19,,,demand falling,-2.19
-2216,Veterinarians,10.5,18.27,26.61,,393.9,,20.5,19.4,25.07,30.56,732.85,,-0.85,-1.3,,False,20.2,median,-1.3,10.03,7.97,8.74,,,oversupply / easy entry,7.97
-1135,Human resource managers and directors,88.5,23.16,33.72,45.42,3159.15,,137.0,24.57,31.76,41.58,4850.2,,-0.85,-1.31,-1.4,False,31.22,median,-1.31,6.44,5.01,5.15,,,oversupply / easy entry,5.01
-3534,Finance and investment analysts and advisers,99.5,17.99,26.19,36.19,3482.3,,127.5,19.08,24.66,32.63,4560.5,,-0.86,-1.31,-1.62,False,22.26,median,-1.31,3.61,2.62,2.32,,,oversupply / easy entry,2.62
-3541,Buyers and procurement officers,50.0,14.6,21.25,26.76,1817.5,,59.5,15.48,20.0,24.54,2183.65,,-0.86,-1.31,-1.38,False,14.17,median,-1.31,2.52,1.35,1.23,,,oversupply / easy entry,1.35
-3111,Laboratory technicians,60.0,9.98,14.52,20.01,2052.0,0.85,68.5,10.58,13.67,16.78,2397.75,0.65,-0.86,-1.31,-2.63,False,6.42,median,-1.31,1.91,0.94,0.62,-0.2,-0.3,oversupply / easy entry,0.94
-3421,Graphic designers,33.5,12.57,18.3,22.24,1220.85,,51.5,13.31,17.2,21.29,1854.1,,-0.88,-1.33,-0.78,False,10.92,median,-1.33,6.34,4.84,5.05,,,oversupply / easy entry,4.84
-3543,Marketing associate professionals,109.5,13.47,19.62,25.13,3788.15,,149.5,14.26,18.44,22.68,5203.3,,-0.88,-1.33,-1.6,False,12.32,median,-1.33,4.55,3.33,3.26,,,oversupply / easy entry,3.33
-2122,Mechanical engineers,39.5,19.76,28.77,36.52,1536.55,,33.0,20.92,27.04,,1251.1,,-0.88,-1.34,,False,,median,-1.34,-2.54,-4.2,-3.82,,,demand falling,-4.2
-4138,Human resources administrative occupations,19.0,10.04,14.61,17.46,625.4,,23.0,10.59,13.68,15.78,755.55,,-0.93,-1.39,-1.58,False,5.42,median,-1.39,2.77,1.43,1.48,,,oversupply / easy entry,1.43
-2213,Pharmacists,37.0,20.01,29.12,34.58,1279.05,,47.0,21.08,27.24,31.94,1568.6,,-0.95,-1.4,-1.27,False,21.58,median,-1.4,3.48,1.65,2.19,,,oversupply / easy entry,1.65
-2314,Secondary education teaching professionals,454.5,22.06,32.13,38.21,13086.9,,476.0,23.26,30.05,36.0,13684.85,0.1,-0.95,-1.4,-1.0,False,25.63,median,-1.4,0.66,-0.67,-0.62,,-0.85,demand falling,-0.67
-3235,Counsellors,12.0,13.75,20.01,,314.4,,15.5,14.46,18.69,21.56,393.2,,-0.97,-1.43,,False,11.2,median,-1.43,3.72,1.94,2.44,,,oversupply / easy entry,1.94
-1150,Financial institution managers and directors,104.0,23.5,34.19,54.76,3613.85,,70.5,24.7,31.92,46.11,2478.75,,-0.98,-1.43,-2.57,False,35.74,median,-1.43,-5.4,-6.55,-6.69,,,demand falling,-6.55
-9251,Shelf fillers,60.5,8.35,12.16,13.87,1625.75,,44.5,8.77,11.33,12.22,1086.9,1.25,-1.0,-1.45,-1.94,False,1.86,median,-1.45,-4.29,-6.9,-5.58,,0.3,demand falling,-6.9
-3121,Architectural and town planning technicians,15.0,13.73,19.98,,545.25,,17.5,14.4,18.61,,632.4,,-1.01,-1.47,,False,,median,-1.47,2.23,0.83,0.94,,,oversupply / easy entry,0.83
-5422,Printers,24.5,11.86,17.26,22.25,950.95,,16.0,12.44,16.08,,618.5,,-1.01,-1.47,,False,,median,-1.47,-5.91,-7.27,-7.19,,,demand falling,-7.27
-2421,Chartered and certified accountants,80.5,18.91,27.52,36.27,2817.6,,88.5,19.78,25.56,33.28,3035.55,,-1.05,-1.5,-1.37,False,22.92,median,-1.5,1.36,-0.24,0.08,,,demand falling,-0.24
-2315,Primary and nursery education teaching professionals,396.0,20.98,30.55,36.79,10830.6,,461.5,21.92,28.32,33.17,12833.0,,-1.08,-1.53,-1.62,False,22.81,median,-1.53,2.21,1.14,0.92,,,oversupply / easy entry,1.14
-3442,"Sports coaches, instructors and officials",44.0,11.8,17.17,22.01,745.75,,59.5,12.3,15.9,19.96,1053.6,,-1.09,-1.55,-1.53,False,9.6,median,-1.55,4.41,3.75,3.12,,,oversupply / easy entry,3.75
-3538,Financial accounts managers,110.0,17.86,26.0,35.73,3855.95,,113.5,18.62,24.07,32.14,3978.35,,-1.1,-1.55,-1.65,False,21.78,median,-1.55,0.45,-0.86,-0.84,,,demand falling,-0.86
-2472,Public relations professionals,28.5,15.26,22.23,,963.9,,36.0,15.9,20.56,26.53,1247.3,,-1.11,-1.56,,False,16.17,median,-1.56,3.39,2.44,2.11,,,oversupply / easy entry,2.44
-9249,Elementary security occupations n.e.c.,17.5,9.62,14.0,16.32,455.0,,13.5,10.0,12.92,,334.05,,-1.13,-1.59,,False,,median,-1.59,-3.64,-5.63,-4.93,,,demand falling,-5.63
-6142,Ambulance staff (excluding paramedics),18.0,11.12,16.2,20.19,656.8,3.3,22.0,11.52,14.88,17.41,829.2,2.7,-1.21,-1.66,-2.24,False,7.05,median,-1.66,2.91,2.08,1.62,-0.6,1.75,oversupply / easy entry,2.08
-1184,Social services managers and directors,15.5,19.78,28.8,,550.45,,18.5,20.44,26.44,,647.75,,-1.22,-1.67,,False,,median,-1.67,2.56,1.04,1.27,,,oversupply / easy entry,1.04
-8127,Printing machine assistants,18.0,9.85,14.34,,700.4,2.5,18.5,10.18,13.16,16.66,729.85,2.3,-1.22,-1.67,,False,6.29,median,-1.67,0.39,-0.72,-0.89,-0.2,1.35,demand falling,-0.72
-3314,Prison service officers (below principal officer),52.5,13.86,20.17,22.36,2034.35,1.1,33.0,14.31,18.49,20.59,1264.3,,-1.24,-1.69,-1.32,False,10.22,median,-1.69,-6.42,-7.88,-7.7,,,demand falling,-7.88
-2423,Management consultants and business analysts,133.5,20.24,29.46,39.37,4767.9,,191.5,20.86,26.95,36.06,6827.15,,-1.27,-1.72,-1.39,False,25.7,median,-1.72,5.29,3.95,4.0,,,oversupply / easy entry,3.95
-5319,Construction and building trades n.e.c.,35.5,11.62,16.91,,1425.3,1.6,33.5,11.94,15.44,18.59,1306.25,,-1.29,-1.75,,False,8.23,median,-1.75,-0.82,-2.55,-2.11,,,demand falling,-2.55
-2217,Medical radiographers,28.5,18.64,27.14,31.61,970.8,,36.0,19.15,24.73,29.32,1216.9,,-1.32,-1.77,-1.22,False,18.95,median,-1.77,3.39,1.97,2.11,,,oversupply / easy entry,1.97
-1241,Health care practice managers,14.5,15.9,23.16,27.74,504.8,,17.5,16.28,21.04,,589.95,,-1.36,-1.81,,False,,median,-1.81,2.72,0.94,1.44,,,oversupply / easy entry,0.94
-2112,Biological scientists and biochemists,60.0,19.09,27.79,34.63,2112.0,,57.0,19.51,25.21,31.4,2014.85,,-1.38,-1.83,-1.54,False,21.04,median,-1.83,-0.73,-1.98,-2.02,,,demand falling,-1.98
-7220,Customer service managers and supervisors,63.5,13.55,19.73,26.15,2317.9,0.6,91.0,13.84,17.89,23.44,3358.0,0.65,-1.38,-1.84,-1.7,False,13.08,median,-1.84,5.27,4.13,3.99,0.05,-0.3,oversupply / easy entry,4.13
-7214,Communication operators,16.0,13.26,19.3,22.61,578.8,,16.0,13.54,17.5,20.17,547.1,,-1.39,-1.85,-1.77,False,9.81,median,-1.85,0.0,-2.11,-1.29,,,demand falling,-2.11
-2111,Chemical scientists,16.0,16.18,23.56,,589.85,,13.0,16.42,21.23,,500.3,,-1.48,-1.93,,False,,median,-1.93,-2.92,-3.63,-4.21,,,demand falling,-3.63
-1172,Senior police officers,15.5,27.5,40.03,46.28,619.45,,11.0,27.79,35.92,,441.2,,-1.54,-1.99,,False,,median,-1.99,-4.78,-6.04,-6.07,,,demand falling,-6.04
-1251,"Property, housing and estate managers",90.5,17.2,25.05,34.81,3280.7,,113.0,17.28,22.34,29.42,4049.65,,-1.62,-2.08,-2.52,False,19.06,median,-2.08,3.22,1.75,1.94,,,oversupply / easy entry,1.75
-2316,Special needs education teaching professionals,32.0,21.42,31.19,37.6,858.3,,42.0,21.46,27.74,33.42,1152.75,,-1.66,-2.11,-1.81,False,23.06,median,-2.11,3.96,3.0,2.67,,,oversupply / easy entry,3.0
-2451,Librarians,16.5,13.32,19.38,,519.95,,13.0,13.32,17.21,,399.1,,-1.68,-2.14,,False,,median,-2.14,-3.35,-5.02,-4.64,,,demand falling,-5.02
-4214,Company secretaries,27.5,11.34,16.5,,616.0,,16.5,11.29,14.59,,363.45,,-1.74,-2.2,,False,,median,-2.2,-7.04,-8.57,-8.32,,,demand falling,-8.57
-1259,Managers and proprietors in other services n.e.c.,77.5,14.74,21.46,34.09,2875.1,,88.5,14.59,18.85,27.78,3212.55,1.15,-1.84,-2.29,-3.03,False,17.42,median,-2.29,1.91,0.29,0.63,,0.2,oversupply / easy entry,0.29
-2319,Teaching and other educational professionals n.e.c.,101.5,17.2,25.04,33.02,2233.15,,101.5,16.88,21.81,29.16,2355.7,,-1.95,-2.41,-1.91,False,18.79,median,-2.41,0.0,-0.54,-1.29,,,demand falling,-0.54
-3564,Careers advisers and vocational guidance specialists,12.0,14.0,20.38,,386.4,,15.0,13.68,17.68,,457.5,,-2.01,-2.47,,False,,median,-2.47,3.24,1.13,1.95,,,oversupply / easy entry,1.13
-3546,Conference and exhibition managers and organisers,29.0,12.61,18.36,23.05,959.5,,41.5,12.18,15.74,19.47,1257.75,,-2.17,-2.63,-2.53,False,9.11,median,-2.63,5.25,2.63,3.97,,,oversupply / easy entry,2.63
-5224,Precision instrument makers and repairers,11.5,12.96,18.88,,452.4,,10.0,12.29,15.88,,391.5,,-2.44,-2.89,,False,,median,-2.89,-1.98,-3.35,-3.26,,,demand falling,-3.35
-3219,Health associate professionals n.e.c.,10.0,14.76,21.49,,301.0,,12.0,12.13,15.68,,360.0,,-4.41,-4.86,,False,,median,-4.86,2.64,1.28,1.35,,,oversupply / easy entry,1.28
-6214,Air travel assistants,39.5,12.65,18.42,,1171.25,,26.5,10.26,13.25,17.15,801.05,,-4.59,-5.05,,False,6.78,median,-5.05,-5.54,-6.59,-6.83,,,demand falling,-6.59
-6221,Hairdressers and barbers,51.5,6.54,9.52,11.47,1431.5,,58.0,8.07,10.43,11.95,1528.15,,1.31,0.86,0.43,True,1.58,policy-bound,,1.71,-0.37,0.43,,,policy-bound,-0.37
-6222,Beauticians and related occupations,20.5,7.2,10.48,,580.55,,36.5,8.81,11.38,12.85,966.75,,1.19,0.73,,True,2.49,p75,,8.59,6.25,7.3,,,oversupply / easy entry,6.25
-7111,Sales and retail assistants,1130.0,6.63,9.65,11.1,27513.75,0.75,1147.5,8.46,10.94,12.31,28578.85,0.8,1.8,1.35,1.34,True,1.94,policy-bound,,0.22,-0.76,-1.07,0.05,-0.15,policy-bound,-0.76
-9233,Cleaners and domestics,622.5,6.52,9.48,10.9,12886.1,1.2,571.0,8.41,10.86,12.07,11820.8,1.05,1.95,1.5,1.31,True,1.7,policy-bound,,-1.23,-2.53,-2.51,-0.15,0.1,policy-bound,-2.53
-9234,"Launderers, dry cleaners and pressers",23.0,6.38,9.28,10.77,713.0,,17.5,8.09,10.45,11.2,532.75,,1.71,1.26,0.41,True,0.83,policy-bound,,-3.83,-5.39,-5.12,,,policy-bound,-5.39
-9236,Vehicle valeters and cleaners,12.5,6.45,9.39,10.56,444.25,,15.0,8.16,10.54,11.25,520.8,1.6,1.66,1.21,0.77,True,0.89,policy-bound,,2.64,0.99,1.35,,0.65,policy-bound,0.99
-9272,Kitchen and catering assistants,436.5,6.21,9.04,10.26,10562.45,0.8,559.0,8.15,10.54,11.57,13137.8,0.5,2.21,1.76,1.59,True,1.21,policy-bound,,3.6,1.86,2.31,-0.3,-0.45,policy-bound,1.86
-9273,Waiters and waitresses,164.0,6.05,8.81,9.82,3412.4,,209.0,8.02,10.36,11.15,4127.65,,2.35,1.9,1.69,True,0.79,policy-bound,,3.52,1.45,2.24,,,policy-bound,1.45
-9274,Bar staff,181.5,6.05,8.81,9.53,3856.4,,161.5,8.02,10.37,10.96,3326.7,,2.36,1.91,1.86,True,0.59,policy-bound,,-1.65,-3.4,-2.94,,,policy-bound,-3.4
-9275,Leisure and theme park attendants,32.5,6.39,9.3,11.16,575.25,,30.0,8.34,10.78,12.21,490.8,,2.13,1.67,1.15,True,1.85,policy-bound,,-1.14,-3.55,-2.42,,,policy-bound,-3.55
+code,occupation,jobs_k_2011_12,median_2011_12,real_2011_12,real_p75_2011_12,total_hours_2011_12,ot_ft_2011_12,jobs_k_2018_19,median_2018_19,real_2018_19,real_p75_2018_19,total_hours_2018_19,ot_ft_2018_19,real_cagr,rel_cagr,rel_cagr_p75,nlw_flag,p75_above_nlw,pay_basis,headline_rel,jobs_cagr,hours_rel_cagr,jobs_rel_cagr,ot_change,ot_vs_all,quadrant,qty,visa_rate_21_23,seasonal_rate_21_23,migration_substitute
+8114,Chemical and related process operatives,31.5,9.6,13.97,19.29,1288.7,2.8,23.5,13.22,17.08,,938.25,,2.92,2.46,,False,,median,2.46,-4.1,-5.74,-5.39,,,supply leaving,-5.74,0.0,0.0,False
+7112,Retail cashiers and check-out operators,124.0,6.88,10.01,10.87,2883.7,,130.5,8.77,11.33,12.42,2779.65,,1.79,1.34,1.77,True,2.06,p75,1.77,0.73,-1.83,-0.55,,,supply leaving,-1.83,0.0,0.0,False
+9244,School midday and crossing patrol occupations,120.0,6.9,10.04,10.97,1039.0,,100.5,8.86,11.45,12.37,863.95,,1.89,1.44,1.58,True,2.01,p75,1.58,-2.5,-3.91,-3.79,,,supply leaving,-3.91,0.0,0.0,False
+5449,Other skilled trades n.e.c.,19.0,9.75,14.18,,752.6,2.5,15.5,12.6,16.28,,582.8,,2.0,1.54,,False,,median,1.54,-2.87,-4.9,-4.15,,,supply leaving,-4.9,1.75,0.0,False
+2429,"Business, research and administrative professionals n.e.c.",68.0,17.34,25.23,32.63,2452.15,,52.0,22.12,28.58,34.35,1835.6,,1.8,1.34,0.59,False,23.99,median,1.34,-3.76,-5.36,-5.05,,,supply leaving,-5.36,1.78,0.0,False
+7115,Vehicle and parts salespersons and advisers,14.0,8.18,11.91,,581.7,,15.0,10.37,13.4,,638.25,,1.7,1.25,,False,,median,1.25,0.99,0.03,-0.3,,,demand growing,0.03,0.0,0.0,False
+9279,Other elementary services occupations n.e.c.,15.0,6.79,9.89,11.43,429.0,,14.5,8.43,10.89,12.39,383.55,,1.39,0.93,1.01,True,2.03,p75,1.01,-0.48,-2.9,-1.77,,,supply leaving,-2.9,0.0,0.0,False
+9211,"Postal workers, mail sorters, messengers and couriers",163.0,9.82,14.29,16.35,5710.95,3.3,151.5,12.24,15.82,18.23,5392.15,2.3,1.47,1.01,1.42,False,7.87,median,1.01,-1.04,-2.13,-2.33,-1.0,1.35,supply leaving,-2.13,0.0,0.0,False
+8131,Assemblers (electrical and electronic products),17.0,8.36,12.17,14.43,683.9,2.55,13.0,10.37,13.4,15.73,531.5,,1.38,0.93,1.09,False,5.36,median,0.93,-3.76,-4.85,-5.05,,,supply leaving,-4.85,0.0,0.0,False
+2135,"IT business analysts, architects and systems designers",92.5,19.84,28.88,37.81,3441.75,0.8,115.0,24.56,31.74,41.06,4283.4,,1.36,0.91,1.04,False,30.7,median,0.91,3.16,1.87,1.87,,,demand growing,1.87,24.2,0.0,False
+6215,Rail travel assistants,23.0,13.72,19.96,23.75,884.4,4.5,23.5,16.96,21.91,25.42,908.25,3.5,1.34,0.89,0.83,False,15.05,median,0.89,0.31,-0.93,-0.98,-1.0,2.55,supply leaving,-0.93,0.01,0.0,False
+5434,Chefs,159.5,7.64,11.12,13.88,6006.3,0.6,248.5,9.44,12.2,14.56,9368.7,0.5,1.34,0.88,0.55,False,4.2,median,0.88,6.54,5.25,5.25,-0.1,-0.45,demand growing,5.25,12.36,0.0,False
+6147,Care escorts,13.5,7.4,10.78,12.01,259.75,,10.5,8.99,11.61,12.87,210.0,,1.07,0.62,0.84,True,2.5,p75,0.84,-3.53,-4.3,-4.81,,,supply leaving,-4.3,0.0,0.0,False
+5330,Construction and building trades supervisors,42.5,12.98,18.9,22.79,1846.8,3.8,39.5,15.99,20.67,24.21,1698.7,3.15,1.28,0.83,0.72,False,13.84,median,0.83,-1.04,-2.5,-2.33,-0.65,2.2,supply leaving,-2.5,1.34,0.0,False
+8222,Fork-lift truck drivers,23.0,8.38,12.2,14.32,978.65,3.3,29.5,10.22,13.21,15.88,1249.7,2.95,1.14,0.69,1.34,False,5.52,median,0.69,3.62,2.25,2.33,-0.35,2.0,demand growing,2.25,0.0,0.0,False
+8111,"Food, drink and tobacco process operatives",146.5,7.56,11.0,13.58,5877.25,2.95,143.0,9.21,11.9,14.43,5590.7,2.4,1.13,0.67,0.73,False,4.06,median,0.67,-0.34,-2.02,-1.63,-0.55,1.45,supply leaving,-2.02,0.0,0.92,False
+8214,Taxi and cab drivers and chauffeurs,15.0,7.44,10.83,,474.7,,15.0,9.06,11.71,,442.6,,1.12,0.67,,False,,median,0.67,0.0,-2.3,-1.29,,,supply leaving,-2.3,0.0,0.0,False
+6146,Senior care workers,43.5,7.96,11.58,14.69,1613.1,2.4,69.0,9.68,12.51,14.7,2454.0,2.05,1.11,0.66,-0.14,False,4.33,median,0.66,6.81,4.87,5.53,-0.35,1.1,demand growing,4.87,146.49,0.0,False
+2123,Electrical engineers,20.0,20.0,29.12,34.5,773.25,,22.0,24.3,31.41,38.98,835.9,,1.09,0.64,1.61,False,28.62,median,0.64,1.37,-0.19,0.08,,,supply leaving,-0.19,16.28,0.0,False
+9219,Elementary administration occupations n.e.c.,60.0,6.64,9.66,11.74,1662.9,,31.0,8.5,10.98,12.39,893.2,,1.85,1.4,0.62,True,2.03,p75,0.62,-9.0,-9.8,-10.29,,,supply leaving,-9.8,0.0,0.0,False
+6131,Veterinary nurses,11.0,8.83,12.86,14.92,383.35,,12.0,10.71,13.84,15.83,405.6,,1.06,0.6,0.7,False,5.47,median,0.6,1.25,-0.5,-0.04,,,supply leaving,-0.5,1.06,0.0,False
+9134,"Packers, bottlers, canners and fillers",97.5,7.17,10.44,12.7,3748.75,2.4,90.0,8.84,11.42,13.36,3446.9,2.0,1.3,0.84,0.59,True,3.0,p75,0.59,-1.14,-2.5,-2.42,-0.4,1.05,supply leaving,-2.5,0.0,1.34,False
+6122,Childminders and related occupations,18.0,8.22,11.97,14.86,531.75,,25.5,9.94,12.85,15.55,735.9,,1.02,0.57,0.5,False,5.19,median,0.57,5.1,3.44,3.81,,,demand growing,3.44,3.44,0.0,False
+5431,Butchers,28.0,7.98,11.61,13.36,1085.0,,31.5,9.64,12.45,14.43,1248.55,,1.01,0.55,0.96,False,4.07,median,0.55,1.7,0.72,0.41,,,demand growing,0.72,43.82,1.9,False
+6211,Sports and leisure assistants,70.0,7.44,10.83,12.96,1792.4,1.5,67.0,8.98,11.61,13.17,1474.8,,1.0,0.55,0.08,False,2.81,median,0.55,-0.62,-4.06,-1.91,,,supply leaving,-4.06,0.0,0.0,False
+8211,Large goods vehicle drivers,170.5,9.66,14.06,16.61,8150.25,5.65,215.0,11.66,15.07,17.45,10396.15,5.1,1.0,0.54,0.56,False,7.09,median,0.54,3.37,2.23,2.08,-0.55,4.15,demand growing,2.23,0.0,0.2,False
+2419,Legal professionals n.e.c.,35.5,32.28,46.99,,1247.9,,46.5,38.97,50.36,,1585.65,,1.0,0.54,,False,,median,0.54,3.93,2.17,2.64,,,demand growing,2.17,7.78,0.0,False
+7130,Sales supervisors,118.5,8.28,12.05,15.15,4313.55,1.05,84.0,9.98,12.89,16.13,3115.35,0.75,0.96,0.51,0.75,False,5.77,median,0.51,-4.8,-5.85,-6.08,-0.3,-0.2,supply leaving,-5.85,2.09,0.0,False
+4112,National government administrative occupations,213.0,10.15,14.78,17.52,7294.25,0.4,131.5,12.21,15.78,19.13,4779.05,1.1,0.94,0.49,1.12,False,8.77,median,0.49,-6.66,-7.17,-7.94,0.7,0.15,supply leaving,-7.17,0.02,0.0,False
+2127,Production and process engineers,37.5,16.87,24.55,30.49,1470.25,,48.0,20.27,26.2,30.88,1833.4,,0.93,0.48,0.03,False,20.52,median,0.48,3.59,1.9,2.3,,,demand growing,1.9,6.9,0.0,False
+8229,Mobile machine drivers and operatives n.e.c.,39.5,10.0,14.56,17.45,1852.4,6.35,42.0,11.98,15.48,18.72,1904.7,4.7,0.88,0.43,0.86,False,8.36,median,0.43,0.88,-0.91,-0.41,-1.65,3.75,supply leaving,-0.91,0.0,0.0,False
+5223,Metal working production and maintenance fitters,292.5,11.9,17.32,22.03,12285.25,3.35,309.5,14.24,18.4,23.55,13014.8,3.3,0.87,0.41,0.81,False,13.19,median,0.41,0.81,-0.48,-0.48,-0.05,2.35,supply leaving,-0.48,0.5,0.0,False
+1225,Leisure and sports managers,40.0,11.74,17.1,,1492.6,,39.5,14.04,18.14,,1457.7,,0.84,0.39,,False,,median,0.39,-0.18,-1.65,-1.47,,,supply leaving,-1.65,0.54,0.0,False
+3542,Business sales executives,227.5,12.5,18.18,25.66,8169.7,0.2,250.0,14.92,19.27,26.83,9275.0,0.3,0.84,0.38,0.49,False,16.47,median,0.38,1.36,0.52,0.07,0.1,-0.65,demand growing,0.52,2.13,0.0,False
+6126,Educational support assistants,128.5,8.04,11.7,13.94,3231.4,,159.0,9.59,12.38,13.97,4078.0,,0.81,0.36,-0.12,False,3.6,median,0.36,3.09,2.07,1.8,,,demand growing,2.07,0.02,0.0,False
+7219,Customer service occupations n.e.c.,349.5,8.34,12.15,14.84,10797.0,0.8,388.5,9.94,12.85,15.59,12019.4,0.75,0.81,0.36,0.56,False,5.22,median,0.36,1.52,0.24,0.24,-0.05,-0.2,demand growing,0.24,0.0,0.0,False
+6219,Leisure and travel service occupations n.e.c.,18.0,8.36,12.18,,370.65,,16.5,9.96,12.88,15.51,311.4,,0.8,0.35,,False,5.15,median,0.35,-1.24,-3.77,-2.52,,,supply leaving,-3.77,0.0,0.0,False
+9139,Elementary process plant occupations n.e.c.,113.5,8.03,11.69,14.87,4534.5,2.6,118.0,9.57,12.36,15.17,4726.4,2.55,0.8,0.34,0.14,False,4.81,median,0.34,0.56,-0.71,-0.73,-0.05,1.6,supply leaving,-0.71,0.0,0.0,False
+5423,Print finishing and binding workers,18.5,8.89,12.94,,699.65,,13.5,10.58,13.67,15.5,517.9,,0.78,0.33,,False,5.14,median,0.33,-4.4,-5.51,-5.69,,,supply leaving,-5.51,0.28,0.0,False
+6231,Housekeepers and related occupations,43.5,7.42,10.79,12.62,1192.0,,39.5,8.82,11.39,13.15,1105.85,,0.77,0.32,0.44,False,2.79,median,0.32,-1.37,-2.37,-2.66,,,supply leaving,-2.37,0.0,0.0,False
+5315,Carpenters and joiners,83.5,10.72,15.6,17.95,3452.9,2.15,78.5,12.74,16.46,18.68,3238.0,2.1,0.77,0.32,0.42,False,8.31,median,0.32,-0.88,-2.22,-2.16,-0.05,1.15,supply leaving,-2.22,2.87,0.0,False
+4159,Other administrative occupations n.e.c.,846.0,9.14,13.31,16.41,24914.4,0.4,1059.0,10.85,14.02,18.53,29972.0,0.55,0.75,0.3,1.61,False,8.17,median,0.3,3.26,1.37,1.97,0.15,-0.4,demand growing,1.37,0.0,0.0,False
+2121,Civil engineers,41.0,17.04,24.8,32.86,1621.4,1.75,46.0,20.2,26.1,32.46,1789.0,,0.73,0.28,-0.32,False,22.1,median,0.28,1.66,0.11,0.37,,,demand growing,0.11,11.8,0.0,False
+9119,Fishing and other elementary agriculture occupations n.e.c.,18.5,7.31,10.64,12.57,660.1,2.35,18.0,8.82,11.41,12.94,648.0,,1.0,0.54,0.27,True,2.58,p75,0.27,-0.39,-1.57,-1.68,,,supply leaving,-1.57,0.85,0.0,False
+6144,Houseparents and residential wardens,24.5,9.91,14.43,17.59,798.35,,15.5,11.74,15.16,17.72,519.95,,0.71,0.26,-0.04,False,7.36,median,0.26,-6.33,-7.25,-7.62,,,supply leaving,-7.25,0.62,0.0,False
+8149,Construction operatives n.e.c.,95.5,9.16,13.34,16.89,3653.8,3.15,101.0,10.84,14.01,17.1,3873.25,2.2,0.71,0.25,0.03,False,6.74,median,0.25,0.8,-0.47,-0.48,-0.95,1.25,supply leaving,-0.47,0.0,0.0,False
+6145,Care workers and home carers,664.0,7.88,11.46,14.09,19521.6,1.55,731.0,9.32,12.04,14.28,22003.1,1.7,0.7,0.25,0.04,False,3.92,median,0.25,1.38,0.42,0.1,0.15,0.75,demand growing,0.42,50.13,0.0,False
+9260,Elementary storage occupations,461.0,8.06,11.73,14.16,17863.45,2.15,525.0,9.52,12.31,14.67,20389.75,2.05,0.69,0.23,0.37,False,4.31,median,0.23,1.87,0.6,0.59,-0.1,1.1,demand growing,0.6,0.0,0.0,False
+3561,Public services associate professionals,121.0,14.34,20.88,25.17,4265.25,,88.0,16.94,21.9,25.42,3216.1,,0.69,0.23,-0.0,False,15.06,median,0.23,-4.45,-5.26,-5.73,,,supply leaving,-5.26,0.01,0.0,False
+2433,Quantity surveyors,26.5,18.05,26.28,34.44,1025.85,,37.5,21.32,27.56,34.21,1446.75,,0.68,0.23,-0.24,False,23.85,median,0.23,5.09,3.73,3.8,,,demand growing,3.73,1.26,0.0,False
+3533,Insurance underwriters,26.0,15.44,22.47,,893.1,,23.0,18.2,23.52,,793.3,,0.66,0.2,,False,,median,0.2,-1.74,-2.99,-3.02,,,supply leaving,-2.99,2.06,0.0,False
+6240,Cleaning and housekeeping managers and supervisors,41.0,7.93,11.55,14.47,1262.8,,48.5,9.32,12.05,14.02,1511.05,,0.61,0.16,-0.6,False,3.66,median,0.16,2.43,1.29,1.14,,,demand growing,1.29,0.0,0.0,False
+8213,Bus and coach drivers,113.5,9.86,14.35,16.75,4715.85,3.6,127.5,11.58,14.97,17.62,5189.25,3.65,0.61,0.15,0.58,False,7.26,median,0.15,1.68,0.07,0.39,0.05,2.7,demand growing,0.07,0.0,0.0,False
+8113,Textile process operatives,12.5,8.42,12.26,,486.9,,10.0,9.9,12.79,,384.0,,0.6,0.15,,False,,median,0.15,-3.14,-4.64,-4.42,,,supply leaving,-4.64,0.0,0.0,False
+5432,Bakers and flour confectioners,28.5,8.16,11.88,13.83,1081.75,,19.0,9.59,12.39,13.5,701.1,,0.6,0.15,-0.49,False,3.14,median,0.15,-5.63,-7.32,-6.91,,,supply leaving,-7.32,3.79,0.0,False
+8212,Van drivers,287.0,8.0,11.65,14.56,11365.2,3.35,308.5,9.4,12.14,14.81,11942.75,2.8,0.59,0.13,0.1,False,4.45,median,0.13,1.04,-0.6,-0.25,-0.55,1.85,supply leaving,-0.6,0.0,0.0,False
+5249,Electrical and electronic trades n.e.c.,116.5,12.83,18.68,22.91,4759.15,2.75,123.5,15.02,19.42,23.32,5088.2,2.6,0.56,0.1,0.11,False,12.96,median,0.1,0.84,-0.35,-0.45,-0.15,1.65,supply leaving,-0.35,0.64,0.0,False
+1190,Managers and directors in retail and wholesale,337.5,11.06,16.1,22.58,12876.15,0.5,335.5,12.94,16.72,23.23,12764.35,0.55,0.54,0.09,0.26,False,12.86,median,0.09,-0.08,-1.43,-1.37,0.05,-0.4,supply leaving,-1.43,0.9,0.0,False
+5213,Sheet metal workers,12.0,10.45,15.22,,512.85,3.85,10.5,12.22,15.79,,433.6,,0.52,0.07,,False,,median,0.07,-1.89,-3.68,-3.18,,,supply leaving,-3.68,4.43,0.0,False
+5113,Gardeners and landscape gardeners,49.5,8.68,12.64,14.79,1767.4,1.15,40.5,10.14,13.1,15.23,1415.3,,0.51,0.05,0.27,False,4.87,median,0.05,-2.83,-4.43,-4.11,,,supply leaving,-4.43,0.22,0.0,False
+8135,"Tyre, exhaust and windscreen fitters",15.5,7.94,11.56,,665.1,,19.0,9.26,11.97,14.22,789.45,,0.5,0.05,,False,3.86,median,0.05,2.95,1.17,1.66,,,demand growing,1.17,0.0,0.0,False
+4121,Credit controllers,29.0,10.22,14.88,17.76,977.1,,26.5,11.91,15.39,17.29,890.45,,0.49,0.03,-0.54,False,6.92,median,0.03,-1.28,-2.63,-2.57,,,supply leaving,-2.63,0.0,0.0,False
+9111,Farm workers,37.5,7.61,11.08,12.4,1513.35,6.25,34.5,8.85,11.43,13.12,1332.6,4.6,0.45,-0.0,0.66,False,2.76,median,-0.0,-1.18,-3.11,-2.47,-1.65,3.65,demand falling,-3.11,0.0,295.84,False
+1139,Functional managers and directors n.e.c.,59.5,22.66,32.99,,2064.35,,67.0,26.34,34.04,47.63,2251.4,,0.45,-0.01,,False,37.27,median,-0.01,1.71,-0.06,0.42,,,demand falling,-0.06,2.43,0.0,False
+2136,Programmers and software development professionals,154.0,18.78,27.33,34.01,5759.2,0.5,240.0,21.81,28.19,35.5,8821.8,0.2,0.44,-0.01,0.47,False,25.14,median,-0.01,6.54,4.97,5.26,-0.3,-0.75,oversupply / easy entry,4.97,25.52,0.0,True
+1122,Production managers and directors in construction,98.5,17.82,25.93,34.66,3841.0,0.7,110.0,20.68,26.72,35.66,4366.8,,0.43,-0.03,0.26,False,25.3,median,-0.03,1.59,0.54,0.3,,,oversupply / easy entry,0.54,0.58,0.0,False
+2129,Engineering professionals n.e.c.,130.0,17.68,25.72,32.48,4966.0,1.1,172.0,20.48,26.47,33.78,6545.85,0.95,0.41,-0.04,0.41,False,23.42,median,-0.04,4.08,2.72,2.79,-0.15,0.0,oversupply / easy entry,2.72,4.44,0.0,False
+7114,Pharmacy and other dispensing assistants,50.5,7.48,10.9,12.3,1459.3,,49.0,8.68,11.21,11.83,1393.1,,0.4,-0.05,-0.7,False,1.47,median,-0.05,-0.43,-1.97,-1.72,,,demand falling,-1.97,0.0,0.0,False
+6125,Teaching assistants,325.0,8.33,12.13,14.52,8059.7,0.4,329.0,9.64,12.46,14.39,8586.5,0.3,0.38,-0.07,-0.28,False,4.02,median,-0.07,0.17,-0.4,-1.11,-0.1,-0.65,demand falling,-0.4,0.05,0.0,False
+8139,Assemblers and routine operatives n.e.c.,100.5,8.5,12.36,15.44,3933.7,2.45,114.5,9.82,12.69,15.59,4491.15,2.15,0.37,-0.08,-0.01,False,5.23,median,-0.08,1.88,0.6,0.59,-0.3,1.2,oversupply / easy entry,0.6,0.0,0.0,False
+5323,Painters and decorators,30.5,10.13,14.75,17.3,1234.1,,23.0,11.71,15.14,16.79,915.5,,0.37,-0.08,-0.57,False,6.43,median,-0.08,-3.95,-5.48,-5.24,,,demand falling,-5.48,1.36,0.0,False
+6212,Travel agents,38.0,8.43,12.28,15.7,1237.2,,28.5,9.75,12.59,16.14,927.9,,0.36,-0.09,0.25,False,5.78,median,-0.09,-4.03,-5.33,-5.31,,,demand falling,-5.33,0.0,0.0,False
+5436,Catering and bar managers,68.5,8.64,12.59,15.82,2514.25,,54.5,9.98,12.9,14.75,1912.95,,0.36,-0.1,-1.14,False,4.39,median,-0.1,-3.21,-5.14,-4.5,,,demand falling,-5.14,11.02,0.0,True
+8133,Routine inspectors and testers,43.0,10.52,15.31,20.64,1700.65,2.45,55.5,12.13,15.68,19.78,2152.65,1.75,0.34,-0.11,-0.75,False,9.42,median,-0.11,3.71,2.12,2.43,-0.7,0.8,oversupply / easy entry,2.12,0.0,0.0,False
+9241,Security guards and related occupations,134.5,8.35,12.15,15.56,5642.2,1.55,112.5,9.62,12.44,15.34,4418.1,1.3,0.34,-0.12,-0.35,False,4.98,median,-0.12,-2.52,-4.74,-3.81,-0.25,0.35,demand falling,-4.74,0.0,0.0,False
+8141,"Scaffolders, stagers and riggers",15.5,13.1,19.08,22.68,673.35,4.25,18.5,15.1,19.53,24.31,823.1,4.5,0.33,-0.12,0.85,False,13.94,median,-0.12,2.56,1.6,1.27,0.25,3.55,oversupply / easy entry,1.6,0.0,0.0,False
+5114,Groundsmen and greenkeepers,39.5,8.36,12.17,14.39,1491.1,1.25,44.0,9.62,12.44,14.21,1658.4,1.1,0.31,-0.15,-0.33,False,3.84,median,-0.15,1.55,0.22,0.27,-0.15,0.15,oversupply / easy entry,0.22,0.21,0.0,False
+4129,Financial administrative occupations n.e.c.,125.0,9.58,13.95,17.8,3880.95,0.8,119.5,11.01,14.23,17.47,3825.1,0.5,0.29,-0.17,-0.41,False,7.11,median,-0.17,-0.64,-1.52,-1.93,-0.3,-0.45,demand falling,-1.52,0.0,0.0,False
+2424,Business and financial project management professionals,192.0,21.47,31.26,42.61,6979.35,,259.5,24.66,31.87,42.23,9500.85,,0.28,-0.18,-0.28,False,31.87,median,-0.18,4.4,3.2,3.11,,,oversupply / easy entry,3.2,3.47,0.0,False
+5221,Metal machining setters and setter-operators,59.5,11.08,16.13,19.03,2519.6,4.5,52.5,12.72,16.43,19.23,2199.6,3.6,0.27,-0.19,0.01,False,8.87,median,-0.19,-1.77,-3.23,-3.06,-0.9,2.65,demand falling,-3.23,0.79,0.0,False
+4212,Legal secretaries,28.5,9.77,14.23,17.12,887.15,,26.0,11.22,14.49,17.3,820.3,,0.27,-0.19,0.0,False,6.94,median,-0.19,-1.3,-2.42,-2.59,,,demand falling,-2.42,0.0,0.0,False
+8125,Metal working machine operatives,26.0,8.98,13.08,17.07,1092.7,4.35,20.0,10.3,13.32,16.31,819.05,3.4,0.26,-0.19,-0.8,False,5.94,median,-0.19,-3.68,-5.34,-4.97,-0.95,2.45,demand falling,-5.34,0.0,0.0,False
+3443,Fitness instructors,22.0,8.98,13.08,,498.8,,31.0,10.3,13.31,,591.7,,0.25,-0.21,,False,,median,-0.21,5.02,1.16,3.73,,,oversupply / easy entry,1.16,0.51,0.0,False
+1131,Financial managers and directors,243.5,27.34,39.8,59.93,8508.05,,322.0,31.33,40.48,59.72,11237.8,,0.24,-0.21,-0.2,False,49.36,median,-0.21,4.07,2.75,2.79,,,oversupply / easy entry,2.75,1.83,0.0,False
+2212,Psychologists,24.5,20.86,30.37,40.36,789.95,,29.0,23.91,30.89,37.73,919.2,,0.24,-0.21,-1.11,False,27.36,median,-0.21,2.44,0.88,1.15,,,oversupply / easy entry,0.88,2.03,0.0,False
+4216,Receptionists,226.0,7.96,11.58,13.3,6407.55,0.5,262.0,9.11,11.78,13.43,7375.35,0.55,0.24,-0.21,-0.0,False,3.07,median,-0.21,2.13,0.72,0.85,0.05,-0.4,oversupply / easy entry,0.72,0.0,0.0,False
+5231,"Vehicle technicians, mechanics and electricians",104.5,10.76,15.66,18.75,4347.05,2.25,131.5,12.32,15.92,18.97,5574.25,2.5,0.24,-0.21,0.02,False,8.61,median,-0.21,3.34,2.31,2.05,0.25,1.55,oversupply / easy entry,2.31,1.77,0.0,False
+1223,Restaurant and catering establishment managers and proprietors,44.0,9.48,13.81,17.23,1724.8,,57.0,10.86,14.04,17.06,2250.3,,0.24,-0.21,-0.29,False,6.7,median,-0.21,3.77,2.56,2.48,,,oversupply / easy entry,2.56,14.61,0.0,True
+1136,Information technology and telecommunications directors,29.0,32.14,46.77,61.5,1039.6,,33.5,36.76,47.52,,1224.5,,0.23,-0.22,,False,,median,-0.22,2.08,1.06,0.8,,,oversupply / easy entry,1.06,4.8,0.0,False
+2142,Environment professionals,34.5,15.72,22.88,27.63,1262.7,,33.0,17.99,23.25,,1213.4,,0.23,-0.23,,False,,median,-0.23,-0.63,-1.88,-1.92,,,demand falling,-1.88,2.44,0.0,False
+6232,Caretakers,74.0,8.77,12.77,14.85,2297.6,1.55,70.0,10.02,12.95,15.02,2201.65,1.25,0.21,-0.25,0.01,False,4.65,median,-0.25,-0.79,-1.92,-2.08,-0.3,0.3,demand falling,-1.92,0.0,0.0,False
+4217,Typists and related keyboard occupations,35.0,8.78,12.78,15.28,1089.3,,20.0,10.02,12.96,14.66,652.2,,0.2,-0.26,-0.74,False,4.29,median,-0.26,-7.68,-8.37,-8.97,,,demand falling,-8.37,0.0,0.0,False
+5312,Bricklayers and masons,18.5,11.14,16.22,18.04,740.2,,17.5,12.73,16.44,18.55,692.7,,0.19,-0.26,0.25,False,8.19,median,-0.26,-0.79,-2.25,-2.08,,,demand falling,-2.25,12.29,0.0,True
+8116,Plastics process operatives,14.0,8.87,12.92,16.1,585.05,,12.5,10.12,13.08,,521.6,,0.18,-0.27,,False,,median,-0.27,-1.61,-2.93,-2.89,,,demand falling,-2.93,0.0,0.0,False
+3417,"Photographers, audio-visual and broadcasting equipment operators",21.0,11.56,16.82,,771.75,,20.0,13.16,17.0,,699.5,,0.15,-0.3,,False,,median,-0.3,-0.69,-2.7,-1.98,,,demand falling,-2.7,1.72,0.0,False
+5250,"Skilled metal, electrical and electronic trades supervisors",57.5,14.1,20.53,25.83,2433.65,3.2,41.0,16.04,20.73,24.1,1708.7,2.75,0.14,-0.31,-1.13,False,13.74,median,-0.31,-4.72,-6.24,-6.0,-0.45,1.8,demand falling,-6.24,0.34,0.0,False
+3545,Sales accounts and business development managers,403.5,19.61,28.54,38.66,14991.9,0.1,581.5,22.3,28.82,39.7,21661.25,0.15,0.14,-0.32,0.23,False,29.34,median,-0.32,5.36,4.09,4.07,0.05,-0.8,oversupply / easy entry,4.09,2.76,0.0,False
+5232,Vehicle body builders and repairers,21.5,10.44,15.19,17.47,884.0,,22.0,11.87,15.34,17.5,910.9,,0.13,-0.32,-0.13,False,7.13,median,-0.32,0.33,-0.88,-0.96,,,demand falling,-0.88,4.29,0.0,False
+7122,"Debt, rent and other cash collectors",20.5,8.56,12.47,14.91,723.4,,14.5,9.74,12.58,14.24,524.3,,0.13,-0.33,-0.81,False,3.88,median,-0.33,-4.83,-5.8,-6.11,,,demand falling,-5.8,0.0,0.0,False
+2462,Quality assurance and regulatory professionals,55.0,19.35,28.18,36.77,2024.6,,87.0,21.99,28.42,36.68,3170.4,,0.12,-0.33,-0.18,False,26.32,median,-0.33,6.77,5.31,5.48,,,oversupply / easy entry,5.31,3.63,0.0,False
+4123,Bank and post office clerks,165.0,10.09,14.69,18.11,5081.6,0.5,85.5,11.46,14.81,17.49,2676.15,,0.12,-0.33,-0.64,False,7.13,median,-0.33,-8.96,-10.06,-10.25,,,demand falling,-10.06,0.0,0.0,False
+8137,Sewing machinists,17.0,7.24,10.54,12.64,593.3,,20.5,8.64,11.17,12.47,704.15,,0.83,0.38,-0.34,True,2.11,p75,-0.34,2.71,1.17,1.42,,,oversupply / easy entry,1.17,0.0,0.0,False
+6121,Nursery nurses and assistants,149.0,7.0,10.2,13.56,4224.0,0.25,187.5,8.66,11.19,13.37,5522.25,0.45,1.33,0.88,-0.35,True,3.0,p75,-0.35,3.34,2.59,2.05,0.2,-0.5,oversupply / easy entry,2.59,0.7,0.0,False
+3422,"Product, clothing and related designers",26.5,12.9,18.79,25.85,971.4,,36.0,14.64,18.91,,1287.25,,0.09,-0.36,,False,,median,-0.36,4.47,2.8,3.19,,,oversupply / easy entry,2.8,3.12,0.0,False
+3234,Housing officers,43.0,12.79,18.62,22.2,1462.6,,42.0,14.5,18.73,21.44,1432.5,,0.09,-0.37,-0.65,False,11.07,median,-0.37,-0.34,-1.61,-1.62,,,demand falling,-1.61,0.15,0.0,False
+5215,Welding trades,46.0,10.5,15.28,18.41,2025.2,5.2,48.0,11.89,15.37,17.78,2093.2,4.45,0.08,-0.37,-0.64,False,7.42,median,-0.37,0.61,-0.84,-0.68,-0.75,3.5,demand falling,-0.84,5.12,0.0,False
+6139,Animal care services occupations n.e.c.,22.0,7.34,10.68,13.36,700.95,,28.5,8.82,11.4,13.15,870.45,,0.93,0.48,-0.38,True,2.79,p75,-0.38,3.77,1.83,2.48,,,oversupply / easy entry,1.83,3.04,0.0,False
+5442,Furniture makers and other craft woodworkers,12.0,9.07,13.2,,492.6,,10.5,10.26,13.26,,435.6,,0.07,-0.39,,False,,median,-0.39,-1.89,-3.05,-3.18,,,demand falling,-3.05,0.55,0.0,False
+5241,Electricians and electrical fitters,120.5,13.05,19.0,22.01,5031.05,3.2,139.5,14.77,19.09,22.11,5844.15,2.75,0.07,-0.39,-0.08,False,11.75,median,-0.39,2.11,0.85,0.83,-0.45,1.8,oversupply / easy entry,0.85,0.49,0.0,False
+3535,Taxation experts,17.5,22.22,32.35,,593.25,,16.5,25.15,32.49,,572.6,0.0,0.06,-0.39,,False,,median,-0.39,-0.84,-1.81,-2.12,,-0.95,demand falling,-1.81,17.02,0.0,True
+7113,Telephone salespersons,32.0,8.73,12.7,15.2,1062.2,,18.0,9.87,12.75,14.97,615.0,,0.06,-0.39,-0.36,False,4.61,median,-0.39,-7.89,-8.82,-9.18,,,demand falling,-8.82,0.0,0.0,False
+8132,Assemblers (vehicles and metal goods),46.0,13.22,19.24,22.85,1881.4,3.3,40.5,14.93,19.31,24.31,1641.75,2.8,0.05,-0.4,0.74,False,13.95,median,-0.4,-1.8,-3.24,-3.09,-0.5,1.85,demand falling,-3.24,0.0,0.0,False
+6148,"Undertakers, mortuary and crematorium assistants",13.0,9.84,14.32,16.84,414.4,,15.0,11.12,14.36,16.41,504.75,,0.05,-0.41,-0.51,False,6.05,median,-0.41,2.07,1.55,0.78,,,oversupply / easy entry,1.55,0.0,0.0,False
+5313,"Roofers, roof tilers and slaters",12.5,10.4,15.14,17.61,507.45,,15.0,11.75,15.19,18.22,582.8,,0.04,-0.41,0.34,False,7.85,median,-0.41,2.64,0.69,1.35,,,oversupply / easy entry,0.69,3.64,0.0,False
+6123,Playworkers,41.5,7.22,10.51,12.77,756.0,,41.5,8.74,11.29,12.52,633.85,,1.03,0.58,-0.42,True,2.16,p75,-0.42,0.0,-3.79,-1.29,,,demand falling,-3.79,0.12,0.0,False
+2442,Social workers,95.5,16.52,24.06,27.0,3141.95,,112.5,18.65,24.1,27.41,3774.25,,0.03,-0.43,0.07,False,17.05,median,-0.43,2.37,1.35,1.08,,,oversupply / easy entry,1.35,3.81,0.0,False
+5435,Cooks,67.5,7.4,10.78,12.65,1923.6,,62.0,8.7,11.25,12.4,1732.9,,0.61,0.16,-0.43,True,2.04,p75,-0.43,-1.21,-2.79,-2.49,,,demand falling,-2.79,0.0,0.0,False
+2318,Education advisers and school inspectors,19.0,18.74,27.28,,618.95,,17.0,21.14,27.33,,549.6,,0.02,-0.43,,False,,median,-0.43,-1.58,-2.99,-2.86,,,demand falling,-2.99,0.3,0.0,False
+1133,Purchasing managers and directors,42.5,21.46,31.25,41.66,1583.0,,67.0,24.21,31.29,41.12,2506.0,,0.02,-0.43,-0.33,False,30.75,median,-0.43,6.72,5.47,5.43,,,oversupply / easy entry,5.47,1.62,0.0,False
+2311,Higher education teaching professionals,163.5,23.52,34.24,42.45,4708.75,,164.5,26.49,34.24,42.8,5002.15,,-0.0,-0.45,-0.03,False,32.43,median,-0.45,0.09,-0.44,-1.2,,,demand falling,-0.44,6.96,0.0,False
+4122,"Book-keepers, payroll managers and wages clerks",272.0,11.0,16.02,21.32,8527.05,0.2,291.0,12.4,16.02,20.62,9064.65,0.3,-0.0,-0.46,-0.62,False,10.26,median,-0.46,0.97,-0.43,-0.32,0.1,-0.65,demand falling,-0.43,0.0,0.0,False
+2126,Design and development engineers,69.0,18.4,26.79,33.64,2625.55,0.8,87.0,20.71,26.76,32.84,3228.3,0.55,-0.01,-0.46,-0.49,False,22.48,median,-0.46,3.37,1.69,2.08,-0.25,-0.4,oversupply / easy entry,1.69,10.18,0.0,True
+2426,Business and related research professionals,77.0,16.13,23.48,27.53,2671.9,,100.5,18.14,23.44,27.38,3426.75,,-0.02,-0.48,-0.23,False,17.02,median,-0.48,3.88,2.31,2.59,,,oversupply / easy entry,2.31,0.29,0.0,False
+2461,Quality control and planning engineers,31.0,16.56,24.12,28.39,1173.3,,43.0,18.62,24.07,28.9,1627.3,,-0.03,-0.48,0.1,False,18.54,median,-0.48,4.79,3.48,3.5,,,oversupply / easy entry,3.48,3.77,0.0,False
+1242,"Residential, day and domiciliary  care managers and proprietors",53.5,14.57,21.2,26.08,1948.95,,54.0,16.38,21.16,25.87,2024.8,,-0.03,-0.48,-0.26,False,15.51,median,-0.48,0.13,-0.76,-1.15,,,demand falling,-0.76,0.77,0.0,False
+2463,Environmental health professionals,11.0,17.0,24.75,,387.7,,11.0,19.11,24.7,,387.2,,-0.03,-0.49,,False,,median,-0.49,0.0,-1.33,-1.29,,,demand falling,-1.33,0.3,0.0,False
+4131,Records clerks and assistants,141.0,9.73,14.16,17.16,4511.2,0.55,133.0,10.94,14.13,16.9,4375.9,0.45,-0.04,-0.49,-0.37,False,6.53,median,-0.49,-0.83,-1.74,-2.12,-0.1,-0.5,demand falling,-1.74,0.0,0.0,False
+5245,IT engineers,14.0,13.22,19.25,,524.85,,14.5,14.85,19.19,,533.35,,-0.04,-0.5,,False,,median,-0.5,0.5,-1.08,-0.78,,,demand falling,-1.08,1.96,0.0,False
+6143,Dental nurses,37.5,8.98,13.08,15.5,1168.25,,43.5,10.09,13.04,15.16,1326.75,,-0.05,-0.5,-0.47,False,4.8,median,-0.5,2.14,0.53,0.86,,,oversupply / easy entry,0.53,2.17,0.0,False
+3531,"Estimators, valuers and assessors",48.0,13.4,19.5,26.67,1718.4,,48.0,15.04,19.44,24.71,1759.2,,-0.05,-0.5,-1.23,False,14.34,median,-0.5,0.0,-0.97,-1.29,,,demand falling,-0.97,0.53,0.0,False
+7129,Sales related occupations n.e.c.,27.0,8.93,13.0,17.65,889.0,,26.0,10.02,12.96,15.88,843.7,,-0.05,-0.51,-1.64,False,5.52,median,-0.51,-0.54,-2.05,-1.82,,,demand falling,-2.05,0.0,0.0,False
+3131,IT operations technicians,99.0,13.76,20.04,26.1,3554.1,0.75,119.0,15.44,19.95,26.13,4343.3,0.6,-0.07,-0.52,-0.13,False,15.76,median,-0.52,2.66,1.6,1.38,-0.15,-0.35,oversupply / easy entry,1.6,0.97,0.0,False
+3313,Fire service officers (watch manager and below),65.0,14.15,20.6,24.21,2343.9,1.0,53.5,15.86,20.49,24.09,2010.1,1.5,-0.07,-0.53,-0.22,False,13.72,median,-0.53,-2.74,-3.48,-4.03,0.5,0.55,demand falling,-3.48,0.04,0.0,False
+3412,"Authors, writers and translators",16.5,13.74,20.0,,508.1,,17.5,15.4,19.9,,569.75,,-0.08,-0.53,,False,,median,-0.53,0.84,0.34,-0.44,,,oversupply / easy entry,0.34,3.62,0.0,False
+8121,Paper and wood machine operatives,23.0,8.75,12.74,16.07,950.8,2.85,16.5,9.8,12.66,,672.5,,-0.09,-0.54,,False,,median,-0.54,-4.63,-6.14,-5.92,,,demand falling,-6.14,0.0,0.0,False
+4135,Library clerks and assistants,32.5,8.96,13.05,15.01,779.85,,24.0,10.04,12.97,14.65,568.6,,-0.09,-0.54,-0.49,False,4.29,median,-0.54,-4.24,-5.72,-5.53,,,demand falling,-5.72,0.0,0.0,False
+6141,Nursing auxiliaries and assistants,378.0,9.43,13.72,16.45,11491.2,1.3,389.0,10.54,13.62,16.05,12154.25,1.5,-0.11,-0.56,-0.49,False,5.69,median,-0.56,0.41,-0.5,-0.88,0.2,0.55,demand falling,-0.5,3.21,0.0,False
+2133,IT specialist managers,158.5,21.62,31.48,41.92,5904.15,0.4,167.0,24.16,31.22,40.86,6204.8,0.45,-0.12,-0.57,-0.51,False,30.5,median,-0.57,0.75,-0.6,-0.54,0.05,-0.5,demand falling,-0.6,1.67,0.0,False
+2431,Architects,30.5,18.54,26.99,,1100.6,,39.0,20.71,26.76,33.02,1426.0,,-0.12,-0.58,,False,22.66,median,-0.58,3.57,2.46,2.29,,,oversupply / easy entry,2.46,3.98,0.0,False
+1132,Marketing and sales directors,144.5,32.53,47.34,65.1,5325.45,,206.5,36.32,46.93,64.49,7515.1,,-0.12,-0.58,-0.28,False,54.13,median,-0.58,5.23,3.73,3.95,,,oversupply / easy entry,3.73,3.06,0.0,False
+3544,Estate agents and auctioneers,19.0,10.34,15.06,,640.3,,29.5,11.55,14.93,,945.5,,-0.13,-0.58,,False,,median,-0.58,6.49,4.42,5.2,,,oversupply / easy entry,4.42,0.6,0.0,False
+3537,Financial and accounting technicians,35.5,19.45,28.33,39.26,1244.5,,32.5,21.7,28.04,,1096.7,,-0.15,-0.6,,False,,median,-0.6,-1.25,-3.1,-2.54,,,demand falling,-3.1,3.92,0.0,False
+2473,Advertising accounts managers and creative directors,20.0,18.54,27.0,,701.0,,27.0,20.68,26.72,,953.1,,-0.15,-0.6,,False,,median,-0.6,4.38,3.18,3.09,,,oversupply / easy entry,3.18,6.23,0.0,False
+4113,Local government administrative occupations,133.0,11.31,16.47,19.77,4311.6,0.6,66.0,12.61,16.3,19.62,2141.7,,-0.15,-0.6,-0.26,False,9.25,median,-0.6,-9.53,-10.82,-10.81,,,demand falling,-10.82,0.0,0.0,False
+4161,Office managers,157.0,13.7,19.94,26.2,5526.0,0.35,188.0,15.27,19.73,25.65,6663.35,0.4,-0.15,-0.61,-0.45,False,15.29,median,-0.61,2.61,1.4,1.32,0.05,-0.55,oversupply / easy entry,1.4,1.44,0.0,False
+5314,Plumbers and heating and ventilating engineers,61.5,12.98,18.9,22.23,2454.3,1.9,57.5,14.46,18.69,21.47,2314.15,1.55,-0.16,-0.61,-0.65,False,11.1,median,-0.61,-0.96,-2.14,-2.24,-0.35,0.6,demand falling,-2.14,0.53,0.0,False
+4114,Officers of non-governmental organisations,12.5,11.82,17.21,,345.25,,10.0,13.16,17.0,,260.0,,-0.17,-0.63,,False,,median,-0.63,-3.14,-5.28,-4.42,,,demand falling,-5.28,1.13,0.0,False
+7211,Call and contact centre occupations,49.5,8.41,12.25,14.56,1637.9,,45.0,9.36,12.1,14.51,1493.2,,-0.17,-0.63,-0.2,False,4.15,median,-0.63,-1.35,-2.62,-2.64,,,demand falling,-2.62,0.0,0.0,False
+7125,Merchandisers and window dressers,18.0,8.43,12.27,,514.8,,19.0,9.38,12.12,,563.3,,-0.18,-0.63,,False,,median,-0.63,0.78,-0.01,-0.51,,,demand falling,-0.01,0.71,0.0,False
+4151,Sales administrators,61.0,9.66,14.06,17.21,2135.0,,73.5,10.74,13.87,16.54,2535.85,,-0.19,-0.65,-0.71,False,6.18,median,-0.65,2.7,1.18,1.41,,,oversupply / easy entry,1.18,2.32,0.0,False
+8142,Road construction operatives,17.5,10.74,15.63,18.5,774.2,5.0,22.0,11.92,15.41,18.32,1018.6,4.45,-0.2,-0.66,-0.29,False,7.96,median,-0.66,3.32,2.69,2.04,-0.55,3.5,oversupply / easy entry,2.69,0.0,0.0,False
+9242,Parking and civil enforcement occupations,16.0,8.94,13.0,15.75,592.8,,11.5,9.9,12.79,14.64,385.6,,-0.23,-0.69,-1.19,False,4.27,median,-0.69,-4.61,-7.27,-5.89,,,demand falling,-7.27,0.0,0.0,False
+9120,Elementary construction occupations,70.5,8.88,12.92,15.57,2925.15,2.45,79.5,9.84,12.71,15.36,3234.0,2.05,-0.23,-0.69,-0.34,False,5.0,median,-0.69,1.73,0.14,0.44,-0.4,1.1,oversupply / easy entry,0.14,0.0,0.0,False
+3116,"Planning, process and production technicians",33.0,13.06,19.01,23.71,1282.05,1.55,37.5,14.46,18.69,23.23,1447.95,,-0.25,-0.7,-0.44,False,12.86,median,-0.7,1.84,0.45,0.56,,,oversupply / easy entry,0.45,1.56,0.0,False
+2150,Research and development managers,40.5,22.24,32.39,40.75,1474.25,,59.0,24.64,31.84,38.91,2131.45,,-0.25,-0.7,-0.81,False,28.54,median,-0.7,5.52,4.1,4.24,,,oversupply / easy entry,4.1,2.52,0.0,False
+4215,Personal assistants and other secretaries,241.5,10.97,15.97,20.88,7015.4,0.2,218.5,12.14,15.7,20.56,5953.3,0.25,-0.25,-0.7,-0.37,False,10.19,median,-0.7,-1.42,-3.63,-2.71,0.05,-0.7,demand falling,-3.63,0.52,0.0,False
+3119,"Science, engineering and production technicians n.e.c.",131.5,11.64,16.94,22.03,4970.7,1.75,150.5,12.88,16.64,20.97,5838.1,1.85,-0.25,-0.7,-0.85,False,10.6,median,-0.7,1.95,1.02,0.66,0.1,0.9,oversupply / easy entry,1.02,0.22,0.0,False
+1121,Production managers and directors in manufacturing,406.0,20.24,29.47,43.17,15304.0,0.55,562.0,22.32,28.85,44.31,20427.9,0.55,-0.3,-0.75,0.23,False,33.95,median,-0.75,4.75,2.9,3.47,0.0,-0.4,oversupply / easy entry,2.9,0.42,0.0,False
+4133,Stock control clerks and assistants,69.5,9.5,13.84,17.3,2568.15,1.25,76.5,10.48,13.54,16.36,2764.6,1.1,-0.31,-0.76,-0.94,False,6.0,median,-0.76,1.38,-0.25,0.09,-0.15,0.15,demand falling,-0.25,0.0,0.0,False
+3217,Pharmaceutical technicians,13.0,10.32,15.02,,438.75,,21.5,11.37,14.69,,726.9,,-0.31,-0.76,,False,,median,-0.76,7.45,6.17,6.17,,,oversupply / easy entry,6.17,0.96,0.0,False
+9132,Industrial cleaning process occupations,15.0,7.72,11.24,13.07,540.0,,20.0,8.5,10.99,12.51,664.8,2.45,-0.32,-0.77,-0.76,False,2.15,median,-0.77,4.2,1.71,2.91,,1.5,oversupply / easy entry,1.71,0.0,0.0,False
+1115,Chief executives and senior officials,70.0,41.04,59.72,90.69,2522.5,,91.5,45.18,58.41,84.59,3178.95,,-0.32,-0.77,-1.14,False,74.22,median,-0.77,3.9,2.05,2.61,,,oversupply / easy entry,2.05,8.25,0.0,False
+3122,Draughtspersons,32.0,13.44,19.57,23.91,1200.0,,34.0,14.77,19.09,22.56,1317.5,,-0.36,-0.81,-0.97,False,12.19,median,-0.81,0.87,0.04,-0.42,,,oversupply / easy entry,0.04,1.8,0.0,False
+2219,Health professionals n.e.c.,22.5,16.76,24.41,28.86,728.8,,39.5,18.42,23.8,28.27,1310.25,,-0.36,-0.81,-0.45,False,17.9,median,-0.81,8.37,7.43,7.09,,,oversupply / easy entry,7.43,9.23,0.0,False
+4134,Transport and distribution clerks and assistants,53.0,10.58,15.41,19.01,2016.65,1.65,59.5,11.62,15.02,18.38,2296.65,1.35,-0.36,-0.81,-0.63,False,8.01,median,-0.81,1.67,0.57,0.38,-0.3,0.4,oversupply / easy entry,0.57,1.47,0.0,False
+2231,Nurses,746.0,16.07,23.39,27.15,23534.95,0.9,913.0,17.63,22.78,26.97,28835.2,0.85,-0.37,-0.83,-0.24,False,16.61,median,-0.83,2.93,1.64,1.64,-0.05,-0.1,oversupply / easy entry,1.64,23.89,0.0,True
+3563,Vocational and industrial trainers and instructors,112.0,13.5,19.64,25.1,3812.9,,122.0,14.79,19.11,23.64,4179.25,,-0.39,-0.84,-1.0,False,13.28,median,-0.84,1.23,0.01,-0.06,,,oversupply / easy entry,0.01,0.45,0.0,False
+2119,Natural and social science professionals n.e.c.,53.5,17.97,26.16,31.51,1906.05,,48.5,19.68,25.43,30.93,1745.95,,-0.4,-0.86,-0.42,False,20.56,median,-0.86,-1.39,-2.55,-2.68,,,demand falling,-2.55,47.85,0.0,True
+9235,Refuse and salvage occupations,27.5,8.9,12.95,15.08,1086.8,2.1,19.5,9.74,12.58,13.96,762.65,1.95,-0.41,-0.87,-1.24,False,3.6,median,-0.87,-4.79,-6.24,-6.08,-0.15,1.0,demand falling,-6.24,0.0,0.0,False
+4124,Finance officers,21.0,12.48,18.17,22.03,691.2,,22.0,13.65,17.64,20.56,703.05,,-0.42,-0.87,-1.13,False,10.19,median,-0.87,0.67,-1.07,-0.62,,,demand falling,-1.07,0.0,0.0,False
+2471,"Journalists, newspaper and periodical editors",53.5,16.62,24.19,32.7,1851.4,,45.0,18.16,23.48,30.9,1574.15,,-0.42,-0.88,-0.95,False,20.53,median,-0.88,-2.44,-3.6,-3.73,,,demand falling,-3.6,2.28,0.0,False
+3565,Inspectors of standards and regulations,20.5,14.14,20.57,23.84,742.25,,21.0,15.44,19.95,,738.05,,-0.43,-0.89,,False,,median,-0.89,0.34,-1.39,-0.94,,,demand falling,-1.39,3.58,0.0,False
+3416,"Arts officers, producers and directors",21.0,16.38,23.85,,755.4,,21.0,17.9,23.13,,749.85,,-0.44,-0.89,,False,,median,-0.89,0.0,-1.41,-1.29,,,demand falling,-1.41,9.07,0.0,False
+3218,Medical and dental technicians,26.5,13.2,19.21,25.52,878.6,,22.0,14.4,18.61,,777.7,,-0.45,-0.9,,False,,median,-0.9,-2.62,-3.04,-3.91,,,demand falling,-3.04,2.21,0.0,False
+4213,School secretaries,29.0,9.34,13.6,16.53,815.2,,21.5,10.2,13.17,15.48,633.65,,-0.45,-0.9,-1.09,False,5.11,median,-0.9,-4.18,-4.84,-5.47,,,demand falling,-4.84,0.0,0.0,False
+1161,Managers and directors in transport and distribution,64.5,16.3,23.73,31.95,2576.85,,69.5,17.77,22.96,30.85,2776.15,1.1,-0.47,-0.92,-0.65,False,20.48,median,-0.92,1.07,-0.24,-0.21,,0.15,demand falling,-0.24,0.96,0.0,False
+2222,Occupational therapists,25.0,16.74,24.38,27.68,803.1,,34.5,18.25,23.59,26.65,1090.35,,-0.47,-0.92,-0.69,False,16.28,median,-0.92,4.71,3.16,3.42,,,oversupply / easy entry,3.16,7.52,0.0,False
+2436,Construction project managers and related professionals,19.5,17.56,25.58,,759.55,,23.0,19.14,24.74,,883.7,,-0.47,-0.93,,False,,median,-0.93,2.39,0.88,1.1,,,oversupply / easy entry,0.88,6.24,0.0,False
+3113,Engineering technicians,78.5,14.93,21.73,26.31,3124.3,2.45,80.5,16.22,20.96,25.91,3163.5,1.85,-0.51,-0.97,-0.36,False,15.55,median,-0.97,0.36,-1.13,-0.93,-0.6,0.9,demand falling,-1.13,3.02,0.0,False
+2134,IT project and programme managers,19.0,24.34,35.41,,693.1,,20.5,26.4,34.13,,742.2,,-0.53,-0.98,,False,,median,-0.98,1.09,-0.33,-0.2,,,demand falling,-0.33,31.63,0.0,True
+5242,Telecommunications engineers,41.5,14.26,20.74,24.19,1635.1,2.8,17.5,15.47,19.99,,704.25,,-0.53,-0.98,,False,,median,-0.98,-11.61,-12.65,-12.89,,,demand falling,-12.65,8.88,0.0,False
+3562,Human resources and industrial relations officers,118.5,13.27,19.32,24.47,4208.5,,155.0,14.38,18.59,23.33,5564.7,,-0.54,-1.0,-0.83,False,12.97,median,-1.0,3.91,2.76,2.62,,,oversupply / easy entry,2.76,1.46,0.0,False
+2413,Solicitors,80.0,21.22,30.89,41.87,2744.0,,83.0,22.99,29.71,42.54,2805.5,,-0.55,-1.01,0.08,False,32.18,median,-1.01,0.53,-0.99,-0.76,,,demand falling,-0.99,5.39,0.0,False
+3115,Quality assurance technicians,22.0,12.34,17.98,21.67,829.5,,32.0,13.38,17.28,20.35,1241.5,,-0.56,-1.01,-1.04,False,9.99,median,-1.01,5.5,4.62,4.21,,,oversupply / easy entry,4.62,1.89,0.0,False
+3233,Child and early years officers,31.5,11.3,16.45,19.72,995.15,,38.5,12.22,15.8,18.6,1191.8,,-0.57,-1.03,-0.98,False,8.23,median,-1.03,2.91,1.3,1.62,,,oversupply / easy entry,1.3,0.0,0.0,False
+5316,"Glaziers, window fabricators and fitters",22.0,9.02,13.13,15.65,924.0,2.3,19.5,9.76,12.61,14.4,805.55,,-0.58,-1.03,-1.33,False,4.04,median,-1.03,-1.71,-3.25,-3.0,,,demand falling,-3.25,2.05,0.0,False
+2221,Physiotherapists,42.0,17.04,24.8,29.87,1321.15,,55.5,18.42,23.81,28.35,1748.25,,-0.58,-1.03,-0.89,False,17.99,median,-1.03,4.06,2.77,2.78,,,oversupply / easy entry,2.77,8.71,0.0,False
+2312,Further education teaching professionals,129.0,18.74,27.28,33.25,3586.0,,137.5,20.22,26.13,32.78,3844.5,,-0.61,-1.06,-0.35,False,22.42,median,-1.06,0.92,-0.31,-0.37,,,demand falling,-0.31,0.21,0.0,False
+2425,"Actuaries, economists and statisticians",16.5,21.73,31.62,,592.35,,29.0,23.43,30.29,,1041.0,,-0.62,-1.07,,False,,median,-1.07,8.39,7.08,7.1,,,oversupply / easy entry,7.08,12.67,0.0,True
+3539,Business and related associate professionals n.e.c.,109.0,13.43,19.56,25.79,3805.3,,183.0,14.5,18.73,24.04,6377.9,,-0.62,-1.07,-1.15,False,13.68,median,-1.07,7.68,6.35,6.4,,,oversupply / easy entry,6.35,1.94,0.0,False
+3213,Paramedics,17.5,17.65,25.7,27.11,704.3,3.8,28.0,19.04,24.6,26.69,1072.5,3.2,-0.62,-1.08,-0.37,False,16.33,median,-1.08,6.94,4.88,5.66,-0.6,2.25,oversupply / easy entry,4.88,7.82,0.0,False
+2434,Chartered surveyors,62.0,17.04,24.81,31.63,2309.65,,66.5,18.37,23.73,30.51,2476.5,,-0.63,-1.08,-0.66,False,20.15,median,-1.08,1.01,-0.31,-0.28,,,demand falling,-0.31,0.62,0.0,False
+2444,Clergy,37.5,12.18,17.73,22.53,1220.0,,43.0,13.12,16.95,21.79,1352.7,,-0.64,-1.09,-0.63,False,11.42,median,-1.09,1.97,0.18,0.69,,,oversupply / easy entry,0.18,0.02,0.0,False
+8129,Plant and machine operatives n.e.c.,17.0,9.98,14.53,,681.7,3.3,13.5,10.74,13.88,,539.65,,-0.65,-1.1,,False,,median,-1.1,-3.24,-4.59,-4.53,,,demand falling,-4.59,0.0,0.0,False
+2317,Senior professionals of educational establishments,90.0,29.57,43.04,54.44,2847.5,,103.5,31.81,41.11,51.65,3363.75,,-0.66,-1.11,-0.9,False,41.28,median,-1.11,2.02,1.1,0.73,,,oversupply / easy entry,1.1,0.25,0.0,False
+4162,Office supervisors,33.0,11.6,16.89,22.0,1181.4,,35.0,12.48,16.12,19.49,1266.8,1.0,-0.66,-1.12,-1.86,False,9.13,median,-1.12,0.84,-0.31,-0.44,,0.05,demand falling,-0.31,0.0,0.0,False
+1221,Hotel and accommodation managers and proprietors,20.5,12.11,17.63,,768.9,,20.0,13.02,16.82,,765.3,,-0.66,-1.12,,False,,median,-1.12,-0.35,-1.38,-1.64,,,demand falling,-1.38,8.0,0.0,False
+4211,Medical secretaries,42.5,10.61,15.44,16.23,1287.8,,43.5,11.4,14.73,15.9,1304.85,,-0.68,-1.13,-0.44,False,5.54,median,-1.13,0.33,-1.12,-0.95,,,demand falling,-1.12,0.0,0.0,False
+3132,IT user support technicians,110.5,13.92,20.26,25.71,4044.3,0.8,139.0,14.94,19.31,24.29,5108.05,0.6,-0.68,-1.14,-0.96,False,13.92,median,-1.14,3.33,2.08,2.05,-0.2,-0.35,oversupply / easy entry,2.08,1.2,0.0,False
+2139,Information technology and telecommunications professionals n.e.c.,89.0,19.02,27.68,38.88,3280.65,,109.0,20.4,26.37,34.75,3918.9,,-0.69,-1.15,-1.74,False,24.39,median,-1.15,2.94,1.26,1.65,,,oversupply / easy entry,1.26,8.38,0.0,False
+2443,Probation officers,11.0,16.57,24.12,26.67,380.05,,11.5,17.76,22.96,25.07,379.45,,-0.71,-1.16,-1.03,False,14.71,median,-1.16,0.64,-1.33,-0.65,,,demand falling,-1.33,0.0,0.0,False
+3319,Protective service associate professionals n.e.c.,23.0,15.32,22.29,28.25,895.85,1.5,25.5,16.42,21.21,24.67,927.5,,-0.71,-1.16,-2.07,False,14.31,median,-1.16,1.48,-0.81,0.2,,,demand falling,-0.81,0.81,0.0,False
+3567,Health and safety officers,25.0,16.18,23.55,29.3,893.75,,33.5,17.34,22.4,28.37,1227.75,,-0.71,-1.16,-0.6,False,18.01,median,-1.16,4.27,3.33,2.98,,,oversupply / easy entry,3.33,1.63,0.0,False
+4132,Pensions and insurance clerks and assistants,39.5,10.7,15.58,20.22,1340.95,,36.0,11.47,14.82,17.31,1229.4,0.55,-0.71,-1.17,-2.34,False,6.95,median,-1.17,-1.32,-2.54,-2.6,,-0.4,demand falling,-2.54,0.0,0.0,False
+3231,Youth and community workers,87.0,11.83,17.23,20.52,2478.6,,81.0,12.64,16.34,19.48,2316.0,,-0.76,-1.21,-0.89,False,9.11,median,-1.21,-1.02,-2.27,-2.3,,,demand falling,-2.27,0.16,0.0,False
+2137,Web design and development professionals,33.5,15.04,21.9,28.66,1202.65,,50.0,16.04,20.72,26.2,1827.55,,-0.79,-1.24,-1.42,False,15.84,median,-1.24,5.89,4.85,4.6,,,oversupply / easy entry,4.85,12.42,0.0,True
+3239,Welfare and housing associate professionals n.e.c.,108.0,11.32,16.49,20.09,3159.1,,110.5,12.07,15.6,17.96,3394.95,,-0.79,-1.24,-1.74,False,7.6,median,-1.24,0.33,-0.27,-0.96,,,demand falling,-0.27,0.06,0.0,False
+1162,Managers and directors in storage and warehousing,92.5,12.96,18.86,25.59,3672.25,0.65,129.0,13.8,17.83,22.89,5101.8,0.8,-0.8,-1.26,-1.73,False,12.52,median,-1.26,4.87,3.5,3.58,0.15,-0.15,oversupply / easy entry,3.5,0.94,0.0,False
+2211,Medical practitioners,234.5,30.36,44.19,64.75,8489.65,1.15,269.5,32.28,41.74,59.47,9702.0,1.05,-0.81,-1.26,-1.35,False,49.11,median,-1.26,2.01,0.62,0.72,-0.1,0.1,oversupply / easy entry,0.62,28.56,0.0,True
+3520,Legal associate professionals,53.5,13.86,20.18,28.37,1803.05,,65.5,14.74,19.05,23.81,2266.0,,-0.82,-1.28,-2.62,False,13.45,median,-1.28,2.93,2.01,1.65,,,oversupply / easy entry,2.01,1.07,0.0,False
+3312,Police officers (sergeant and below),237.5,18.08,26.32,29.21,9846.75,2.0,224.5,19.2,24.82,26.81,9313.4,2.0,-0.83,-1.29,-1.36,False,16.45,median,-1.29,-0.8,-2.1,-2.09,0.0,1.05,demand falling,-2.1,0.0,0.0,False
+2232,Midwives,45.5,18.88,27.49,30.65,1371.95,,50.5,20.06,25.91,29.56,1525.1,,-0.84,-1.29,-0.66,False,19.19,median,-1.29,1.5,0.21,0.21,,,oversupply / easy entry,0.21,7.61,0.0,False
+3315,Police community support officers,16.5,13.27,19.32,19.96,626.1,,15.0,14.09,18.21,19.59,546.9,,-0.84,-1.29,-0.42,False,9.22,median,-1.29,-1.35,-3.22,-2.64,,,demand falling,-3.22,0.0,0.0,False
+1181,Health services and public health managers and directors,49.0,23.29,33.9,43.39,1759.3,,46.0,24.72,31.95,40.57,1653.65,,-0.84,-1.3,-1.1,False,30.21,median,-1.3,-0.9,-2.19,-2.19,,,demand falling,-2.19,0.72,0.0,False
+2216,Veterinarians,10.5,18.27,26.61,,393.9,,20.5,19.4,25.07,30.56,732.85,,-0.85,-1.3,,False,20.2,median,-1.3,10.03,7.97,8.74,,,oversupply / easy entry,7.97,24.09,0.0,True
+1135,Human resource managers and directors,88.5,23.16,33.72,45.42,3159.15,,137.0,24.57,31.76,41.58,4850.2,,-0.85,-1.31,-1.4,False,31.22,median,-1.31,6.44,5.01,5.15,,,oversupply / easy entry,5.01,2.36,0.0,False
+3534,Finance and investment analysts and advisers,99.5,17.99,26.19,36.19,3482.3,,127.5,19.08,24.66,32.63,4560.5,,-0.86,-1.31,-1.62,False,22.26,median,-1.31,3.61,2.62,2.32,,,oversupply / easy entry,2.62,16.47,0.0,True
+3541,Buyers and procurement officers,50.0,14.6,21.25,26.76,1817.5,,59.5,15.48,20.0,24.54,2183.65,,-0.86,-1.31,-1.38,False,14.17,median,-1.31,2.52,1.35,1.23,,,oversupply / easy entry,1.35,2.49,0.0,False
+3111,Laboratory technicians,60.0,9.98,14.52,20.01,2052.0,0.85,68.5,10.58,13.67,16.78,2397.75,0.65,-0.86,-1.31,-2.63,False,6.42,median,-1.31,1.91,0.94,0.62,-0.2,-0.3,oversupply / easy entry,0.94,1.2,0.0,False
+3421,Graphic designers,33.5,12.57,18.3,22.24,1220.85,,51.5,13.31,17.2,21.29,1854.1,,-0.88,-1.33,-0.78,False,10.92,median,-1.33,6.34,4.84,5.05,,,oversupply / easy entry,4.84,10.56,0.0,True
+3543,Marketing associate professionals,109.5,13.47,19.62,25.13,3788.15,,149.5,14.26,18.44,22.68,5203.3,,-0.88,-1.33,-1.6,False,12.32,median,-1.33,4.55,3.33,3.26,,,oversupply / easy entry,3.33,5.63,0.0,False
+2122,Mechanical engineers,39.5,19.76,28.77,36.52,1536.55,,33.0,20.92,27.04,,1251.1,,-0.88,-1.34,,False,,median,-1.34,-2.54,-4.2,-3.82,,,demand falling,-4.2,10.7,0.0,True
+4138,Human resources administrative occupations,19.0,10.04,14.61,17.46,625.4,,23.0,10.59,13.68,15.78,755.55,,-0.93,-1.39,-1.58,False,5.42,median,-1.39,2.77,1.43,1.48,,,oversupply / easy entry,1.43,0.0,0.0,False
+2213,Pharmacists,37.0,20.01,29.12,34.58,1279.05,,47.0,21.08,27.24,31.94,1568.6,,-0.95,-1.4,-1.27,False,21.58,median,-1.4,3.48,1.65,2.19,,,oversupply / easy entry,1.65,2.64,0.0,False
+2314,Secondary education teaching professionals,454.5,22.06,32.13,38.21,13086.9,,476.0,23.26,30.05,36.0,13684.85,0.1,-0.95,-1.4,-1.0,False,25.63,median,-1.4,0.66,-0.67,-0.62,,-0.85,demand falling,-0.67,1.23,0.0,False
+3235,Counsellors,12.0,13.75,20.01,,314.4,,15.5,14.46,18.69,21.56,393.2,,-0.97,-1.43,,False,11.2,median,-1.43,3.72,1.94,2.44,,,oversupply / easy entry,1.94,0.54,0.0,False
+1150,Financial institution managers and directors,104.0,23.5,34.19,54.76,3613.85,,70.5,24.7,31.92,46.11,2478.75,,-0.98,-1.43,-2.57,False,35.74,median,-1.43,-5.4,-6.55,-6.69,,,demand falling,-6.55,0.61,0.0,False
+9251,Shelf fillers,60.5,8.35,12.16,13.87,1625.75,,44.5,8.77,11.33,12.22,1086.9,1.25,-1.0,-1.45,-1.94,False,1.86,median,-1.45,-4.29,-6.9,-5.58,,0.3,demand falling,-6.9,0.0,0.0,False
+3121,Architectural and town planning technicians,15.0,13.73,19.98,,545.25,,17.5,14.4,18.61,,632.4,,-1.01,-1.47,,False,,median,-1.47,2.23,0.83,0.94,,,oversupply / easy entry,0.83,2.2,0.0,False
+5422,Printers,24.5,11.86,17.26,22.25,950.95,,16.0,12.44,16.08,,618.5,,-1.01,-1.47,,False,,median,-1.47,-5.91,-7.27,-7.19,,,demand falling,-7.27,0.51,0.0,False
+2421,Chartered and certified accountants,80.5,18.91,27.52,36.27,2817.6,,88.5,19.78,25.56,33.28,3035.55,,-1.05,-1.5,-1.37,False,22.92,median,-1.5,1.36,-0.24,0.08,,,demand falling,-0.24,25.68,0.0,True
+2315,Primary and nursery education teaching professionals,396.0,20.98,30.55,36.79,10830.6,,461.5,21.92,28.32,33.17,12833.0,,-1.08,-1.53,-1.62,False,22.81,median,-1.53,2.21,1.14,0.92,,,oversupply / easy entry,1.14,0.26,0.0,False
+3442,"Sports coaches, instructors and officials",44.0,11.8,17.17,22.01,745.75,,59.5,12.3,15.9,19.96,1053.6,,-1.09,-1.55,-1.53,False,9.6,median,-1.55,4.41,3.75,3.12,,,oversupply / easy entry,3.75,0.0,0.0,False
+3538,Financial accounts managers,110.0,17.86,26.0,35.73,3855.95,,113.5,18.62,24.07,32.14,3978.35,,-1.1,-1.55,-1.65,False,21.78,median,-1.55,0.45,-0.86,-0.84,,,demand falling,-0.86,1.84,0.0,False
+2472,Public relations professionals,28.5,15.26,22.23,,963.9,,36.0,15.9,20.56,26.53,1247.3,,-1.11,-1.56,,False,16.17,median,-1.56,3.39,2.44,2.11,,,oversupply / easy entry,2.44,3.58,0.0,False
+9249,Elementary security occupations n.e.c.,17.5,9.62,14.0,16.32,455.0,,13.5,10.0,12.92,,334.05,,-1.13,-1.59,,False,,median,-1.59,-3.64,-5.63,-4.93,,,demand falling,-5.63,0.0,0.0,False
+6142,Ambulance staff (excluding paramedics),18.0,11.12,16.2,20.19,656.8,3.3,22.0,11.52,14.88,17.41,829.2,2.7,-1.21,-1.66,-2.24,False,7.05,median,-1.66,2.91,2.08,1.62,-0.6,1.75,oversupply / easy entry,2.08,0.0,0.0,False
+1184,Social services managers and directors,15.5,19.78,28.8,,550.45,,18.5,20.44,26.44,,647.75,,-1.22,-1.67,,False,,median,-1.67,2.56,1.04,1.27,,,oversupply / easy entry,1.04,0.02,0.0,False
+8127,Printing machine assistants,18.0,9.85,14.34,,700.4,2.5,18.5,10.18,13.16,16.66,729.85,2.3,-1.22,-1.67,,False,6.29,median,-1.67,0.39,-0.72,-0.89,-0.2,1.35,demand falling,-0.72,0.0,0.0,False
+3314,Prison service officers (below principal officer),52.5,13.86,20.17,22.36,2034.35,1.1,33.0,14.31,18.49,20.59,1264.3,,-1.24,-1.69,-1.32,False,10.22,median,-1.69,-6.42,-7.88,-7.7,,,demand falling,-7.88,0.0,0.0,False
+2423,Management consultants and business analysts,133.5,20.24,29.46,39.37,4767.9,,191.5,20.86,26.95,36.06,6827.15,,-1.27,-1.72,-1.39,False,25.7,median,-1.72,5.29,3.95,4.0,,,oversupply / easy entry,3.95,17.29,0.0,True
+5319,Construction and building trades n.e.c.,35.5,11.62,16.91,,1425.3,1.6,33.5,11.94,15.44,18.59,1306.25,,-1.29,-1.75,,False,8.23,median,-1.75,-0.82,-2.55,-2.11,,,demand falling,-2.55,4.11,0.0,False
+2217,Medical radiographers,28.5,18.64,27.14,31.61,970.8,,36.0,19.15,24.73,29.32,1216.9,,-1.32,-1.77,-1.22,False,18.95,median,-1.77,3.39,1.97,2.11,,,oversupply / easy entry,1.97,34.08,0.0,True
+1241,Health care practice managers,14.5,15.9,23.16,27.74,504.8,,17.5,16.28,21.04,,589.95,,-1.36,-1.81,,False,,median,-1.81,2.72,0.94,1.44,,,oversupply / easy entry,0.94,0.89,0.0,False
+2112,Biological scientists and biochemists,60.0,19.09,27.79,34.63,2112.0,,57.0,19.51,25.21,31.4,2014.85,,-1.38,-1.83,-1.54,False,21.04,median,-1.83,-0.73,-1.98,-2.02,,,demand falling,-1.98,8.85,0.0,False
+7220,Customer service managers and supervisors,63.5,13.55,19.73,26.15,2317.9,0.6,91.0,13.84,17.89,23.44,3358.0,0.65,-1.38,-1.84,-1.7,False,13.08,median,-1.84,5.27,4.13,3.99,0.05,-0.3,oversupply / easy entry,4.13,1.63,0.0,False
+7214,Communication operators,16.0,13.26,19.3,22.61,578.8,,16.0,13.54,17.5,20.17,547.1,,-1.39,-1.85,-1.77,False,9.81,median,-1.85,0.0,-2.11,-1.29,,,demand falling,-2.11,0.0,0.0,False
+2111,Chemical scientists,16.0,16.18,23.56,,589.85,,13.0,16.42,21.23,,500.3,,-1.48,-1.93,,False,,median,-1.93,-2.92,-3.63,-4.21,,,demand falling,-3.63,14.03,0.0,True
+1172,Senior police officers,15.5,27.5,40.03,46.28,619.45,,11.0,27.79,35.92,,441.2,,-1.54,-1.99,,False,,median,-1.99,-4.78,-6.04,-6.07,,,demand falling,-6.04,0.0,0.0,False
+1251,"Property, housing and estate managers",90.5,17.2,25.05,34.81,3280.7,,113.0,17.28,22.34,29.42,4049.65,,-1.62,-2.08,-2.52,False,19.06,median,-2.08,3.22,1.75,1.94,,,oversupply / easy entry,1.75,0.49,0.0,False
+2316,Special needs education teaching professionals,32.0,21.42,31.19,37.6,858.3,,42.0,21.46,27.74,33.42,1152.75,,-1.66,-2.11,-1.81,False,23.06,median,-2.11,3.96,3.0,2.67,,,oversupply / easy entry,3.0,0.32,0.0,False
+2451,Librarians,16.5,13.32,19.38,,519.95,,13.0,13.32,17.21,,399.1,,-1.68,-2.14,,False,,median,-2.14,-3.35,-5.02,-4.64,,,demand falling,-5.02,0.51,0.0,False
+4214,Company secretaries,27.5,11.34,16.5,,616.0,,16.5,11.29,14.59,,363.45,,-1.74,-2.2,,False,,median,-2.2,-7.04,-8.57,-8.32,,,demand falling,-8.57,0.73,0.0,False
+1259,Managers and proprietors in other services n.e.c.,77.5,14.74,21.46,34.09,2875.1,,88.5,14.59,18.85,27.78,3212.55,1.15,-1.84,-2.29,-3.03,False,17.42,median,-2.29,1.91,0.29,0.63,,0.2,oversupply / easy entry,0.29,0.23,0.0,False
+2319,Teaching and other educational professionals n.e.c.,101.5,17.2,25.04,33.02,2233.15,,101.5,16.88,21.81,29.16,2355.7,,-1.95,-2.41,-1.91,False,18.79,median,-2.41,0.0,-0.54,-1.29,,,demand falling,-0.54,1.03,0.0,False
+3564,Careers advisers and vocational guidance specialists,12.0,14.0,20.38,,386.4,,15.0,13.68,17.68,,457.5,,-2.01,-2.47,,False,,median,-2.47,3.24,1.13,1.95,,,oversupply / easy entry,1.13,0.6,0.0,False
+3546,Conference and exhibition managers and organisers,29.0,12.61,18.36,23.05,959.5,,41.5,12.18,15.74,19.47,1257.75,,-2.17,-2.63,-2.53,False,9.11,median,-2.63,5.25,2.63,3.97,,,oversupply / easy entry,2.63,1.93,0.0,False
+5224,Precision instrument makers and repairers,11.5,12.96,18.88,,452.4,,10.0,12.29,15.88,,391.5,,-2.44,-2.89,,False,,median,-2.89,-1.98,-3.35,-3.26,,,demand falling,-3.35,1.03,0.0,False
+3219,Health associate professionals n.e.c.,10.0,14.76,21.49,,301.0,,12.0,12.13,15.68,,360.0,,-4.41,-4.86,,False,,median,-4.86,2.64,1.28,1.35,,,oversupply / easy entry,1.28,5.21,0.0,False
+6214,Air travel assistants,39.5,12.65,18.42,,1171.25,,26.5,10.26,13.25,17.15,801.05,,-4.59,-5.05,,False,6.78,median,-5.05,-5.54,-6.59,-6.83,,,demand falling,-6.59,13.06,0.0,True
+6221,Hairdressers and barbers,51.5,6.54,9.52,11.47,1431.5,,58.0,8.07,10.43,11.95,1528.15,,1.31,0.86,0.43,True,1.58,policy-bound,,1.71,-0.37,0.43,,,policy-bound,-0.37,0.0,0.0,False
+6222,Beauticians and related occupations,20.5,7.2,10.48,,580.55,,36.5,8.81,11.38,12.85,966.75,,1.19,0.73,,True,2.49,p75,,8.59,6.25,7.3,,,oversupply / easy entry,6.25,0.0,0.0,False
+7111,Sales and retail assistants,1130.0,6.63,9.65,11.1,27513.75,0.75,1147.5,8.46,10.94,12.31,28578.85,0.8,1.8,1.35,1.34,True,1.94,policy-bound,,0.22,-0.76,-1.07,0.05,-0.15,policy-bound,-0.76,0.0,0.0,False
+9233,Cleaners and domestics,622.5,6.52,9.48,10.9,12886.1,1.2,571.0,8.41,10.86,12.07,11820.8,1.05,1.95,1.5,1.31,True,1.7,policy-bound,,-1.23,-2.53,-2.51,-0.15,0.1,policy-bound,-2.53,0.0,0.0,False
+9234,"Launderers, dry cleaners and pressers",23.0,6.38,9.28,10.77,713.0,,17.5,8.09,10.45,11.2,532.75,,1.71,1.26,0.41,True,0.83,policy-bound,,-3.83,-5.39,-5.12,,,policy-bound,-5.39,0.0,0.0,False
+9236,Vehicle valeters and cleaners,12.5,6.45,9.39,10.56,444.25,,15.0,8.16,10.54,11.25,520.8,1.6,1.66,1.21,0.77,True,0.89,policy-bound,,2.64,0.99,1.35,,0.65,policy-bound,0.99,0.0,0.0,False
+9272,Kitchen and catering assistants,436.5,6.21,9.04,10.26,10562.45,0.8,559.0,8.15,10.54,11.57,13137.8,0.5,2.21,1.76,1.59,True,1.21,policy-bound,,3.6,1.86,2.31,-0.3,-0.45,policy-bound,1.86,0.0,0.0,False
+9273,Waiters and waitresses,164.0,6.05,8.81,9.82,3412.4,,209.0,8.02,10.36,11.15,4127.65,,2.35,1.9,1.69,True,0.79,policy-bound,,3.52,1.45,2.24,,,policy-bound,1.45,0.0,0.0,False
+9274,Bar staff,181.5,6.05,8.81,9.53,3856.4,,161.5,8.02,10.37,10.96,3326.7,,2.36,1.91,1.86,True,0.59,policy-bound,,-1.65,-3.4,-2.94,,,policy-bound,-3.4,0.0,0.0,False
+9275,Leisure and theme park attendants,32.5,6.39,9.3,11.16,575.25,,30.0,8.34,10.78,12.21,490.8,,2.13,1.67,1.15,True,1.85,policy-bound,,-1.14,-3.55,-2.42,,,policy-bound,-3.55,0.0,0.0,False

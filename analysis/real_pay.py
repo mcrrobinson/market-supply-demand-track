@@ -48,6 +48,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 
+import visas
+
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
 OUT = ROOT / "output"
@@ -66,6 +68,12 @@ MIN_WAGE_APRIL = {2011: 5.93, 2012: 6.08, 2018: 7.83, 2019: 8.21, 2021: 8.91, 20
 # LPC-commissioned research: NLW spillovers reach roughly £2 above the floor. A p75 at least this far
 # above the end-of-window minimum wage (base-year £) is treated as free of the policy effect.
 SPILLOVER_GBP = 2.0
+# Sponsored visa grants per 1,000 ASHE jobs per year at or above which migration is a material
+# hiring channel (1% of the employee workforce recruited from abroad each year).
+VISA_HIGH = 10
+# Which visa snapshot each window uses (see analysis/visas.py): SOC 2010 codes 2021-23, SOC 2020 codes 2025.
+VISA_RATES = {"long": ["visa_rate_21_23", "visa_rate_25"], "soc2010": ["visa_rate_21_23"],
+              "soc2020": ["visa_rate_25"]}
 
 # Chart tokens (dataviz reference palette, light surface).
 SURFACE, INK, INK2, MUTED, GRID = "#fcfcfb", "#0b0b0b", "#52514e", "#898781", "#e6e5e1"
@@ -234,6 +242,39 @@ def analyse_window(name: str, y0: int, y1: int, cpih: dict[int, float],
     return df
 
 
+def visa_rates() -> pd.DataFrame:
+    """Sponsored visa grants per 1,000 ASHE jobs, per 4-digit code, for both snapshots.
+
+    visa_rate_* = Skilled Worker + Health and Care Worker grants; seasonal_rate_* = Seasonal Worker
+    grants (quota-set, reported but not used in the migration_substitute flag).
+
+    SOC 2010 grants (2021-23 average) are divided by ASHE 2019 jobs, the last SOC 2010 year;
+    SOC 2020 grants (2025) by ASHE 2025 jobs. Occupations with jobs but no grants get 0.
+    For long-window occupations the code means the same thing in both frames (continuity test).
+    """
+    v = visas.load()
+    out = {}
+    for frame, year, col in (("soc2010", SOC_BREAK[0], "visa_rate_21_23"), ("soc2020", 2025, "visa_rate_25")):
+        jobs = load_year(year)[0]["jobs_k"]
+        f = v[v["frame"] == frame].set_index("code")
+        out[col] = (f["grants_pa"].reindex(jobs.index).fillna(0) / jobs).where(jobs > 0)
+        out[col.replace("visa", "seasonal")] = (f["seasonal_pa"].reindex(jobs.index).fillna(0) / jobs).where(jobs > 0)
+    return pd.DataFrame(out)
+
+
+def add_visas(df: pd.DataFrame, rates: pd.DataFrame) -> pd.DataFrame:
+    cols = VISA_RATES[df.attrs["name"]]
+    attrs = df.attrs
+    df = df.join(rates[cols + [c.replace("visa", "seasonal") for c in cols]])
+    df.attrs = attrs
+    peak = df[cols].max(axis=1)
+    # Migration standing in for a pay rise: heavy sponsored recruitment while pay lags the market
+    # (or is pinned to the minimum wage).
+    lagging = (df["headline_rel"] <= 0) | (df["pay_basis"] == "policy-bound")
+    df["migration_substitute"] = (peak >= VISA_HIGH) & lagging
+    return df.round(2)
+
+
 def _style(ax):
     ax.set_facecolor(SURFACE)
     for s in ("top", "right", "left"):
@@ -326,20 +367,68 @@ def chart_quadrants(df: pd.DataFrame, n_label: int = 6) -> Path:
     return path
 
 
+def chart_visas(df: pd.DataFrame) -> Path:
+    """Sponsored visa intensity against relative pay growth (window's first visa snapshot)."""
+    rate = VISA_RATES[df.attrs["name"]][0]
+    snap = "2021–23 (SOC 2010 codes)" if rate.endswith("21_23") else "2025 (SOC 2020 codes)"
+    d = df.dropna(subset=["headline_rel", rate])
+    fig, ax = plt.subplots(figsize=(10, 7), facecolor=SURFACE)
+    _style(ax)
+    ax.grid(axis="both", color=GRID, linewidth=0.8)
+    ax.spines["left"].set_visible(True)
+    ax.spines["left"].set_color(MUTED)
+    ax.set_yscale("symlog", linthresh=1)
+    ax.axvline(0, color=MUTED, linewidth=1)
+    ax.axhline(VISA_HIGH, color=MUTED, linewidth=1, linestyle="--")
+    flag = d["migration_substitute"]
+    ax.scatter(d.loc[~flag, "headline_rel"], d.loc[~flag, rate], s=22, color=POS, alpha=0.45,
+               edgecolor=SURFACE, linewidth=0.8, label="Other occupations")
+    ax.scatter(d.loc[flag, "headline_rel"], d.loc[flag, rate], s=34, color=NEG, alpha=0.9,
+               edgecolor=SURFACE, linewidth=0.8, label="Migration standing in for pay (≥10 visas, pay lagging)")
+    # Label the heaviest visa users. Lagging-pay labels are stacked in a column on the left with
+    # leader lines (the points cluster too tightly for offsets); positive-pay ones sit to the right.
+    hi = d[d[rate] >= VISA_HIGH]
+    left = hi[hi["headline_rel"] <= 0].nlargest(6, rate)
+    x_col = d["headline_rel"].min() + 0.35 * (0 - d["headline_rel"].min())
+    y_top = hi[rate].max() * 1.1
+    for k, (_, r) in enumerate(left.iterrows()):
+        ax.annotate(r["occupation"][:34], (r["headline_rel"], r[rate]), xytext=(x_col, y_top * 0.72 ** k),
+                    textcoords="data", fontsize=7, color=INK2, ha="right", va="center",
+                    arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=0.6, shrinkA=2, shrinkB=3))
+    for k, (_, r) in enumerate(hi[hi["headline_rel"] > 0].nlargest(4, rate).iterrows()):
+        ax.annotate(r["occupation"][:30], (r["headline_rel"], r[rate]), fontsize=7, color=INK2,
+                    xytext=(5, (6, -11)[k % 2]), textcoords="offset points", ha="left")
+    ax.legend(loc="lower left", fontsize=8, frameon=False, labelcolor=INK2)
+    ax.set_xlabel("Real hourly pay growth relative to all employees (pp per year; p75 for † rows)", color=INK2, fontsize=9)
+    ax.set_ylabel("Skilled + Health & Care visa grants per 1,000 employee jobs per year (log scale)", color=INK2, fontsize=9)
+    fig.suptitle(f"Sponsored migration vs pay, {df.attrs['label']}", x=0.02, ha="left",
+                 color=INK, fontsize=13, fontweight="bold")
+    fig.text(0.02, 0.935, f"Visa grants {snap}, entry clearance only (in-country switches excluded). Dashed line = "
+             f"{VISA_HIGH} per 1,000 jobs.\nPolicy-bound occupations excluded. Source: Home Office sponsored work "
+             "visas by occupation; ONS ASHE; ONS CPIH.", ha="left", va="top", color=INK2, fontsize=8)
+    fig.tight_layout(rect=(0, 0, 1, 0.91))
+    path = OUT / f"visas_{df.attrs['name']}.png"
+    fig.savefig(path, dpi=150, facecolor=SURFACE)
+    plt.close(fig)
+    return path
+
+
 def main() -> None:
     OUT.mkdir(exist_ok=True)
     cpih = load_cpih_april()
     cols = ["occupation", "headline_rel", "pay_basis", "rel_cagr", "hours_rel_cagr", "ot_vs_all", "ot_change", "quadrant"]
+    rates = visa_rates()
     cont = continuity_check(cpih)
     cont.to_csv(OUT / "continuity_check.csv")
     print(f"Continuity across SOC change: {int(cont['passes'].sum())} of {len(cont)} shared codes pass")
     print(cont["reason"].value_counts().to_string())
     for name, (y0, y1) in WINDOWS.items():
         codes = cont.index[cont["passes"]] if y0 < SOC_BREAK[1] <= y1 else None
-        df = analyse_window(name, y0, y1, cpih, codes)
+        df = add_visas(analyse_window(name, y0, y1, cpih, codes), rates)
         df.to_csv(OUT / f"real_pay_{name}.csv")
         chart_ranking(df)
         chart_quadrants(df)
+        chart_visas(df)
 
         print(f"\n=== {name}: {df.attrs['label']}  ({len(df)} occupations, "
               f"all-employee real growth {df.attrs['bench']:+.2f}%/yr) ===")
@@ -347,6 +436,8 @@ def main() -> None:
         print("\nTop 10 vs market:")
         print(df.head(10)[cols].to_string())
         print("\nPolicy-bound (unranked):", ", ".join(df.loc[df["pay_basis"] == "policy-bound", "occupation"]))
+        print("\nMigration standing in for pay (visa rate >= %d per 1,000 jobs, pay lagging):" % VISA_HIGH,
+              ", ".join(df.loc[df["migration_substitute"], "occupation"]) or "none")
         print("\nBottom 10 vs market:")
         print(df.dropna(subset=["headline_rel"]).tail(10)[cols].to_string())
     print(f"\nWrote CSVs and charts to {OUT}")

@@ -20,6 +20,7 @@ People misreport their own jobs in surveys and forecasts. What employers pay is 
   - pay down, hours up → oversupply / easy entry
   - pay down, hours down → demand falling
 - **Companion signals from ASHE:** mean paid overtime for full-timers (employers stretching existing staff), and 75th-percentile pay (for occupations pinned near the minimum wage).
+- **Sponsored work visas (Home Office):** Skilled Worker and Health and Care Worker grants per 1,000 employee jobs. Sponsoring costs employers a licence, a Certificate of Sponsorship and the Immigration Skills Charge (~£1,000 per worker per year), so it is costly, revealed evidence that domestic hiring at the going wage failed.
 
 Pay growth alone is *not* a shortage detector. The Migration Advisory Committee found it barely correlates with employer-reported hard-to-fill vacancies (see `reports/`). It measures scarcity the market resolved through price. Scarcity held down by policy pay-setting, monopsony or migration needs other signals (hours, overtime, visas, agency premia).
 
@@ -65,6 +66,13 @@ Lots of recruiters in a field suggests money and demand there. But recruiter pre
   - **† p75:** the occupation's 75th percentile ends ≥ £2 above the minimum wage (in 2025 £), clear of the NLW spillover zone found by Low Pay Commission research. It is ranked on 75th-percentile growth against the all-employee 75th percentile.
   - **policy-bound:** even the 75th percentile is within £2 of the floor, so the whole pay distribution is pinned and pay cannot reveal scarcity. These are left out of the ranking (still in the CSV). In the long window that's hairdressers and barbers, beauticians, and retail assistants.
 - **Total paid hours:** jobs × mean paid hours per week (ASHE 14.9a), relative to all employees. It replaces headcount as the quantity axis because it also catches part-timers working more. Headcount growth is the fallback where hours are missing.
+- **Visa intensity (`analysis/visas.py`):** the Home Office only publishes reliable 4-digit codes in two frames, so there are two snapshots, each read as a cross-section, not a trend:
+  - **2021–23 average, SOC 2010 codes** (the post-Brexit peak), per 1,000 ASHE 2019 jobs. Used for the soc2010 and long windows.
+  - **2025, SOC 2020 codes** (after the 2024–25 tightening; the care worker route closed to new overseas recruitment in July 2025), per 1,000 ASHE 2025 jobs. Used for the soc2020 and long windows.
+
+  Only Skilled Worker and Health and Care Worker routes count. Seasonal Worker grants (quota-set, mostly farm and horticulture) are reported separately as `seasonal_rate_*`. Religious, creative, exchange and intra-company routes are excluded. Counts are entry clearance only, so in-country switches (large for care workers) are missing.
+
+  **Migration standing in for pay** (`migration_substitute`): ≥10 grants per 1,000 jobs a year (1% of the employee workforce recruited from abroad annually) while pay lags the market or is policy-bound.
 - **Overtime:** mean paid overtime hours per week for full-time employees (ASHE 14.11a). We use the mean, not the median, because the median appears to cover only people who do overtime. Many cells are suppressed, so coverage is partial (25 of 69 long-window occupations), and unpaid overtime (teachers, doctors) is invisible.
 
 ## First findings
@@ -87,6 +95,13 @@ All employees: +0.72% real pay per year at the median, +0.22% at the 75th percen
   | Police | −1.70 pp | +0.13 pp | 2.1 h/week |
   | Hairdressers and barbers | policy-bound | −3.2 pp | — |
 
+### Sponsored migration vs pay
+
+- **2021–23 (the visa peak):** 21 of 270 SOC 2010 occupations recruited ≥10 per 1,000 jobs from abroad while their pay lagged the market. The NHS group stands out: medical practitioners (29 per 1,000 jobs, pay −1.3 pp/yr), nurses (24, −0.8), radiographers (34, −1.8) and vets (24, −1.3). The other big group is professional services and IT: accountants, management consultants, finance analysts, IT project managers and programmers. This is the pattern the research predicted: where employers could hire abroad, they didn't have to raise pay.
+- **Care workers are the exception that proves the caveat:** senior care workers (146 per 1,000 jobs) and care workers (50) recruited the most heavily of all, but their pay *beat* the market. That pay growth was minimum-wage-driven, and the counts miss in-country switches, so the visa signal and the pay signal are both distorted for care.
+- **2025:** after the 2024–25 rule changes, skilled-route grants fell from ~140k a year to ~45k, and only 2 occupations are flagged (researchers and social science professionals). So the visa channel's capacity to stand in for pay has largely been switched off. If those shortages are real, the next few years of ASHE should show pay or hours responding.
+- **Long window:** accountants, chemical scientists and social science professionals are flagged in both snapshots.
+
 ### Shorter windows
 
 - **Low pay rose fastest, and policy drove most of it.** In 2011–19 most of the top 15 were minimum-wage-flagged (bar staff, waiters, cleaners, retail). Leave those out and the strongest unflagged signals are mostly "supply leaving": pay up, headcount down (chemical process operatives, skilled trades n.e.c., postal workers, assemblers).
@@ -101,10 +116,11 @@ uv sync
 uv run python analysis/real_pay.py
 ```
 
-Writes `output/real_pay_<window>.csv` (long, soc2010, soc2020), `ranking_*.png`, `quadrants_*.png` and `continuity_check.csv`.
+Writes `output/real_pay_<window>.csv` (long, soc2010, soc2020), `ranking_*.png`, `quadrants_*.png`, `visas_*.png` and `continuity_check.csv`.
 
 ## Layout
 
 - `data/raw/`: ONS downloads (not committed; see `data/SOURCES.md`)
 - `analysis/real_pay.py`: load (pay, percentiles, hours, overtime) → deflate → rank → chart
+- `analysis/visas.py`: Home Office sponsored visa grants by 4-digit occupation (cached to `data/processed/`)
 - `output/`: results CSVs and charts
