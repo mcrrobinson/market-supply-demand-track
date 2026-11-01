@@ -1,0 +1,71 @@
+code,occupation,jobs_k_2011_12,median_2011_12,real_2011_12,jobs_k_2024_25,median_2024_25,real_2024_25,real_cagr,rel_cagr,jobs_cagr,nlw_flag,quadrant
+9219,Elementary administration occupations n.e.c.,60.0,6.64,9.66,33.5,12.49,12.74,2.16,1.43,-4.38,True,supply leaving
+7111,Sales and retail assistants,1130.0,6.63,9.65,995.0,12.31,12.56,2.05,1.32,-0.97,True,supply leaving
+6221,Hairdressers and barbers,51.5,6.54,9.52,42.5,11.92,12.16,1.9,1.18,-1.47,True,supply leaving
+5434,Chefs,159.5,7.64,11.12,206.5,13.57,13.84,1.69,0.97,2.01,False,demand growing
+5435,Cooks,67.5,7.4,10.78,46.0,12.99,13.25,1.6,0.88,-2.91,True,supply leaving
+8111,"Food, drink and tobacco process operatives",146.5,7.56,11.0,171.5,13.11,13.38,1.51,0.79,1.22,False,demand growing
+6240,Cleaning and housekeeping managers and supervisors,41.0,7.93,11.55,53.5,13.71,13.98,1.48,0.76,2.07,False,demand growing
+9119,Fishing and other elementary agriculture occupations n.e.c.,18.5,7.31,10.64,17.5,12.61,12.86,1.47,0.75,-0.43,True,supply leaving
+6211,Sports and leisure assistants,70.0,7.44,10.83,66.5,12.8,13.05,1.45,0.72,-0.39,False,supply leaving
+7115,Vehicle and parts salespersons and advisers,14.0,8.18,11.91,16.0,14.06,14.35,1.44,0.72,1.03,False,demand growing
+6222,Beauticians and related occupations,20.5,7.2,10.48,33.0,12.25,12.5,1.36,0.64,3.73,True,demand growing
+1139,Functional managers and directors n.e.c.,59.5,22.66,32.99,135.5,38.29,39.05,1.31,0.58,6.54,False,demand growing
+8222,Fork-lift truck drivers,23.0,8.38,12.2,22.5,14.04,14.31,1.24,0.51,-0.17,False,supply leaving
+6231,Housekeepers and related occupations,43.5,7.42,10.79,46.0,12.41,12.66,1.23,0.51,0.43,False,demand growing
+7122,"Debt, rent and other cash collectors",20.5,8.56,12.47,11.0,14.28,14.57,1.2,0.48,-4.68,False,supply leaving
+5431,Butchers,28.0,7.98,11.61,26.0,13.26,13.54,1.19,0.46,-0.57,False,supply leaving
+9111,Farm workers,37.5,7.61,11.08,32.5,12.64,12.89,1.17,0.45,-1.09,False,supply leaving
+5432,Bakers and flour confectioners,28.5,8.16,11.88,15.5,13.54,13.82,1.17,0.45,-4.58,False,supply leaving
+5436,Catering and bar managers,68.5,8.64,12.59,47.0,14.27,14.55,1.12,0.4,-2.86,False,supply leaving
+8211,Large goods vehicle drivers,170.5,9.66,14.06,234.0,15.76,16.08,1.04,0.32,2.47,False,demand growing
+7211,Call and contact centre occupations,49.5,8.41,12.25,43.5,13.68,13.96,1.01,0.29,-0.99,False,supply leaving
+7219,Customer service occupations n.e.c.,349.5,8.34,12.15,363.0,13.48,13.75,0.96,0.24,0.29,False,demand growing
+7129,Sales related occupations n.e.c.,27.0,8.93,13.0,22.5,14.4,14.69,0.94,0.22,-1.39,False,supply leaving
+5114,Groundsmen and greenkeepers,39.5,8.36,12.17,40.5,13.33,13.6,0.86,0.13,0.19,False,demand growing
+5113,Gardeners and landscape gardeners,49.5,8.68,12.64,37.0,13.75,14.03,0.8,0.08,-2.21,False,supply leaving
+5442,Furniture makers and other craft woodworkers,12.0,9.07,13.2,11.5,14.32,14.61,0.79,0.06,-0.33,False,supply leaving
+4135,Library clerks and assistants,32.5,8.96,13.05,21.0,14.11,14.4,0.76,0.04,-3.3,False,supply leaving
+4216,Receptionists,226.0,7.96,11.58,207.5,12.5,12.75,0.74,0.02,-0.65,False,supply leaving
+4159,Other administrative occupations n.e.c.,846.0,9.14,13.31,812.5,14.33,14.62,0.73,0.01,-0.31,False,supply leaving
+6232,Caretakers,74.0,8.77,12.77,69.5,13.6,13.87,0.64,-0.08,-0.48,False,demand falling
+5232,Vehicle body builders and repairers,21.5,10.44,15.19,19.0,16.17,16.5,0.64,-0.09,-0.95,False,demand falling
+5449,Other skilled trades n.e.c.,19.0,9.75,14.18,12.5,15.01,15.33,0.6,-0.12,-3.17,False,demand falling
+4213,School secretaries,29.0,9.34,13.6,37.5,14.36,14.65,0.57,-0.15,2.0,False,oversupply / easy entry
+5323,Painters and decorators,30.5,10.13,14.75,23.0,15.5,15.81,0.54,-0.19,-2.15,False,demand falling
+8229,Mobile machine drivers and operatives n.e.c.,39.5,10.0,14.56,46.5,15.27,15.57,0.52,-0.2,1.26,False,oversupply / easy entry
+5223,Metal working production and maintenance fitters,292.5,11.9,17.32,250.0,18.14,18.51,0.51,-0.21,-1.2,False,demand falling
+4129,Financial administrative occupations n.e.c.,125.0,9.58,13.95,112.5,14.54,14.84,0.48,-0.24,-0.81,False,demand falling
+5221,Metal machining setters and setter-operators,59.5,11.08,16.13,53.0,16.76,17.1,0.45,-0.27,-0.89,False,demand falling
+4133,Stock control clerks and assistants,69.5,9.5,13.84,76.0,14.38,14.67,0.45,-0.27,0.69,False,oversupply / easy entry
+4121,Credit controllers,29.0,10.22,14.88,26.0,15.12,15.43,0.28,-0.44,-0.84,False,demand falling
+3113,Engineering technicians,78.5,14.93,21.73,95.0,21.68,22.12,0.14,-0.58,1.48,False,oversupply / easy entry
+4134,Transport and distribution clerks and assistants,53.0,10.58,15.41,59.0,15.37,15.68,0.14,-0.59,0.83,False,oversupply / easy entry
+3119,"Science, engineering and production technicians n.e.c.",131.5,11.64,16.94,180.5,16.88,17.22,0.13,-0.59,2.47,False,oversupply / easy entry
+5319,Construction and building trades n.e.c.,35.5,11.62,16.91,44.0,16.77,17.12,0.09,-0.63,1.66,False,oversupply / easy entry
+4132,Pensions and insurance clerks and assistants,39.5,10.7,15.58,39.5,15.38,15.68,0.05,-0.67,0.0,False,demand falling
+4212,Legal secretaries,28.5,9.77,14.23,22.0,14.02,14.31,0.04,-0.68,-1.97,False,demand falling
+4122,"Book-keepers, payroll managers and wages clerks",272.0,11.0,16.02,301.5,15.78,16.1,0.04,-0.69,0.8,False,oversupply / easy entry
+4215,Personal assistants and other secretaries,241.5,10.97,15.97,176.0,15.68,16.01,0.02,-0.7,-2.4,False,demand falling
+4131,Records clerks and assistants,141.0,9.73,14.16,151.0,13.92,14.19,0.02,-0.71,0.53,False,oversupply / easy entry
+8233,Air transport operatives,11.0,10.8,15.71,14.5,15.35,15.65,-0.03,-0.75,2.15,False,oversupply / easy entry
+5241,Electricians and electrical fitters,120.5,13.05,19.0,103.0,18.46,18.84,-0.07,-0.79,-1.2,False,demand falling
+1122,Production managers and directors in construction,98.5,17.82,25.93,113.5,25.15,25.66,-0.08,-0.8,1.1,False,oversupply / easy entry
+5250,"Skilled metal, electrical and electronic trades supervisors",57.5,14.1,20.53,69.0,19.85,20.25,-0.11,-0.83,1.41,False,oversupply / easy entry
+3111,Laboratory technicians,60.0,9.98,14.52,67.5,13.99,14.27,-0.13,-0.86,0.91,False,oversupply / easy entry
+3319,Protective service associate professionals n.e.c.,23.0,15.32,22.29,41.0,21.1,21.52,-0.27,-0.99,4.55,False,oversupply / easy entry
+2221,Physiotherapists,42.0,17.04,24.8,74.0,23.36,23.84,-0.3,-1.03,4.45,False,oversupply / easy entry
+2421,Chartered and certified accountants,80.5,18.91,27.52,87.0,25.8,26.34,-0.34,-1.06,0.6,False,oversupply / easy entry
+3313,Fire service officers (watch manager and below),65.0,14.15,20.6,65.5,19.14,19.53,-0.41,-1.13,0.06,False,oversupply / easy entry
+3116,"Planning, process and production technicians",33.0,13.06,19.01,54.5,17.62,17.98,-0.43,-1.15,3.93,False,oversupply / easy entry
+2222,Occupational therapists,25.0,16.74,24.38,45.5,22.44,22.89,-0.48,-1.21,4.71,False,oversupply / easy entry
+3115,Quality assurance technicians,22.0,12.34,17.98,42.5,16.18,16.49,-0.66,-1.38,5.2,False,oversupply / easy entry
+3112,Electrical and electronics technicians,10.5,14.42,21.0,15.5,18.85,19.24,-0.67,-1.39,3.04,False,oversupply / easy entry
+5224,Precision instrument makers and repairers,11.5,12.96,18.88,10.0,16.81,17.14,-0.74,-1.46,-1.07,False,demand falling
+2316,Special needs education teaching professionals,32.0,21.42,31.19,46.0,27.48,28.04,-0.82,-1.54,2.83,False,oversupply / easy entry
+3132,IT user support technicians,110.5,13.92,20.26,172.0,17.6,17.95,-0.93,-1.65,3.46,False,oversupply / easy entry
+4211,Medical secretaries,42.5,10.61,15.44,45.0,13.36,13.63,-0.96,-1.68,0.44,False,oversupply / easy entry
+3312,Police officers (sergeant and below),237.5,18.08,26.32,286.5,22.7,23.16,-0.98,-1.7,1.45,False,oversupply / easy entry
+2111,Chemical scientists,16.0,16.18,23.56,17.5,20.0,20.41,-1.1,-1.82,0.69,False,oversupply / easy entry
+2119,Natural and social science professionals n.e.c.,53.5,17.97,26.16,45.0,22.13,22.59,-1.12,-1.85,-1.32,False,demand falling
+1251,"Property, housing and estate managers",90.5,17.2,25.05,125.5,21.1,21.54,-1.16,-1.88,2.55,False,oversupply / easy entry

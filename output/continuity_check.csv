@@ -1,0 +1,262 @@
+code,occupation,same_name,jobs_ratio,rel_pay_ratio,passes,reason
+8233,Air transport operatives,True,0.947,0.984,True,ok
+5432,Bakers and flour confectioners,True,1.0,1.024,True,ok
+6222,Beauticians and related occupations,True,0.808,0.946,True,ok
+4122,"Book-keepers, payroll managers and wages clerks",True,1.155,0.967,True,ok
+5431,Butchers,True,1.0,1.028,True,ok
+7211,Call and contact centre occupations,True,0.911,1.044,True,ok
+6232,Caretakers,True,1.036,0.978,True,ok
+5436,Catering and bar managers,True,0.862,0.974,True,ok
+2421,Chartered and certified accountants,True,1.215,1.004,True,ok
+5434,Chefs,True,0.765,0.96,True,ok
+2111,Chemical scientists,True,1.308,0.992,True,ok
+6240,Cleaning and housekeeping managers and supervisors,True,1.0,1.032,True,ok
+5319,Construction and building trades n.e.c.,True,0.94,0.953,True,ok
+5435,Cooks,True,0.831,1.021,True,ok
+4121,Credit controllers,True,0.943,0.994,True,ok
+7219,Customer service occupations n.e.c.,True,1.018,0.976,True,ok
+7122,"Debt, rent and other cash collectors",True,0.897,1.028,True,ok
+3112,Electrical and electronics technicians,True,1.263,0.983,True,ok
+5241,Electricians and electrical fitters,True,0.781,0.93,True,ok
+9219,Elementary administration occupations n.e.c.,True,1.113,1.011,True,ok
+3113,Engineering technicians,True,0.919,0.99,True,ok
+9111,Farm workers,True,1.101,1.023,True,ok
+4129,Financial administrative occupations n.e.c.,True,0.787,0.98,True,ok
+3313,Fire service officers (watch manager and below),True,1.15,0.935,True,ok
+9119,Fishing and other elementary agriculture occupations n.e.c.,True,1.083,1.028,True,ok
+5322,Floorers and wall tilers,True,1.0,0.984,True,ok
+8111,"Food, drink and tobacco process operatives",True,1.175,1.015,True,ok
+8222,Fork-lift truck drivers,True,0.898,0.998,True,ok
+1139,Functional managers and directors n.e.c.,True,1.179,1.006,True,ok
+5442,Furniture makers and other craft woodworkers,True,1.0,1.028,True,ok
+5113,Gardeners and landscape gardeners,True,0.975,0.983,True,ok
+5114,Groundsmen and greenkeepers,True,0.807,0.994,True,ok
+6221,Hairdressers and barbers,True,0.914,1.034,True,ok
+6231,Housekeepers and related occupations,True,1.051,1.022,True,ok
+3132,IT user support technicians,True,1.299,0.907,True,ok
+3111,Laboratory technicians,True,0.861,0.978,True,ok
+8211,Large goods vehicle drivers,True,1.023,1.019,True,ok
+4212,Legal secretaries,True,0.942,0.952,True,ok
+4135,Library clerks and assistants,True,0.875,1.011,True,ok
+4211,Medical secretaries,True,0.92,0.921,True,ok
+5221,Metal machining setters and setter-operators,True,1.114,0.982,True,ok
+5223,Metal working production and maintenance fitters,True,1.039,0.951,True,ok
+8229,Mobile machine drivers and operatives n.e.c.,True,0.94,1.003,True,ok
+2119,Natural and social science professionals n.e.c.,True,0.753,0.933,True,ok
+2222,Occupational therapists,True,1.087,0.968,True,ok
+4159,Other administrative occupations n.e.c.,True,0.919,0.998,True,ok
+5449,Other skilled trades n.e.c.,True,0.903,0.912,True,ok
+5323,Painters and decorators,True,0.848,0.944,True,ok
+4132,Pensions and insurance clerks and assistants,True,1.028,1.002,True,ok
+4215,Personal assistants and other secretaries,True,0.968,0.954,True,ok
+2221,Physiotherapists,True,1.144,0.975,True,ok
+3116,"Planning, process and production technicians",True,1.293,0.949,True,ok
+5321,Plasterers,True,0.929,0.947,True,ok
+3312,Police officers (sergeant and below),True,1.263,0.941,True,ok
+5224,Precision instrument makers and repairers,True,1.15,1.033,True,ok
+1122,Production managers and directors in construction,True,1.0,0.928,True,ok
+1251,"Property, housing and estate managers",True,0.92,0.94,True,ok
+3319,Protective service associate professionals n.e.c.,True,1.059,1.001,True,ok
+3115,Quality assurance technicians,True,0.859,0.949,True,ok
+4216,Receptionists,True,0.855,0.992,True,ok
+4131,Records clerks and assistants,True,0.955,0.953,True,ok
+7123,Roundspersons and van salespersons,True,1.0,1.064,True,ok
+7111,Sales and retail assistants,True,0.939,1.053,True,ok
+7129,Sales related occupations n.e.c.,True,0.75,0.975,True,ok
+4213,School secretaries,True,1.047,0.996,True,ok
+3119,"Science, engineering and production technicians n.e.c.",True,1.322,0.956,True,ok
+5250,"Skilled metal, electrical and electronic trades supervisors",True,1.232,0.945,True,ok
+2316,Special needs education teaching professionals,True,1.095,0.928,True,ok
+2223,Speech and language therapists,True,1.143,1.035,True,ok
+6211,Sports and leisure assistants,True,0.776,1.025,True,ok
+4133,Stock control clerks and assistants,True,1.065,1.008,True,ok
+5222,"Tool makers, tool fitters and markers-out",True,1.188,1.003,True,ok
+4134,Transport and distribution clerks and assistants,True,0.832,0.997,True,ok
+7115,Vehicle and parts salespersons and advisers,True,0.867,0.946,True,ok
+5232,Vehicle body builders and repairers,True,0.955,0.967,True,ok
+3413,"Actors, entertainers and presenters",True,,,False,missing / imprecise data
+2433,"Actuaries, economists and statisticians",False,0.84,0.997,False,renamed (definition likely changed)
+2126,Aerospace engineers,False,0.236,0.972,False,renamed (definition likely changed)
+5119,Agricultural and fishing trades n.e.c.,True,1.6,1.063,False,headcount jumps at break
+5225,Air-conditioning and refrigeration installers and repairers,False,1.0,0.958,False,renamed (definition likely changed)
+5234,Aircraft maintenance and related trades,False,,,False,renamed (definition likely changed)
+3511,Aircraft pilots and air traffic controllers,False,,,False,renamed (definition likely changed)
+6132,Ambulance staff (excluding paramedics),False,,0.919,False,renamed (definition likely changed)
+2451,Architects,False,3.308,1.457,False,renamed (definition likely changed)
+2472,Archivists and curators,False,0.278,0.866,False,renamed (definition likely changed)
+3411,Artists,True,,,False,missing / imprecise data
+3416,"Arts officers, producers and directors",True,,,False,missing / imprecise data
+8141,Assemblers (electrical and electronic products),False,1.486,0.648,False,renamed (definition likely changed)
+8142,Assemblers (vehicles and metal goods),False,1.636,0.903,False,renamed (definition likely changed)
+8149,Assemblers and routine operatives n.e.c.,False,0.921,0.924,False,renamed (definition likely changed)
+3412,"Authors, writers and translators",True,1.057,0.9,False,pay jumps at break
+4123,Bank and post office clerks,True,1.345,0.922,False,headcount jumps at break
+2113,Biochemists and biomedical scientists,False,3.565,0.854,False,renamed (definition likely changed)
+2112,Biological scientists,False,,,False,renamed (definition likely changed)
+5235,Boat and ship builders and repairers,False,,,False,renamed (definition likely changed)
+5313,Bricklayers,False,0.667,1.106,False,renamed (definition likely changed)
+3531,Brokers,False,,,False,renamed (definition likely changed)
+3114,Building and civil engineering technicians,True,,,False,missing / imprecise data
+8212,Bus and coach drivers,False,0.316,1.156,False,renamed (definition likely changed)
+2434,Business and related research professionals,False,1.759,0.923,False,renamed (definition likely changed)
+5316,Carpenters and joiners,False,3.385,1.237,False,renamed (definition likely changed)
+1135,Charitable organisation managers and directors,False,,,False,renamed (definition likely changed)
+2452,"Chartered architectural technologists, planning officers and consultants",False,1.5,1.073,False,renamed (definition likely changed)
+8113,Chemical and related process operatives,False,1.8,1.164,False,renamed (definition likely changed)
+2121,Civil engineers,True,1.565,0.926,False,headcount jumps at break
+2463,Clergy,False,3.545,0.653,False,renamed (definition likely changed)
+3422,"Clothing, fashion and accessories designers",False,,,False,renamed (definition likely changed)
+7121,Collector salespersons and credit agents,True,,,False,missing / imprecise data
+7213,Communication operators,False,1.235,1.314,False,renamed (definition likely changed)
+2232,Community nurses,False,1.861,0.841,False,renamed (definition likely changed)
+4214,Company secretaries and administrators,False,0.909,0.991,False,renamed (definition likely changed)
+5244,Computer system and equipment installers and servicers,False,,,False,renamed (definition likely changed)
+5330,Construction and building trades supervisors,True,1.456,0.971,False,headcount jumps at break
+8221,Crane drivers,True,,,False,missing / imprecise data
+7220,Customer service supervisors,False,0.275,0.955,False,renamed (definition likely changed)
+2135,Cyber security professionals,False,,,False,renamed (definition likely changed)
+3414,Dancers and choreographers,True,,,False,missing / imprecise data
+3544,Data analysts,False,3.0,1.273,False,renamed (definition likely changed)
+8214,Delivery drivers and couriers,False,7.567,1.009,False,renamed (definition likely changed)
+8215,Driving instructors,True,,,False,missing / imprecise data
+5249,Electrical and electronic trades n.e.c.,True,0.227,0.983,False,headcount jumps at break
+2123,Electrical engineers,True,1.955,0.927,False,headcount jumps at break
+2124,Electronics engineers,True,,,False,missing / imprecise data
+9139,Elementary process plant occupations n.e.c.,True,0.521,0.985,False,headcount jumps at break
+9249,Elementary sales occupations n.e.c.,False,,,False,renamed (definition likely changed)
+9259,Elementary storage occupations n.e.c.,False,2.0,1.216,False,renamed (definition likely changed)
+9251,Elementary storage supervisors,False,0.64,1.257,False,renamed (definition likely changed)
+8133,Energy plant operatives,False,,,False,renamed (definition likely changed)
+2129,Engineering professionals n.e.c.,True,0.712,0.888,False,headcount jumps at break
+2127,Engineering project managers and project engineers,False,1.74,0.993,False,renamed (definition likely changed)
+3541,"Estimators, valuers and assessors",False,0.899,0.938,False,renamed (definition likely changed)
+9233,Exam invigilators,False,0.025,1.152,False,renamed (definition likely changed)
+5111,Farmers,True,,,False,missing / imprecise data
+4124,Finance officers,True,1.364,0.887,False,headcount jumps at break
+3534,Financial accounts managers,False,1.078,0.892,False,renamed (definition likely changed)
+3533,Financial and accounting technicians,False,1.522,1.055,False,renamed (definition likely changed)
+1131,Financial managers and directors,True,1.335,0.887,False,headcount jumps at break
+5433,Fishmongers and poultry dressers,True,,,False,missing / imprecise data
+5443,Florists,True,,1.028,False,missing / imprecise data
+5412,Footwear and leather working trades,False,,,False,renamed (definition likely changed)
+9112,Forestry and related workers,False,,,False,renamed (definition likely changed)
+2312,Further education teaching professionals,True,0.72,0.917,False,headcount jumps at break
+1252,Garage managers and proprietors,True,,,False,missing / imprecise data
+2211,Generalist medical practitioners,False,0.38,0.724,False,renamed (definition likely changed)
+5441,"Glass and ceramics makers, decorators and finishers",True,,,False,missing / imprecise data
+2142,Graphic and multimedia designers,False,1.455,0.691,False,renamed (definition likely changed)
+1253,Hairdressing and beauty salon managers and proprietors,True,,,False,missing / imprecise data
+3219,Health associate professionals n.e.c.,True,,,False,missing / imprecise data
+1171,Health services and public health managers and directors,False,,,False,renamed (definition likely changed)
+2311,Higher education teaching professionals,True,1.453,0.885,False,headcount jumps at break
+3231,Higher level teaching assistants,False,0.488,0.878,False,renamed (definition likely changed)
+5112,Horticultural trades,True,,1.1,False,missing / imprecise data
+1221,Hotel and accommodation managers and proprietors,True,,,False,missing / imprecise data
+1136,Human resource managers and directors,False,4.567,0.593,False,renamed (definition likely changed)
+2133,"IT business analysts, architects and systems designers",False,0.907,0.941,False,renamed (definition likely changed)
+2137,IT network professionals,False,0.76,1.111,False,renamed (definition likely changed)
+3131,IT operations technicians,True,0.752,0.844,False,pay jumps at break
+2136,IT quality and testing professionals,False,0.065,0.846,False,renamed (definition likely changed)
+3542,Importers and exporters,False,,,False,renamed (definition likely changed)
+2139,Information technology professionals n.e.c.,False,0.959,0.971,False,renamed (definition likely changed)
+3532,Insurance underwriters,False,,,False,renamed (definition likely changed)
+3421,Interior designers,False,0.466,0.96,False,renamed (definition likely changed)
+3520,Legal associate professionals,True,0.618,0.932,False,headcount jumps at break
+2419,Legal professionals n.e.c.,True,1.29,0.372,False,pay jumps at break
+1224,Leisure and sports managers,False,2.81,1.178,False,renamed (definition likely changed)
+6219,Leisure and travel service occupations n.e.c.,True,0.697,0.947,False,headcount jumps at break
+2471,Librarians,False,,,False,renamed (definition likely changed)
+4112,Local government administrative occupations,False,0.312,0.973,False,renamed (definition likely changed)
+2431,Management consultants and business analysts,False,5.833,0.981,False,renamed (definition likely changed)
+1150,Managers and directors in retail and wholesale,False,5.518,0.521,False,renamed (definition likely changed)
+1255,Managers and directors in the creative industries,False,,,False,renamed (definition likely changed)
+1211,Managers and proprietors in agriculture and horticulture,True,,,False,missing / imprecise data
+1259,Managers and proprietors in other services n.e.c.,True,0.395,0.912,False,headcount jumps at break
+1242,Managers in storage and warehousing,False,1.87,0.779,False,renamed (definition likely changed)
+1241,Managers in transport and distribution,False,3.714,0.999,False,renamed (definition likely changed)
+8232,Marine and waterways transport operatives,True,,,False,missing / imprecise data
+7124,Market and street traders and assistants,True,,,False,missing / imprecise data
+7214,Market research interviewers,False,,,False,renamed (definition likely changed)
+2432,Marketing and commercial managers,False,,,False,renamed (definition likely changed)
+1132,"Marketing, sales and advertising directors",False,1.031,0.918,False,renamed (definition likely changed)
+2122,Mechanical engineers,True,1.03,0.858,False,pay jumps at break
+3213,Medical and dental technicians,False,0.875,0.605,False,renamed (definition likely changed)
+8115,Metal making and treating process operatives,False,,,False,renamed (definition likely changed)
+5212,"Metal plate workers, smiths, moulders and related occupations",False,,,False,renamed (definition likely changed)
+2231,Midwifery nurses,False,0.081,1.061,False,renamed (definition likely changed)
+8132,Mining and quarry workers and related operatives,False,,,False,renamed (definition likely changed)
+3415,Musicians,True,,,False,missing / imprecise data
+3311,Non-commissioned officers and other ranks,False,,,False,renamed (definition likely changed)
+2315,Nursery education teaching professionals,False,,,False,renamed (definition likely changed)
+6131,Nursing auxiliaries and assistants,False,37.417,0.955,False,renamed (definition likely changed)
+1161,Officers in armed forces,False,,,False,renamed (definition likely changed)
+4113,Officers of non-governmental organisations,False,0.152,0.918,False,renamed (definition likely changed)
+8239,Other drivers and transport operatives n.e.c.,True,,,False,missing / imprecise data
+9132,"Packers, bottlers, canners and fillers",False,4.5,1.065,False,renamed (definition likely changed)
+8131,Paper and wood machine operatives,False,1.115,0.992,False,renamed (definition likely changed)
+6121,Pest control officers,False,,1.283,False,renamed (definition likely changed)
+7114,Pharmacy and optical dispensing assistants,False,1.276,1.015,False,renamed (definition likely changed)
+3417,"Photographers, audio-visual and broadcasting equipment operators",True,0.925,0.897,False,pay jumps at break
+2114,Physical scientists,False,,,False,renamed (definition likely changed)
+5214,Pipe fitters,False,,,False,renamed (definition likely changed)
+8139,Plant and machine operatives n.e.c.,False,0.105,1.068,False,renamed (definition likely changed)
+8114,Plastics process operatives,False,0.468,0.79,False,renamed (definition likely changed)
+5315,Plumbers & heating and ventilating installers and repairers,False,0.732,1.079,False,renamed (definition likely changed)
+9211,"Postal workers, mail sorters and messengers",False,0.977,0.966,False,renamed (definition likely changed)
+5421,Pre-press technicians,True,,,False,missing / imprecise data
+2314,Primary education teaching professionals,False,1.14,0.917,False,renamed (definition likely changed)
+5423,Print finishing and binding workers,True,0.593,0.898,False,headcount jumps at break
+5422,Printers,True,0.781,0.898,False,pay jumps at break
+8135,Printing machine assistants,False,0.658,1.105,False,renamed (definition likely changed)
+3314,Prison service officers (below principal officer),True,0.652,0.966,False,headcount jumps at break
+2462,Probation officers,False,,,False,renamed (definition likely changed)
+8119,Process operatives n.e.c.,True,1.5,1.003,False,headcount jumps at break
+1121,Production managers and directors in manufacturing,True,0.988,0.87,False,pay jumps at break
+1123,Production managers and directors in mining and energy,True,,,False,missing / imprecise data
+2435,Professional/Chartered company secretaries,False,,,False,renamed (definition likely changed)
+2134,Programmers and software development professionals,False,17.195,0.777,False,renamed (definition likely changed)
+3543,Project support officers,False,0.358,0.932,False,renamed (definition likely changed)
+1133,Public relations and communications directors,False,,,False,renamed (definition likely changed)
+1223,Publicans and managers of licensed premises,False,0.368,1.015,False,renamed (definition likely changed)
+1134,Purchasing managers and directors,False,,,False,renamed (definition likely changed)
+5236,Rail and rolling stock builders and repairers,False,,,False,renamed (definition likely changed)
+8234,Rail transport operatives,True,,,False,missing / imprecise data
+6214,Rail travel assistants,False,0.717,1.476,False,renamed (definition likely changed)
+7112,Retail cashiers and check-out operators,True,0.613,1.014,False,headcount jumps at break
+5314,"Roofers, roof tilers and slaters",False,0.209,0.783,False,renamed (definition likely changed)
+8143,Routine inspectors and testers,False,7.0,0.916,False,renamed (definition likely changed)
+4151,Sales administrators,True,0.68,0.968,False,headcount jumps at break
+9232,School midday and crossing patrol occupations,False,11.692,0.926,False,renamed (definition likely changed)
+9231,Security guards and related occupations,False,,1.062,False,renamed (definition likely changed)
+5245,Security system installers and repairers,False,0.655,0.885,False,renamed (definition likely changed)
+1162,Senior police officers,False,0.074,1.873,False,renamed (definition likely changed)
+5211,Sheet metal workers,False,,,False,renamed (definition likely changed)
+9241,Shelf fillers,False,0.253,0.933,False,renamed (definition likely changed)
+3512,Ship and hovercraft officers,False,,,False,renamed (definition likely changed)
+1172,Social services managers and directors,False,1.227,0.667,False,renamed (definition likely changed)
+2461,Social workers,False,2.791,0.979,False,renamed (definition likely changed)
+2412,Solicitors and lawyers,False,,,False,renamed (definition likely changed)
+2212,Specialist medical practitioners,False,6.448,1.267,False,renamed (definition likely changed)
+5311,Steel erectors,True,,,False,missing / imprecise data
+5312,Stonemasons and related trades,False,,0.946,False,renamed (definition likely changed)
+5413,Tailors and dressmakers,False,,,False,renamed (definition likely changed)
+2423,Taxation experts,False,0.154,1.014,False,renamed (definition likely changed)
+8213,Taxi and cab drivers and chauffeurs,False,0.071,0.769,False,renamed (definition likely changed)
+2317,Teachers of English as a foreign language,False,,,False,renamed (definition likely changed)
+2319,Teaching professionals n.e.c.,False,0.64,0.994,False,renamed (definition likely changed)
+5242,Telecoms and related network installers and repairers,False,1.286,0.932,False,renamed (definition likely changed)
+7113,Telephone salespersons,True,0.417,0.958,False,headcount jumps at break
+8112,Textile process operatives,False,,0.947,False,renamed (definition likely changed)
+5419,"Textiles, garments and related trades n.e.c.",True,,,False,missing / imprecise data
+2229,Therapy professionals n.e.c.,True,0.833,0.802,False,pay jumps at break
+8231,Train and tram drivers,True,,,False,missing / imprecise data
+1225,Travel agency managers and proprietors,False,,,False,renamed (definition likely changed)
+6212,Travel agents,True,0.649,0.975,False,headcount jumps at break
+4217,Typists and related keyboard occupations,True,,0.964,False,missing / imprecise data
+5411,Upholsterers,False,,,False,renamed (definition likely changed)
+5231,"Vehicle technicians, mechanics and electricians",True,0.745,0.968,False,headcount jumps at break
+7125,Visual merchandisers and related occupations,False,,,False,renamed (definition likely changed)
+1254,Waste disposal and environmental services managers,False,,,False,renamed (definition likely changed)
+8134,Water and sewerage plant operatives,False,1.4,1.309,False,renamed (definition likely changed)
+2141,Web design professionals,False,,,False,renamed (definition likely changed)
+5213,Welding trades,False,3.905,0.943,False,renamed (definition likely changed)
