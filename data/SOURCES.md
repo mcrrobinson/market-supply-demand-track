@@ -69,3 +69,23 @@ Saved as `data/raw/census/occupations_status.xlsx`. Worksheet 1 gives 4-digit SO
 (and region, sex, disability); worksheet 5 gives employees vs self-employed. Nomis tables RM102/RM103
 and the ONS flexible-table API only go down to 3-digit minor groups, so they are not used.
 (`occupations_age_sex.xlsx`, age by sex, was also downloaded but isn't needed.)
+
+## Macro series for the wage decomposition (ONS)
+Saved in `data/raw/macro/<cdid>.csv` via
+`curl -sL -A "Mozilla/5.0" -o <cdid>.csv "https://www.ons.gov.uk/generator?format=csv&uri=/<topic path>/timeseries/<cdid>/<dataset>"`
+(the topic path is the one on each series' ONS page; requests too close together get Cloudflare error 1015).
+
+| CDID | Dataset | Series |
+|---|---|---|
+| KAB9 | LMS | AWE whole economy, total pay, £/week, SA |
+| YBUS | LMS | Total actual weekly hours worked (millions) |
+| MGRN / MGRZ | LMS | Employees / people in employment, 16+ (thousands) |
+| ABMI | QNA | GDP, chained volume, £m |
+| YBHA | QNA | GDP, current prices, £m |
+| YBGB | QNA | GDP implied deflator |
+| DTWM | UKEA | Compensation of employees, current prices, £m |
+| ROYJ / ROYK | UKEA | Households' wages and salaries (D.11) / employers' social contributions (D.12), £m |
+| NPEL | CXNV | Business investment, chained volume, £m |
+
+The ONS productivity series LZVB (PRDY) did not download through the generator, so output per hour is
+computed as ABMI / (YBUS × 52).

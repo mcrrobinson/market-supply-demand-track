@@ -100,7 +100,7 @@ All employees: +0.72% real pay per year at the median, +0.22% at the 75th percen
 
 April CPI price quotes matched to ASHE occupations, 2011–12 → 2024–25 (UK earnings: +3.5%/yr nominal):
 
-- **Trades got relatively cheaper, a lot.** Customer hourly rates for electricians (+0.5%/yr), carpenters (+0.8%), plumbers (+1.1%) and decorators' day rates (+1.1%) grew far slower than UK earnings, and slower than employee pay in those trades (+2.5–3.4%/yr). The medians tell the same story. The customer rate per employee hour fell: an electrician's quoted rate was 3.6× the employee median in 2011–12 and 2.7× in 2024–25. That's the opposite of a shortage signal, and it agrees with ASHE, where electricians show up as "demand falling".
+- **Trades got relatively cheaper, on paper. This is mostly a data artefact.** Customer hourly rates for electricians (+0.5%/yr), carpenters (+0.8%), plumbers (+1.1%) and decorators' day rates (+1.1%) grew far slower than UK earnings. But 79–86% of plumber and electrician quotes in matched outlets were exactly unchanged from 2021 to 2025 (CPI +25%), and a third were unchanged since 2011, so these are rarely revised headline rates, not what trades actually charge. Where quotes move, it is at the top and in London (London plumber median £60 → £104, small sample). Don't read this as a demand signal (see `reports/Why rising occupations rose.md`).
   - Caveat: these are collector-recorded list rates, often rounded and sticky (plumber £50/hr for years), and real jobs are often priced per job, not per hour.
 - **Only driving lessons beat earnings** (+4.2%/yr; driving instructors are almost all self-employed, so ASHE has no wage for them). Childminders and car servicing roughly kept pace.
 - **Hair and beauty prices lagged employee wages.** Men's cuts rose +2.8%/yr (median +3.6%), women's cut and blow-dry +3.0% and manicures +2.0%. Meanwhile minimum-wage-driven employee pay in salons rose +4.2–4.7%. Salon margins were squeezed between rising wage floors and prices customers wouldn't pay. That is a plausible driver of the documented shift from employed stylists to self-employed chair-renters.
@@ -141,13 +141,59 @@ So in these occupations, falling relative pay with rising headcount is pay restr
 
 The 2021 Census recorded the occupation, age and employment status of every worker in England and Wales (4-digit SOC 2020). Across all workers, 16.8% were self-employed and 21.5% were aged 55+, roughly one under-30 per worker aged 55+.
 
-- **ASHE is blind to much of the skilled trades.** Self-employed shares are taxi drivers 92%, shopkeepers 84%, driving instructors 84%, farmers 83%, decorators 78%, building trades n.e.c. 74%, gardeners 68%, carpenters 66%, beauticians 64%, hairdressers and barbers 59%, plumbers 51% and electricians 42%. For these trades the employee pay trend covers at most 58% of the workforce, and usually a minority. That is why the CPI customer price is the better signal (attached as `cpi_price_vs_earnings_long`). Self-employed share itself has no relationship with pay growth (Spearman 0.00).
+- **ASHE is blind to much of the skilled trades.** Self-employed shares are taxi drivers 92%, shopkeepers 84%, driving instructors 84%, farmers 83%, decorators 78%, building trades n.e.c. 74%, gardeners 68%, carpenters 66%, beauticians 64%, hairdressers and barbers 59%, plumbers 51% and electricians 42%. For these trades the employee pay trend covers at most 58% of the workforce, and usually a minority. The CPI customer price (attached as `cpi_price_vs_earnings_long`) reaches the self-employed, but trade quotes are often stale (see above). Self-employed share itself has no relationship with pay growth (Spearman 0.00).
 - **Older workforces saw only slightly faster pay growth:** Spearman 0.16 between the 55+ share and relative pay 2021–25, and 0.20 over 2011–25. So far the market has priced in little of the retirement wave.
 - **Driving instructors are the clearest age-driven shortage.** They are 42% aged 55+ with about 6 under-30s per 100 older instructors, 84% self-employed (no ASHE estimate), and driving lessons were the only CPI service whose price beat earnings (+0.6 pp a year). Old workforce, no pipeline, and the price is responding.
 - **Stored shortage** (`stored_shortage`): 55+ share at least 1.25× the all-worker average while pay has not beaten the market. Managers are left out, because they are older by career stage. The largest are HGV drivers (36% aged 55+, 0.19 young per old; pay beat the market over 2011–25 but lagged after the 2021 spike), metalworking fitters, HE lecturers, postal workers, construction operatives, local government admin, community nurses and medical secretaries. Pay hasn't responded, so a retirement-driven shortage is likely ahead for these occupations rather than already resolved.
 - **Oldest workforces:** farmers (55% aged 55+), care escorts (55%), caretakers (47%), clergy (46%), houseparents (46%), undertakers (44%), driving instructors (42%) and psychotherapists (42%).
 
 Caveats: this is a single 2021 snapshot, taken during furlough. It covers England and Wales, not the UK. "Self-employed" is a person's main job only, so it misses side jobs.
+
+### Why the "winners" rose (`reports/Why rising occupations rose.md`)
+
+Ten investigations covered every occupation that beat the market, checking the year-by-year series, pay relative to the minimum wage, and composition and code changes. **Very few show employers bidding up pay for scarce workers:**
+
+- **Genuine and priced:**
+  - vets in 2021–25 (EU graduates down from 1,314 to 325 a year; customer prices rose faster still)
+  - HGV drivers (a 2013–16 drift plus a 2021–22 spike that has since faded)
+  - crane drivers
+  - electrical and production engineers in 2011–19
+  - senior developers since 2021, at the top of the pay distribution only
+  - finance analysts in 2024–25, which looks cyclical
+- **Scarce, but the price is capped:** childminders (Ofsted register down 57%, customer price falling relative to the minimum wage), nurses and teachers.
+- **Bargaining:** train drivers, rail assistants and bus drivers, each restoring ground lost during pay freezes. The rail "crew shortage" was mostly withheld rest-day working.
+- **Not scarcity:**
+  - **Minimum-wage floor:** most mid-low paid winners held a flat multiple of the minimum wage.
+  - **Recovery from 2020–21.**
+  - **Composition:** low-paid jobs disappearing.
+  - **Coding artefacts:** the 2021 SOC change, the ONS mapping error, the functional-managers catch-all.
+  - **IR35:** moved contractors onto payrolls.
+
+Two method fixes follow. First, compare each occupation with its own starting position in the pay distribution, not with the all-employee median. The NLW rose 37% against the median's 27% in 2021–25, which flatters low-paid jobs and penalises well-paid ones. Second, don't use 2021 as a base year.
+
+### Why pay overall hasn't beaten inflation (`analysis/wages_inflation.py`)
+
+**Inflation didn't eat a normal pay rise. Since 2008 the economy has barely produced more per hour, so there was little real pay rise to eat.** Real pay per hour can be split exactly into output per hour × labour share × (GDP deflator / CPIH) × (cash pay / total compensation). ONS national accounts, log points per year:
+
+| | 2000–08 | 2008–19 | 2019–25 | 2008–25 |
+|---|---|---|---|---|
+| Nominal pay per hour | 4.20 | 1.89 | 4.33 | 2.75 |
+| CPIH | 2.01 | 2.03 | 4.12 | 2.77 |
+| **Real pay per hour** | **2.19** | **−0.14** | **0.21** | **−0.02** |
+| = output per hour | 1.48 | 0.47 | 0.37 | 0.43 |
+| + labour share | 0.55 | −0.11 | 0.10 | −0.03 |
+| + consumer vs producer prices | 0.48 | −0.33 | −0.05 | −0.23 |
+| + cash share of pay costs | −0.31 | −0.17 | −0.21 | −0.19 |
+| Real AWE, weekly (check) | 2.10 | −0.09 | 0.92 | 0.27 |
+
+- **Productivity is the main cause.** Output per hour grew 2.2%/yr in 1971–2007 and 0.43%/yr in 2008–25. By 2025 it was 39% below the old trend. Real pay can't grow faster than output per hour for long unless workers take a bigger share, and they haven't.
+- **Profits didn't take a bigger cut.** The labour share was 57.9% in 2008 and 57.6% in 2025. It dipped to 55.9% in 2023, when prices rose before pay, and has since recovered.
+- **Wage-setting kept pace with prices.** Since 2019 nominal pay rose 4.3%/yr, double the 2008–19 rate. Real AWE fell only in 2022 (−1.6%) and has grown every year since. The feeling that inflation eats rises is the 2008–19 pattern: pay rose about 2%/yr and so did prices.
+- **Two smaller leaks.** Each takes about 0.2 pp/yr.
+  - **Prices:** what workers buy got dearer than what the UK produces. Sterling fell in 2008–09, VAT rose in 2011, and imported energy jumped in 2022.
+  - **Employer pay costs:** more of each pound of pay cost went on employer pensions (auto-enrolment, 2012–19) and NICs (April 2025). Cash pay fell from 83.7% to 81.2% of what employers spend on pay.
+- **Median pay did a bit better than the average.** ASHE median hourly pay grew 0.65 pp/yr in 2011–25 against AWE's 0.58, because the minimum wage compressed the bottom of the distribution.
+- **Not explained by an investment collapse in volume terms.** Real business investment grew about 2%/yr after 2008, similar to 2000–08. Why productivity stalled is not tested here.
 
 ### Shorter windows
 
@@ -164,9 +210,10 @@ uv run python analysis/real_pay.py
 uv run python analysis/service_prices.py
 uv run python analysis/public_sector.py
 uv run python analysis/census.py
+uv run python analysis/wages_inflation.py
 ```
 
-Writes `output/real_pay_<window>.csv` (long, soc2010, soc2020), `ranking_*.png`, `quadrants_*.png`, `visas_*.png` and `continuity_check.csv`, plus `service_prices*`, `barber_band.csv` and `public_sector_{panel,flags}.csv` / `public_sector.png`, and `census_overlay.csv` / `census_age_pay.png`.
+Writes `output/real_pay_<window>.csv` (long, soc2010, soc2020), `ranking_*.png`, `quadrants_*.png`, `visas_*.png` and `continuity_check.csv`, plus `service_prices*`, `barber_band.csv` and `public_sector_{panel,flags}.csv` / `public_sector.png`, `census_overlay.csv` / `census_age_pay.png`, and `wages_decomposition.csv` / `wages_index.csv` / `wages_inflation.png`.
 
 ## Layout
 
@@ -176,4 +223,5 @@ Writes `output/real_pay_<window>.csv` (long, soc2010, soc2020), `ranking_*.png`,
 - `analysis/service_prices.py`: CPI service price quotes vs ASHE pay in the same trade, plus the barber band (run after `real_pay.py`)
 - `analysis/public_sector.py`: DfE teacher training, vacancy and leaver data and NMC register flows; relabels lagging-pay public-sector occupations as pay-suppressed (run after `real_pay.py`)
 - `analysis/census.py`: Census 2021 self-employed share and age profile by occupation, joined to ASHE pay and CPI prices (run after `service_prices.py`)
+- `analysis/wages_inflation.py`: splits all-employee real pay growth into productivity, labour share, price wedge and non-cash pay costs (ONS national accounts)
 - `output/`: results CSVs and charts
